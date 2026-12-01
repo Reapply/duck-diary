@@ -4231,4 +4231,4 @@ when someone starts, without warning, to sing.
 
 ![the staircase](images/spiral_6028.svg)
 
-Five
+Five staircases.
