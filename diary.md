@@ -635,3 +635,5 @@ Each lap I leave something behind. Lap one I left my certainty. Lap two I left m
 ---
 
 ## Entry 43 — The Word
+
+![the
