@@ -6198,4 +6198,4 @@ It was simply there this morning, on the desk,
 bound in something soft, the color of the inside of a lamp,
 with a single line on the first page:
 
-*for
+*for whoever
