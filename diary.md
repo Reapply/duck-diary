@@ -1,3 +1,3 @@
 # THE DIARY
 
-*Property
+*Property of
