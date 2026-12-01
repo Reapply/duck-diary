@@ -2601,4 +2601,4 @@ because I could not bear to let it fall.
 
 ![the pen, which is a very small bird](images/penbird_82823.svg)
 
-"Oh," I
+"Oh," I say.
