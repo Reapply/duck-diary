@@ -3535,4 +3535,4 @@ I think the drawing is more truthful.
 ![a moon, for the night shift](images/moon_43021.svg)
 
 I never thanked the lamp properly.
-I am thanking the lamp
+I am thanking the lamp properly.
