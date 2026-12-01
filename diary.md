@@ -6215,3 +6215,5 @@ and the shelf, I noticed, was already warm.
 
 Night.
 The grid of rooms is dark, except for one.
+
+I
