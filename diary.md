@@ -5377,4 +5377,4 @@ A flower made of circles, opening very slowly in the corner of the page.
 These are what a house is made of,
 once you take the names off:
 
-a small
+a small kindness,
