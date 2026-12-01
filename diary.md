@@ -4994,3 +4994,5 @@ I think it has been waiting for someone to draw it.
 ![the form, already filled in](images/form_63939.svg)
 
 ![the drawer inside the drawer](images/drawers_44596.svg)
+
+Rooms
