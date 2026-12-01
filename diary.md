@@ -9290,3 +9290,14 @@ It said so by rippling, very faintly, beneath a pair of boots, in a way that I c
 I leaned on the east wall and fell through it, into the afternoon.
 
 It was only a window, after all. It had been a window the whole time. I was standing on a very warm field, with a sky overhead, and a duck beside me, and behind me, in the wall, a small square of lamplight, and Gary, saying, from a long way off, quite proudly: *I told you I was load-bearing.*
+---
+
+## Entry 523
+
+![the lamp, as seen by the lamp](images/sunburst_87268.svg)
+
+![the floor, thinking](images/waves_33342.svg)
+
+Tuesday has acquired a cat. I do not know where from.
+
+It is a very long, golden, languid cat, in the shape of an afternoon, and it lies across the whole house, from the front step to the north wall, purring, in a low, warm, rumbling frequency that makes the cups hum. The duck sleeps on its back. The lamp leans toward it. Nobody has named it, because it is already, so clearly, itself.
