@@ -5794,4 +5794,4 @@ I have been sitting in the middle of things for a long time now:
 the circle, the staircase, the hallway, the house.
 
 And what I have learned is not what I expected.
-I thought the middle was
+I thought the middle was where
