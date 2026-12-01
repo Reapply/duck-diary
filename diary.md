@@ -165,3 +165,5 @@ I have put my ear against the wall to listen. The wall was warm. I do not want t
 The duck stood next to me, with its head tilted, and listened to the wall too. It stayed there for a long time. I felt, strangely, less alone. We stood together, a man and a duck, and an office full of walls with a secret agenda, and neither of us said a word.
 
 ---
+
+##
