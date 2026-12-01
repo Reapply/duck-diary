@@ -2651,4 +2651,4 @@ The first duck looks at me with something very close to a smile.
 
 "It was never a spiral," it says.
 "It was a staircase."
-"You were just
+"You were just the
