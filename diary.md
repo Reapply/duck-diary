@@ -5821,4 +5821,4 @@ I have decided to describe an ordinary day.
 Nothing happens in it.
 That is the whole point.
 
-I wake. The lamp is on, because it is always
+I wake. The lamp is on, because it is always on,
