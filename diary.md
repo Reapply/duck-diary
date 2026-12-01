@@ -5873,4 +5873,4 @@ I would like to say it quietly, so as not to startle him.
 *The walls are not a committee.*
 *The cracker you have just given it is the best decision you will make this month.*
 
-*Sit
+*Sit down.*
