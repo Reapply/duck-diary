@@ -4717,4 +4717,4 @@ if the arithmetic turns into a bird, the arithmetic is finished.
 
 ![a ladder, going somewhere](images/ladder_37577.svg)
 
-![the lamp, or
+![the lamp, or possibly
