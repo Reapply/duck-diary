@@ -3479,4 +3479,4 @@ It was simply there, the way a word is there after you have said it too many tim
 ![the floor, in tiles](images/tiles_75490.svg)
 
 It is the staircase.
-It was always going
+It was always going to
