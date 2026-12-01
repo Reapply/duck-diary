@@ -2377,4 +2377,4 @@ before the walls had names,
 before there was a Tuesday to be illegal.
 
 I wonder what it was like.
-I
+I wonder
