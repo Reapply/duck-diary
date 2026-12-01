@@ -2941,4 +2941,4 @@ and I understand that I have been the door this whole time:
 
 the flat, wall-colored thing
 that somebody walks through
-to reach
+to reach someone
