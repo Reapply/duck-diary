@@ -9400,3 +9400,10 @@ The moon has been mentioned in forty entries and has written to say thank you. T
 ![an inkblot Gary would call architecture](images/inkblot_81124.svg)
 
 The diary has put on a coat. It is a very small one, in soft grey wool, and it looks extremely pleased. It stood at the door in it for an hour, hopping on one foot, until I understood that it wished to go *out.* So I took it, in my pocket, to the field of crackers, and set it on a rock, and it opened itself to the sky and *read the wind.*
+---
+
+## Entry 535
+
+![a keyhole, for a door that was never locked](images/keyhole_59427.svg)
+
+The Ceiling dreams. I lay on the floor and listened. It dreams of a very large pond, and a very small boat, and a very yellow shape in the boat, rowing, with great dignity, toward the middle, where a lamp floats on a lily pad, leaning, very slightly, toward whoever is coming. It dreams of being *the sky above the pond.* It dreams, I think, of being *a good ceiling.* It is. It is.
