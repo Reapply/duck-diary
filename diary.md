@@ -1937,4 +1937,4 @@ I think about this for a long time.
 
 I write it down.
 I do not know if it is true.
-I know that it is
+I know that it is *kind*,
