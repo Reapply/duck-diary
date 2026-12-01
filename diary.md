@@ -6097,4 +6097,4 @@ The floor beneath them ripples very slightly,
 the way a pond does
 when something is happy in it.
 
-And the
+And the stamp,
