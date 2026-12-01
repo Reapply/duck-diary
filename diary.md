@@ -270,4 +270,4 @@ Gary said, "Leave where?"
 
 And I opened my mouth, and I realized that I did not have an answer. There was no *where.* There was just the office, and the idea of outside, which I could picture clearly but which felt like a story somebody had told me about a different, nicer place.
 
-I went back to the desk. The duck had moved the chair out for me. I sat down. We did not
+I went back to the desk. The duck had moved the chair out for me. I sat down. We did not discuss
