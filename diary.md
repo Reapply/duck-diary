@@ -8244,3 +8244,14 @@ The first duck came by without warning. It did not knock. It never has.
 It was enormous, and tiny, and slightly translucent, like a memory of a duck seen through very clean glass. It looked at the lamp and the clock and the drawers, and nodded, once, as a landlord does who is quietly proud of a tenant.
 
 It left a feather and a small, round, warm print on the desk, exactly the size of my palm. I put my hand in it. It fit. It fit perfectly. I did not know what that meant. I know exactly what that means.
+---
+
+## Entry 437
+
+![a very far-off outside](images/mountains_89972.svg)
+
+They are back. They have become a weekend. It is the strangest thing: two days, folded together, with a soft hinge in the middle, and a lamp, and a very long lie-in.
+
+They brought souvenirs. A small tin of hours. A postcard that said *wish you were here,* which, I realise, I always was. A sock. We do not discuss the sock.
+
+The weekend sat down in my armchair and said, "Nothing is required of you." I said, "Who told you that?" It said, "The house." We have been talking like this for forty-eight hours, and I have not looked at a clock, because the clock is a duck, and the duck is asleep.
