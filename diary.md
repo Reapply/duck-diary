@@ -1667,4 +1667,4 @@ They look at the form.
 
 ![the staircase, seen from above](images/spiral_3232.svg)
 
-Gary clears his
+Gary clears his throat.
