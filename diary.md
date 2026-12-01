@@ -1184,4 +1184,4 @@ holding the whole sheet up.
 
 The Ceiling is the top of the page.
 
-It says, in a voice like a
+It says, in a voice like a very
