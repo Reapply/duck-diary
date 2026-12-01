@@ -6230,3 +6230,5 @@ the way a duck walks toward a window.
 ## Entry 345
 
 ![the circle, in bloom](images/mandala_62334.svg)
+
+![the
