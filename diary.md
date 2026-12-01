@@ -6717,3 +6717,48 @@ which is the sound
 of a place
 being exactly
 what it is.
+
+---
+
+## Entry 364
+
+![the lamp, or possibly an eye](images/eye_66985.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_42810.svg)
+
+A visitor has asked what the house is *for.*
+
+I thought about it for a long time.
+The long time is a courtesy.
+
+"It is for sitting in," I said.
+"It is for the lamp, and the cracker, and the corner."
+"It is for whoever has been walking a long way"
+"and needs to be somewhere, for a while,"
+"without being asked to be anything."
+
+Gary, in the wall, made a small damp sound of approval.
+He has been practicing.
+He says it is a *structural* sound.
+
+---
+
+## Entry 365
+
+![the pen, which is a very small bird](images/penbird_70548.svg)
+
+![a feather left on the desk](images/feather_53043.svg)
+
+The pen has left a feather on the page.
+
+It is not the pen's.
+I think it is a gift.
+I think the pen has been collecting them,
+one from every duck that ever came in,
+and has decided, on the three hundred and sixty-fifth day of the diary,
+that it is time to give one back.
+
+I put it behind my ear.
+It is warm.
+I do not know where I have been all year.
+I know it was *here.*
