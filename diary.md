@@ -6235,4 +6235,4 @@ the way a duck walks toward a window.
 
 ![the lamp, as seen by the lamp](images/sunburst_81027.svg)
 
-I have
+I have worked
