@@ -475,4 +475,4 @@ I don't know. I'm not going to figure it out. I'm putting it down with the lamp 
 
 ![a duck, as best the pen could manage](images/duck_40816.svg)
 
-The office is behind me. I can still hear the walls, faintly, resuming their meeting. Gary is making a point. Brenda is denying something. The Ceiling
+The office is behind me. I can still hear the walls, faintly, resuming their meeting. Gary is making a point. Brenda is denying something. The Ceiling is
