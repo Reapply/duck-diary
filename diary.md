@@ -2820,4 +2820,4 @@ before I knew any of this,
 before the lamp and the circle and the staircase,
 when it was just a man and a duck
 and a cracker
-and a very
+and a very strange
