@@ -5848,4 +5848,4 @@ It was only Tuesday.
 I read the old entries tonight.
 
 The early ones are so frightened and so funny.
-A man declaring Tuesday
+A man declaring Tuesday illegal.
