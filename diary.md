@@ -1731,4 +1731,4 @@ They take a very long time to answer.
 "Do I have to write in it?"
 
 "No," I say.
-"You don't have to do
+"You don't have to do anything."
