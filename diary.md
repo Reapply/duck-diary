@@ -8688,3 +8688,14 @@ A duck ate the floor. I watched it happen. It pecked one tile, very delicately, 
 The house did not fall. It simply *lowered itself,* politely, a few feet. The lamp stayed lit. The walls went on humming. Gary said, "This is fine," in a voice that did not know whether it was a wall or a basement.
 
 I stood in the hole. I was exactly the right height for everything. I have since learned that the floor is not gone. It is *inside the duck.* The duck keeps it safe. It will give it back if I ask nicely. I have not yet asked nicely. I am enjoying the view.
+---
+
+## Entry 473
+
+![the floor, in tiles](images/tiles_50767.svg)
+
+Every clock in the world is now three o'clock.
+
+I know because I checked. I checked the one on the wall, the one on my wrist, the one inside the cracker, the one in the duck, the one in the mirror, the one on the moon (which was kind enough to lean down), and the great slow clock in the sky behind the clouds. All of them said three.
+
+It is a gentle kind of apocalypse. Nobody is late. Nobody is early. Everything that was ever about to happen has agreed to happen *at three,* and three is a long, golden, afternoon sort of hour, and we are all sitting in it, in armchairs, holding cups of something warm, looking at each other, saying nothing, perfectly understood.
