@@ -3794,4 +3794,4 @@ Nobody does.
 
 ![the circle](images/circle_9954.svg)
 
-Sit
+Sit in
