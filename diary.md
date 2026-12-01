@@ -4284,4 +4284,4 @@ I have made a little room for each.
 
 ## Entry 259
 
-![the lamp, or
+![the lamp, or possibly
