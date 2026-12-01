@@ -1995,4 +1995,4 @@ That is enough to keep a diary.
 
 ![a feather left on the desk](images/feather_82124.svg)
 
-A duck walked
+A duck walked into
