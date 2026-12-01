@@ -5925,4 +5925,4 @@ every line, every picture, every footstep,
 with its head tilted,
 while I sat very still,
 the way you sit when someone is reading a letter you wrote them,
-and when
+and when it
