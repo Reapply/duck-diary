@@ -3144,4 +3144,4 @@ clear
 
 ## Entry 182
 
-![the
+![the pen,
