@@ -1925,3 +1925,5 @@ They all have.
 "Long day," it says.
 
 "It is Tuesday," I say.
+
+"It's
