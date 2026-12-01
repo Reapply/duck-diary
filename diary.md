@@ -4792,4 +4792,4 @@ Two ducks, in a circle, in the middle of a Tuesday.
 
 They are not doing anything.
 
-They are *being company for each
+They are *being company for each other,*
