@@ -1881,4 +1881,4 @@ I have been both.
 
 I understand now that nobody is only one.
 The man at the desk is the duck on the staircase.
-The
+The duck
