@@ -2924,4 +2924,4 @@ walks toward the door.
 
 ## Entry 163
 
-![a feather left on the
+![a feather left on the desk](images/feather_54337.svg)
