@@ -4015,4 +4015,4 @@ Of course it is.
 ![the floor, in tiles](images/tiles_30628.svg)
 
 Two circles, one inside the other,
-like a coin
+like a coin inside
