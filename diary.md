@@ -5413,4 +5413,4 @@ I think that was always the plan.
 Night again.
 
 I climb the ladder, I walk the hallway, I find the moon.
-It is exactly where
+It is exactly where I
