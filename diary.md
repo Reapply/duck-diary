@@ -2099,4 +2099,4 @@ so softly that it is mostly dust:
 Later.
 
 I do not know how much later.
-The time pooled and we
+The time pooled and we sat
