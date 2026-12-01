@@ -4842,4 +4842,4 @@ There is no one in front of us.
 There is no one behind.
 There is only the pap, and the warmth, and the shape of the stair,
 and it is, I think,
-the happiest I have ever been in
+the happiest I have ever been in a
