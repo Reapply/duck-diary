@@ -2861,4 +2861,4 @@ And there is a puddle.
 
 And in the puddle is a duck,
 an ordinary duck,
-a
+a duck-shaped
