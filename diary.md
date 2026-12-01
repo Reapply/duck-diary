@@ -4341,4 +4341,4 @@ Another.
 
 It takes the cracker.
 
-The room, all
+The room, all of
