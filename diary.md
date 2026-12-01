@@ -6171,4 +6171,4 @@ and Brenda denied it,
 and the Ceiling held the low note,
 and I put out a cracker,
 and I moved the chair,
-and I kept
+and I kept the
