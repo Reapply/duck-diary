@@ -1075,4 +1075,4 @@ I want it carved, if there is anything left to carve.
 
 The duck ate it slowly,
 looking at me the entire time,
-the way
+the way you
