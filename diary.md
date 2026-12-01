@@ -393,4 +393,4 @@ I'm still writing. The diary doesn't end. Every time I think it has a last page,
 
 Here is the most honest thing I have written so far: I don't mind it. The spiral is not a pit. It's a staircase. It goes *down*, yes, but it goes down in a pattern, and I have started to notice that the pattern is pleasant. A little tune. *Pap, pap, pap.* A duck on a staircase, leading me somewhere, patient, not in a hurry.
 
-The walls have stopped meeting.
+The walls have stopped meeting. The
