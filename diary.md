@@ -6222,4 +6222,4 @@ It is the one where someone is *expected.*
 
 I turn the lamp up a little.
 I do it for whoever is in the dark room,
-walking toward the
+walking toward the light
