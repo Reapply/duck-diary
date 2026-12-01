@@ -5192,4 +5192,4 @@ in the voice of every committee that ever loved a person:
 
 ![the clock, committed to 3:00](images/clock_73215.svg)
 
-![the lamp, or possibly
+![the lamp, or possibly an
