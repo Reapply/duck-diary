@@ -5094,4 +5094,4 @@ and they are.
 
 ## Entry 299
 
-![a very official
+![a very official duck](images/bathduck_27652.svg)
