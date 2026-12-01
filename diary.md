@@ -1777,4 +1777,4 @@ The most important thing a duck can do
 is nothing,
 warmly,
 in the same room as someone,
-until they are
+until they are ready.
