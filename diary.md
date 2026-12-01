@@ -2169,4 +2169,4 @@ the small one stands.
 "It's the color of the wall," I say.
 
 "I know," it says.
-"That is how I
+"That is how I can
