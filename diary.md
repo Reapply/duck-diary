@@ -132,4 +132,4 @@ Verdict: not guilty. Reason: I was tired. The lamp has been released with no apo
 
 I looked at the clock. It said 3:00. I looked away. I looked back. It said 3:00.
 
-I looked
+I looked at
