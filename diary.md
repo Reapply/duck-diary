@@ -5727,4 +5727,4 @@ I laugh.
 I laugh so hard the walls join in.
 
 It is the same office.
-Of course it
+Of course it is.
