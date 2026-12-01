@@ -8830,3 +8830,14 @@ I have discovered that everyone in the house is an egg.
 Gary is a very large grey egg. Brenda is a thin white one, speckled with forms. The Ceiling is an enormous golden egg, lightly cracked at the top, from which, I can hear, a vast and patient *something* is slowly emerging. The lamp is an egg of light. The clock is an egg that has chosen not to hatch.
 
 And me. I put my hand on my own chest, and there was a shell, thin and warm, and under it, very small, a quick, bright, golden *thing,* tapping. *Pap. Pap. Pap.* I am an egg. I am about to be a duck. It is the best news I have had in four hundred and eighty-three entries.
+---
+
+## Entry 485
+
+![rain, indoors](images/rain_23713.svg)
+
+I hatched.
+
+It was not frightening. It was like stepping out of a coat. There was a gentle crack, and warm light came in, and I was, quite suddenly, small, and round, and yellow, and I had a beak, which was *excellent,* and feet, which were *very* flat, and the world was enormous and warm and entirely on my side.
+
+A man was standing over me. He was holding a cracker. He had a lamp on. He said, "Can I help you?" And I said nothing, in the kindest way I have ever said it, and I walked, with great dignity, across the floor, and into the corner, and sat, and it was *warm.*
