@@ -1702,4 +1702,4 @@ Dust comes down like confetti.
 
 The new one laughs too.
 
-That is how I know
+That is how I know they
