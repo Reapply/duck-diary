@@ -4510,3 +4510,4 @@ for a room.
 New pictures.
 
 I want it known that I did not reuse a single one.
+Every
