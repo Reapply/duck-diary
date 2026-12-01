@@ -2282,4 +2282,4 @@ I kept it warm.
 
 He says, to no one, the way you say things to a lamp:
 
-"Is it
+"Is it Tuesday?"
