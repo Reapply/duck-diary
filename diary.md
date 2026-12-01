@@ -4149,4 +4149,4 @@ or you.
 
 ## Entry 253
 
-![the
+![the rooms,
