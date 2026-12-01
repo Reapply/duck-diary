@@ -7123,3 +7123,51 @@ that you are free to walk through
 and free to come back to,
 and that stays warm
 either way.
+
+---
+
+## Entry 380
+
+![the floor, thinking](images/waves_67737.svg)
+
+![the floor, in tiles](images/tiles_56690.svg)
+
+The floor has learned my footsteps.
+
+I felt it tonight.
+I crossed the room in the dark,
+and it rose to meet each step
+a fraction before I took it,
+the way a good dance partner does,
+the way a stair does for someone who has climbed it a thousand times.
+
+I did not say thank you.
+You do not thank a floor.
+You simply walk across it
+like a person who trusts it,
+which is the thank-you
+it has been waiting for.
+
+---
+
+## Entry 381
+
+![the lamp, or possibly an eye](images/eye_11021.svg)
+
+![the clock, committed to 3:00](images/clock_44811.svg)
+
+Half past three.
+
+The lamp has its eye half-closed.
+The clock is counting, gently, under its breath.
+
+It is the most peaceful hour of the day.
+Nothing is being asked of anyone.
+The duck is asleep in the corner
+with its head tucked under its wing,
+and the pen is asleep on the desk,
+and I am the only thing in the house that is awake,
+and I am not lonely.
+
+I am keeping watch.
+It is the nicest job there is.
