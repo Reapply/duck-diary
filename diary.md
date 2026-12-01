@@ -4438,4 +4438,4 @@ I would like to tell him:
 
 ![the clock, committed to 3:00](images/clock_66598.svg)
 
-![a
+![a constellation
