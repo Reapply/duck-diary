@@ -5479,4 +5479,4 @@ He said, "It was never about the factory."
 
 I said, "I know, Gary."
 
-He said,
+He said, "I
