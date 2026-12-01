@@ -5708,4 +5708,4 @@ This time I do not turn around.
 I trust the lamp.
 It will be there.
 It has always been there.
-That is what a lamp is
+That is what a lamp is for.
