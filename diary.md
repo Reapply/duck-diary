@@ -5562,4 +5562,4 @@ I move the chair.
 I keep the corner warm.
 
 The pen writes the first line.
-The
+The lamp
