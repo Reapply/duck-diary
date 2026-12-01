@@ -86,4 +86,4 @@ I slept, I think. I'm not certain. In the dream I was in this exact office, but 
 
 When I woke up, the real duck was sitting on my chest.
 
-I said, "How long have you
+I said, "How long have you been
