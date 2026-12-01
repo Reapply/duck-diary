@@ -574,3 +574,5 @@ It's blinking back.
 I do not remember writing it. The handwriting is mine, but *tidier,* like me on a day I was well rested, a version of me with a lovely pen and no unresolved dread.
 
 I think the diary has started writing me. I think that's allowed. I think it's page three.
+
+---
