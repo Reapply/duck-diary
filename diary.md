@@ -345,4 +345,4 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 ## Entry 24 — Smaller
 
-![the
+![the cracker,
