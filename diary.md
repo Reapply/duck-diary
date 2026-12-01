@@ -5073,4 +5073,4 @@ waving.
 
 ## Entry 298
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_94620.svg)
