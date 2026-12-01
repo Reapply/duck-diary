@@ -8416,3 +8416,14 @@ I found a mirror behind the filing cabinet. Brenda says it was never there. It i
 In it I am a duck. Not a joke. Not a metaphor. A small, round, golden duck in a chair, looking back at me, calm, with my coat on. I raised my hand. It raised a wing. I said, "Hello." It said nothing, in the most welcoming way I have ever been told nothing.
 
 I have not been able to look away. I do not want to. It is the first face I have seen in this house that is *entirely* on my side, and it is mine, and it has been waiting, and it has always been this kind.
+---
+
+## Entry 451
+
+![a feather left on the desk](images/feather_11648.svg)
+
+Gary's factory has opened. Right there on the north wall, in a long grey shape of damp, with chimneys and a sign.
+
+The sign says **GARY & SONS.** There are no sons. There are only the ducks, a line of them on the ledge, in tiny hardhats, each holding one very small cracker. The factory produces one thing: *warmth.* It comes out of the chimneys in soft yellow puffs and drifts across the room.
+
+I asked what Gary's profit margin was. He said it was entirely *tuesdays.* I did not understand. I understood. I bought a share, paid in feathers, and Gary wept a long, slow, load-bearing tear down the wall.
