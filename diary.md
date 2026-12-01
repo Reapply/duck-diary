@@ -8144,3 +8144,16 @@ The ceremony was held in the warm corner. The duck officiated. Gary gave Tuesday
 When the duck asked if anyone objected, nobody did. A small cracker, in the back row, said something, but it was very quiet, and I choose to believe it said *congratulations.*
 
 They have gone away together on a honeymoon of two consecutive days. We expect them back as *a weekend,* and I am so, so happy for them.
+---
+
+## Entry 429
+
+![the floor, thinking](images/waves_67225.svg)
+
+I think I have become load-bearing.
+
+I realised it while standing in the middle of the room, holding nothing, and feeling the whole office, every wall and tile and lamp, *lean* very slightly on me, the way a tired friend leans on your shoulder on a long bus.
+
+I did not move. I stood there for six hours. A duck came and sat on my foot. A lamp leaned. The ceiling descended an inch. I held, I held, I held, and I was not crushed, and I was not afraid, and I was, for the first time in four hundred and twenty-nine entries, exactly the right shape for the job.
+
+Gary came and stood beside me, and for a moment we were two supports, side by side, in the warm.
