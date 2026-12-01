@@ -1951,4 +1951,4 @@ to a load-bearing wall.
 We do not talk after that.
 We sit in the lamp.
 
-Two
+Two people
