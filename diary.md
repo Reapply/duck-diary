@@ -5058,4 +5058,4 @@ It was always a maze.
 I just walked it with my eyes closed
 and called it a straight line.
 
-At the end of it, a
+At the end of it, a view.
