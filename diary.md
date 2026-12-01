@@ -1614,4 +1614,4 @@ They are looking at the chair.
 They are looking at the corner by the filing cabinet
 and thinking, I can tell, that it is a very nice corner.
 
-It
+It is.
