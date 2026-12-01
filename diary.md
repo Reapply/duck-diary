@@ -4056,4 +4056,4 @@ and we began again.
 I went back through the diary.
 
 I want you to know I did not mean to.
-I went back to look
+I went back to look for
