@@ -2837,3 +2837,4 @@ It is the color of the wall.
 I can see it perfectly.
 
 I do not open it yet.
+I
