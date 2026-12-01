@@ -6101,3 +6101,4 @@ And the stamp, which hangs on the wall now,
 which has hung there since the first night,
 which has said the same word through every single page,
 looks, for the first time,
+like
