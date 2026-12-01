@@ -3168,4 +3168,4 @@ did
 
 ## Entry 185
 
-![the rooms, one
+![the rooms, one of
