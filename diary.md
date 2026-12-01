@@ -5196,4 +5196,4 @@ in the voice of every committee that ever loved a person:
 
 ![the lamp, as seen by the lamp](images/sunburst_62628.svg)
 
-It is
+It is three
