@@ -7984,3 +7984,14 @@ Not physically. Philosophically. For the first time in the history of the office
 It said: "I would like to apologise for the dust." I said it was fine. It said: "It was a lot of dust." I said it was, honestly, a lot of dust. We bonded over this. We have since developed a language of small falling flakes.
 
 I now know eleven words in Ceiling. *Yes* is gold. *No* is grey. *I love you* is a very slow plaster sigh and I am not ready to describe it.
+---
+
+## Entry 417
+
+![the drawer inside the drawer](images/drawers_72060.svg)
+
+I have discovered that every object in the room is a staircase if you are small enough.
+
+The cracker is a staircase. The pen is a staircase (a spiral one; it goes up into a feather). The clock is a staircase that goes round and round and arrives always at three. The duck is a staircase, and at the top of the duck is another, smaller, duck-shaped staircase, and at the top of *that*—
+
+I have had to lie down. I am lying on the floor, which is also a staircase, in the downward direction, and I am descending very slowly toward the place where all the staircases go, and I am not afraid, and I have a cracker, and the cracker is a staircase, and—
