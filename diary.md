@@ -1792,4 +1792,4 @@ They put the pen down.
 
 "Ready for what?"
 
-"I don't
+"I don't know."
