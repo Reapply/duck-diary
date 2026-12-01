@@ -4045,4 +4045,4 @@ in the kindest way I have ever heard nothing said,
 and sat down in the corner I kept warm,
 and I picked up the pen,
 which is a very small bird,
-and we
+and we began
