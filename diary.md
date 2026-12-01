@@ -3260,4 +3260,4 @@ Each word is a duck.
 Each duck is a room.
 Each room has a desk, and a lamp, and a diary,
 and in each diary a hand is writing,
-and the
+and the hand
