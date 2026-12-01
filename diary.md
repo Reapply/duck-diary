@@ -4482,4 +4482,4 @@ is simply a very well-loved room.
 
 ![a feather left on the desk](images/feather_34871.svg)
 
-A duck
+A duck walked
