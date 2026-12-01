@@ -2019,4 +2019,4 @@ it was waiting for me to finish the sentence.
 I finish the sentence.
 
 "Can I help you," I say,
-"find
+"find the
