@@ -2016,4 +2016,4 @@ it was waiting for me to finish the sentence.
 
 ![the pen, which is a very small bird](images/penbird_96494.svg)
 
-I finish the
+I finish the sentence.
