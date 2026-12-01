@@ -571,4 +571,4 @@ It's blinking back.
 
 *It says: "We are glad you came back. We were running out of Tuesdays."*
 
-I do not remember writing it. The handwriting is mine, but *tidier,* like me on a day I was well rested, a version of me with a lovely pen
+I do not remember writing it. The handwriting is mine, but *tidier,* like me on a day I was well rested, a version of me with a lovely pen and
