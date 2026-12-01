@@ -5309,4 +5309,4 @@ and somebody fed them anyway.
 
 ![an inkblot Gary would call architecture](images/inkblot_85344.svg)
 
-![the clock, committed
+![the clock, committed to
