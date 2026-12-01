@@ -2022,4 +2022,4 @@ I finish the sentence.
 "find the door?"
 
 The small one looks relieved.
-It looks
+It looks the
