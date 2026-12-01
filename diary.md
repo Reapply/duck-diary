@@ -5237,4 +5237,4 @@ to shake hands.
 
 ## Entry 305
 
-![the drawer inside the
+![the drawer inside the drawer](images/drawers_47068.svg)
