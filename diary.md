@@ -3859,3 +3859,5 @@ softer.
 ---
 
 ## Entry 235
+
+![footsteps](images/footsteps_4861.svg)
