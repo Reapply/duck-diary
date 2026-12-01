@@ -1743,4 +1743,4 @@ They take a very long time to answer.
 
 ![a ladder, going somewhere](images/ladder_47187.svg)
 
-They pick up the
+They pick up the pen.
