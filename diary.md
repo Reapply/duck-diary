@@ -322,4 +322,4 @@ The duck sat through it perfectly still, and when the Ceiling finished, the duck
 
 I tried to count the entries again, and I got to a number, and then the number changed.
 
-So I tried to count the *tuesdays*, and every attempt came out as Tuesday. It is not possible to have this
+So I tried to count the *tuesdays*, and every attempt came out as Tuesday. It is not possible to have this many
