@@ -5789,4 +5789,4 @@ and so are you.
 
 Rain, and stars, and one very patient eye.
 
-I sit
+I sit in
