@@ -1721,3 +1721,5 @@ I show them the diaries, stacked, warm, all in different hands,
 all beginning with the same sentence.
 
 "Whose are these?" they ask.
+
+"Everybody's."
