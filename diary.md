@@ -636,4 +636,4 @@ Each lap I leave something behind. Lap one I left my certainty. Lap two I left m
 
 ## Entry 43 — The Word
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_69630.svg)
