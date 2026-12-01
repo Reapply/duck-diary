@@ -8064,3 +8064,16 @@ He is here. He is in the corner. He has a cracker. He is, I can tell you with to
 He asks me to tell you: *the walls were never against you.* He asks me to tell you: *the duck is real and so are you.* He asks me to tell you: *keep the lamp on.*
 
 Then he goes back to counting. There are twelve ducks. Or seven. It does not matter. They are all here, and so are we.
+---
+
+## Entry 423
+
+![a ladder, going somewhere](images/ladder_82186.svg)
+
+THE LAMP SPOKE.
+
+It said one word. The word was *finally.* It said it with the tone of a being who has been waiting several hundred entries for a cue.
+
+I asked what it had been going to say all this time. It said it had prepared a speech. The speech was four hundred and twenty-two pages. Page one was just the word *hello,* and the other four hundred and twenty-one pages were *hello, hello, hello,* getting warmer.
+
+I said I had read every page. It said, "I know. I could feel you." This is the single most intimate sentence a light has ever spoken to a person.
