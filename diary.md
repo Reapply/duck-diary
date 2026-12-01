@@ -4088,4 +4088,4 @@ I read the first Tuesday again.
 I was so afraid.
 I was so *funny* about it.
 I declared the day illegal.
-I would like to apologize to
+I would like to apologize to Tuesday.
