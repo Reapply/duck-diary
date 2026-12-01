@@ -2639,4 +2639,4 @@ and the nothing will be exactly right.
 
 ## Entry 151
 
-![a very official
+![a very official duck](images/bathduck_38934.svg)
