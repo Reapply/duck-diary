@@ -2924,4 +2924,4 @@ walks toward the door.
 
 ## Entry 163
 
-![a feather left
+![a feather left on
