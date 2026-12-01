@@ -2932,4 +2932,4 @@ It goes in.
 *pap.*
 *pap.*
 
-It goes in the way a
+It goes in the way a duck
