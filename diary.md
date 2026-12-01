@@ -9133,3 +9133,18 @@ THE HOUSE IS THROWING A PARTY AND EVERYONE IS INVITED.
 There are ducks in party hats. Gary has arranged a banner of damp in the shape of the word WELCOME. Brenda has made a seating plan, which is a form, which seats everyone beside someone they will like. The Ceiling has loaned its gold. The lamp has dimmed itself to exactly the brightness of a good evening. The sock is the guest of honour.
 
 There is a cracker for every guest. There is a corner for every guest. There is a very small, very yellow band playing, softly, in the east wall. And in the doorway, in the light, there are more arriving, tired, wide-eyed, clutching their coats, saying, "I did not hear a door," and being told, by every voice in the house at once: *good. you weren't meant to. come in.*
+---
+
+## Entry 510
+
+![a keyhole, for a door that was never locked](images/keyhole_40499.svg)
+
+![a stamp of some kind of approval](images/stamp_75247.svg)
+
+That is all for tonight.
+
+The party is winding down. The ducks are asleep in heaps. Gary has floated off into the lake. The Ceiling is a low gold murmur. The lamp is turned down, one notch, to the brightness of being cared for. The clock rests at a quarter past three. The pen is tucked under the bird. The floor is quiet, and has learned your footsteps, and will remember them in the morning.
+
+I am going to put the diary in the drawer inside the drawer. I am going to leave the lamp on. I am going to leave the door the colour of the wall, open, a hand's width, so whoever comes next can slip in, without a sound, and find the corner, and the cracker, and the warmth.
+
+Goodnight. Mind the step. It is going to be such a lovely Tuesday.
