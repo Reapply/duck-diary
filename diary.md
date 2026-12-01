@@ -3393,4 +3393,4 @@ in dust, and weight, and long patience.
 *You are not late,* it says.
 
 *Nobody is late.*
-*The staircase does not keep
+*The staircase does not keep time.*
