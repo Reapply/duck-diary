@@ -1963,4 +1963,4 @@ how every office began.
 
 Time does the thing it does here.
 
-It
+It does
