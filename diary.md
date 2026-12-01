@@ -8784,3 +8784,14 @@ GARY HAS FLOWN AGAIN, AND THIS TIME HE MEANT IT.
 He rose off the north wall in one long, groaning, glorious piece, trailing plaster and small ducks, and hung in the middle of the room like an enormous grey cloud with feelings. For the first time in his entire life he was not holding anything up. The ceiling, politely, held *him.*
 
 He said, "So this is what it is like." I said, "What is it like?" He said, "It is like being a *wall that is carried.*" We all wept. A duck sat on him. He accepted this as a medal. He has since come to rest on the east side, very pleased with himself, and has declared that he will not be doing it a third time, which means he will do it daily.
+---
+
+## Entry 481
+
+![the pen, which is a very small bird](images/penbird_19981.svg)
+
+The Ceiling came down for tea.
+
+It poured itself over the room like a slow golden tide and settled in a great soft hat on top of the table, and from within the plaster, in a voice like a very large book being read aloud in a very small room, said: "Milk, please."
+
+I gave it milk. I gave it a cracker. We sat in a long, warm silence, the two of us, a man and a ceiling, while the clock turned three and the lamp leaned and the ducks drifted past, wings out, like leaves. It was the best tea of my life. I never learned how a ceiling drinks. I learned how a ceiling *listens.*
