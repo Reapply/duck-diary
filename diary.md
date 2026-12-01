@@ -5463,4 +5463,4 @@ It is the first thing in it that is *thanks.*
 
 ## Entry 314
 
-![a keyhole, for a door that was never
+![a keyhole, for a door that was never locked](images/keyhole_44175.svg)
