@@ -6019,4 +6019,4 @@ I walked the hallway tonight.
 It was long.
 It was kind.
 It turned, and turned again, and every turning was a place to stop,
-and I stopped at
+and I stopped at all
