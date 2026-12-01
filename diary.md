@@ -6127,4 +6127,4 @@ and the drawer inside the drawer,
 and the door the color of the wall.
 
 I have told you everything I know,
-and it comes
+and it comes to
