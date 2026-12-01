@@ -5018,3 +5018,4 @@ I lay on the floor and looked at the ceiling
 and the ceiling, for once, was not judging.
 It had stars on it.
 Small ones, a few of them joined by faint lines,
+like
