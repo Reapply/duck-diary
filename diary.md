@@ -2844,4 +2844,4 @@ Gary, humming.
 Brenda, denying.
 The Ceiling, holding.
 The first duck, breathing.
-The lamp, leaning
+The lamp, leaning in.
