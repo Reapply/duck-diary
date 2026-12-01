@@ -4055,4 +4055,4 @@ and we began again.
 
 I went back through the diary.
 
-I want you to
+I want you to know
