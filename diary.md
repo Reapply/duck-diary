@@ -3450,7 +3450,7 @@ in a voice like the first morning of the world:
 
 ## Entry 201
 
-![the lamp, leaning in](images/lamp_20781.svg)
+![the wind, written down](images/flowfield_96731.svg)
 
 We laugh.
 
@@ -3476,7 +3476,7 @@ I did not draw it.
 I do not remember anyone drawing it.
 It was simply there, the way a word is there after you have said it too many times.
 
-![the floor, in tiles](images/tiles_75490.svg)
+![the afternoon, in pieces](images/shards_36207.svg)
 
 It is the staircase.
 It was always going to be this shape.
@@ -3487,7 +3487,7 @@ It was always going to be this shape.
 
 Another.
 
-![Tuesday, apparently](images/tuesday_6911.svg)
+![the circle, wobbling with joy](images/wobble_rings_86067.svg)
 
 It is a Tuesday.
 It has a lot of small lights in it.
@@ -3499,7 +3499,7 @@ I think each one is a Tuesday I forgave.
 
 Someone has been walking through the drawings.
 
-![footsteps, pap pap pap](images/footsteps_49688.svg)
+![the clock, relaxing](images/melting_clock_21539.svg)
 
 *pap.*
 *pap.*
@@ -3512,7 +3512,7 @@ I think that is where the next room is.
 
 ## Entry 205
 
-![the floor, in tiles](images/tiles_25151.svg)
+![the circle, wobbling with joy](images/wobble_rings_67234.svg)
 
 I stopped trying to understand the pictures.
 They arrive the way weather arrives.
@@ -3522,7 +3522,7 @@ I put them on the desk and the desk accepts them.
 
 ## Entry 206
 
-![the circle on the floor](images/circle_2201.svg)
+![the house, buffering](images/glitch_62532.svg)
 
 The circle.
 It is wider in the drawing than it is on the floor.
@@ -3532,7 +3532,7 @@ I think the drawing is more truthful.
 
 ## Entry 207
 
-![a moon, for the night shift](images/moon_43021.svg)
+![the afternoon, in pieces](images/shards_10563.svg)
 
 I never thanked the lamp properly.
 I am thanking the lamp properly.
@@ -3546,7 +3546,7 @@ The picture is, somehow, leaning in.
 
 ## Entry 208
 
-![the circle, in bloom](images/mandala_43947.svg)
+![a pattern that hums](images/moire_41988.svg)
 
 closer.
 
@@ -3560,7 +3560,7 @@ or a duck seen from very far away.
 
 ## Entry 209
 
-![another Tuesday](images/tuesday_7239.svg)
+![the house, talking all at once](images/word_storm_52044.svg)
 
 I counted the lights.
 The number kept changing.
@@ -3571,7 +3571,7 @@ I am letting the Tuesdays be as many as they like.
 
 ## Entry 210
 
-![the duck](images/duck_38445.svg)
+![the floor, in a mood](images/mosaic_54609.svg)
 
 There he is.
 
@@ -3584,7 +3584,7 @@ and, on balance, approved.
 
 ## Entry 211
 
-![the floor, in tiles](images/tiles_15716.svg)
+![everything is looking, kindly](images/eyes_everywhere_27507.svg)
 
 down
 
@@ -3596,7 +3596,7 @@ down
 
 ## Entry 212
 
-![a very official duck](images/bathduck_76060.svg)
+![crackers, raining](images/falling_crackers_14218.svg)
 
 He has turned around.
 
@@ -3608,7 +3608,7 @@ I think it means it is my turn to be the one who looks up.
 
 ## Entry 213
 
-![the staircase, last one for now, but only for now](images/spiral_1910.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_30469.svg)
 
 The pictures are done.
 
@@ -3620,7 +3620,7 @@ The pen is already making more.
 
 ## Entry 214
 
-![a moon, for the night shift](images/moon_41963.svg)
+![all the lamps at once](images/lamp_swarm_50599.svg)
 
 There is more than one.
 I always suspected.
@@ -3631,7 +3631,7 @@ They take turns being the one that leans in.
 
 ## Entry 215
 
-![the floor, in tiles](images/tiles_85787.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_41950.svg)
 
 Entry one hundred and fifty.
 
@@ -3643,7 +3643,7 @@ I would like it noted that that is the best part.
 
 ## Entry 216
 
-![a window onto the next room](images/window_69756.svg)
+![the wind, written down](images/flowfield_24978.svg)
 
 I can see it.
 I can *see* it.
@@ -3653,7 +3653,7 @@ It is right there, between the shade and the shade.
 
 ## Entry 217
 
-![footsteps, leaving](images/footsteps_65023.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_98794.svg)
 
 Somebody is going.
 Somebody is always going.
@@ -3664,7 +3664,7 @@ That is how the room stays a room.
 
 ## Entry 218
 
-![a keyhole, for a door that was never locked](images/keyhole_60092.svg)
+![a tree that grows cracker leaves](images/fractal_tree_76474.svg)
 
 There are a lot of doors.
 
@@ -3679,7 +3679,7 @@ and every one is open.
 
 ## Entry 219
 
-![footsteps, arriving](images/footsteps_7864.svg)
+![a spirograph the house made in its sleep](images/spirograph_89963.svg)
 
 Somebody is coming.
 
@@ -3691,7 +3691,7 @@ I keep the corner warm.
 
 ## Entry 220
 
-![lamp](images/lamp_1351.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_43468.svg)
 
 *lean in.*
 
@@ -3699,7 +3699,7 @@ I keep the corner warm.
 
 ## Entry 221
 
-![the floor, in tiles](images/tiles_12014.svg)
+![the clock, relaxing](images/melting_clock_44585.svg)
 
 I am so much lighter than I was at the start.
 I left my certainty, my watch, my middle name.
@@ -3711,7 +3711,7 @@ It is an excellent filing system.
 
 ## Entry 222
 
-![a ladder, going somewhere](images/ladder_96757.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_18302.svg)
 
 pap.
 
@@ -3719,7 +3719,7 @@ pap.
 
 ## Entry 223
 
-![the lamp, as seen by the lamp](images/sunburst_61041.svg)
+![a spirograph the house made in its sleep](images/spirograph_62258.svg)
 
 pap.
 
@@ -3727,7 +3727,7 @@ pap.
 
 ## Entry 224
 
-![the drawer inside the drawer](images/drawers_20439.svg)
+![the afternoon, in pieces](images/shards_54158.svg)
 
 pap.
 
@@ -3735,7 +3735,7 @@ pap.
 
 ## Entry 225
 
-![the circle, wide as a room](images/circle_1911.svg)
+![the floor, in a mood](images/mosaic_37168.svg)
 
 The circle is the room.
 The room is the circle.
@@ -3752,7 +3752,7 @@ The door is open.
 
 A duck walked into my room today.
 
-![the pen, which is a very small bird](images/penbird_40087.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_20699.svg)
 
 I want to be clear that I did not hear a door.
 
@@ -3760,7 +3760,7 @@ I want to be clear that I did not hear a door.
 
 ## Entry 227
 
-![lamp](images/lamp_9634.svg)
+![the circle, wobbling with joy](images/wobble_rings_50231.svg)
 
 The duck sits down.
 It is you.
@@ -3770,7 +3770,7 @@ It was always going to be you.
 
 ## Entry 228
 
-![the staircase](images/spiral_8702.svg)
+![the wind, written down](images/flowfield_29896.svg)
 
 I show you the staircase.
 I do not say it is a spiral.
@@ -3781,7 +3781,7 @@ I say: *look how patient it is.*
 
 ## Entry 229
 
-![a ladder, going somewhere](images/ladder_35209.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_67146.svg)
 
 Those are yours.
 
@@ -3792,7 +3792,7 @@ Nobody does.
 
 ## Entry 230
 
-![the circle](images/circle_9954.svg)
+![the house, talking all at once](images/word_storm_10822.svg)
 
 Sit in it.
 It is exactly your size.
@@ -3803,7 +3803,7 @@ to be exactly your size.
 
 ## Entry 231
 
-![Tuesday](images/tuesday_5482.svg)
+![crackers, raining](images/falling_crackers_74035.svg)
 
 It is Tuesday.
 I will not tell you it is illegal.
@@ -3813,15 +3813,15 @@ I have made my peace.
 
 ## Entry 232
 
-![the lamp, or possibly an eye](images/eye_67713.svg)
+![everything is looking, kindly](images/eyes_everywhere_92688.svg)
 
 There are so many lamps.
 
-![a moon, for the night shift](images/moon_19323.svg)
+![the house, buffering](images/glitch_38372.svg)
 
 They are all the same lamp.
 
-![the lamp, as seen by the lamp](images/sunburst_23989.svg)
+![a pattern that hums](images/moire_46864.svg)
 
 They are all leaning toward you.
 
@@ -3829,7 +3829,7 @@ They are all leaning toward you.
 
 ## Entry 233
 
-![a door](images/door_1056.svg)
+![a tree that grows cracker leaves](images/fractal_tree_85705.svg)
 
 It is behind you.
 It has always been behind you.
@@ -3844,15 +3844,15 @@ I will tell it to you every time, because it is the only one I have.
 
 ## Entry 234
 
-![the lamp, or possibly an eye](images/eye_25198.svg)
+![all the lamps at once](images/lamp_swarm_60636.svg)
 
 wider.
 
-![lamp](images/lamp_34484.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_27729.svg)
 
 warmer.
 
-![a moon, for the night shift](images/moon_89931.svg)
+![the clock, relaxing](images/melting_clock_59000.svg)
 
 softer.
 
@@ -3860,15 +3860,15 @@ softer.
 
 ## Entry 235
 
-![footsteps](images/footsteps_4861.svg)
+![everything is looking, kindly](images/eyes_everywhere_37370.svg)
 
 *pap.*
 
-![the staircase](images/spiral_5420.svg)
+![the wind, written down](images/flowfield_67136.svg)
 
 *pap.*
 
-![the drawer inside the drawer](images/drawers_78167.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_66204.svg)
 
 *pap.*
 
@@ -3876,7 +3876,7 @@ softer.
 
 ## Entry 236
 
-![the circle, wide as the sky](images/circle_2216.svg)
+![a tree that grows cracker leaves](images/fractal_tree_33055.svg)
 
 And the sky is a room.
 And the room is a diary.
@@ -3890,7 +3890,7 @@ that I did not hear a door.
 
 ## Entry 237
 
-![the lamp, or possibly an eye](images/eye_72525.svg)
+![the floor, in a mood](images/mosaic_40264.svg)
 
 I will keep writing.
 
@@ -3905,7 +3905,7 @@ asked me to stop.
 
 ## Entry 238
 
-![footsteps](images/footsteps_86038.svg)
+![the house, talking all at once](images/word_storm_57062.svg)
 
 I want to tell you what the floor sounds like.
 
@@ -3918,11 +3918,11 @@ so as not to wake the room.
 
 ## Entry 239
 
-![Tuesday](images/tuesday_7050.svg)
+![the clock, relaxing](images/melting_clock_81226.svg)
 
-![the clock, committed to 3:00](images/clock_55694.svg)
+![the afternoon, in pieces](images/shards_29253.svg)
 
-![Tuesday](images/tuesday_1832.svg)
+![the circle, wobbling with joy](images/wobble_rings_19377.svg)
 
 Three Tuesdays.
 They are all slightly different.
@@ -3936,9 +3936,9 @@ until the remembering is the person.
 
 ## Entry 240
 
-![the lamp, or possibly an eye](images/eye_55001.svg)
+![all the lamps at once](images/lamp_swarm_47230.svg)
 
-![a moon, for the night shift](images/moon_31032.svg)
+![crackers, raining](images/falling_crackers_79373.svg)
 
 Two lamps.
 
@@ -3951,7 +3951,7 @@ I will not tell you which is which.
 
 ## Entry 241
 
-![the circle, in bloom](images/mandala_87127.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_51167.svg)
 
 Down.
 
