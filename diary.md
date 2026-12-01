@@ -3354,4 +3354,4 @@ He has been the rail the whole time.
 Brenda is on the next landing.
 
 She is the banister.
-She has been
+She has been the
