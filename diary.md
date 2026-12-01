@@ -2256,4 +2256,4 @@ I give him a cracker.
 ![a duck, as best the pen could manage](images/duck_38058.svg)
 
 He looks at the cracker.
-He looks
+He looks at
