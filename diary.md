@@ -4692,4 +4692,4 @@ the way a child is afraid of a dark hallway,
 and so it fills it,
 kindly,
 with small warm drawings,
-so that whoever
+so that whoever walks
