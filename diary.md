@@ -5936,4 +5936,4 @@ it stayed.
 
 ## Entry 333
 
-![a feather left on
+![a feather left on the
