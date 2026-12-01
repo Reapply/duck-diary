@@ -1163,4 +1163,4 @@ and Gary is a thin grey line down the margin
 holding the whole sheet up.
 
 "Sorry," he says.
-"I
+"I only
