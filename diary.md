@@ -8503,3 +8503,16 @@ There is a duck-shaped hole in the afternoon, just to the left of the clock.
 It is about the size of a duck, and it is perfectly duck-shaped, and through it you can see another afternoon, a different one, golden, smelling of toast, in which a smaller version of me is sitting at a desk and is *also* looking at a duck-shaped hole.
 
 We waved. We both waved. We both stopped, embarrassed, and both laughed, and both said, in perfect unison, "I did not hear a door." Then the hole closed, gently, like a very polite eye.
+---
+
+## Entry 458
+
+![the circle, in bloom](images/mandala_50959.svg)
+
+![a very far-off outside](images/mountains_50542.svg)
+
+The furniture has called an emergency meeting. The chair is in the chair. The desk is at the head of the desk.
+
+Motion one: that the man be told he is doing fine. Carried. Motion two: that he be given a better cushion. Carried, narrowly (the old cushion objected). Motion three: that the table be allowed to say what it has been thinking for four hundred entries. Carried unanimously. The table said, "It is a very nice room." Everyone wept slightly.
+
+The minutes are in my handwriting. I do not remember taking them. They end: *Adjourned. A cracker was had.*
