@@ -9713,3 +9713,18 @@ A short and complete list of things in the house that are *not* a duck:
 (this space intentionally left blank, but a duck has sat on it)
 
 I have tried. I have looked under the weekend, in the cracker tin, behind the sock. Every single thing is a duck, or has a duck in it, or is being looked at by a duck, or is *the idea of a duck, in a coat.* The list is empty. I am so, so happy.
+---
+
+## Entry 566
+
+![all the lamps at once](images/lamp_swarm_28394.svg)
+
+![the house, buffering](images/glitch_65028.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It was every colour. It was pink and teal and violet and gold, a long, glowing, shifting, impossible duck, assembled from a thousand small coloured shards, with a hundred eyes and a perfectly calm beak, and it walked across the desk, trailing light, and sat in the corner, and the corner turned to a rainbow.
+
+I said, "Can I help you?" And it said nothing, in a thousand directions, with every colour it had, and every one of them was *glad.*
