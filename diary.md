@@ -5804,4 +5804,4 @@ where a duck, walking in from any door at all,
 will always arrive
 at exactly the right distance.
 
-I want to be clear that
+I want to be clear that I
