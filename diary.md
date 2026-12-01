@@ -987,4 +987,4 @@ in a way that implies it has read my file.
 
 ![a duck, as best the pen could manage](images/duck_71332.svg)
 
-A duck walked into my room
+A duck walked into my room today.
