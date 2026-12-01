@@ -2815,4 +2815,4 @@ On the back, very small:
 I laugh.
 
 I laugh in the real way,
-the way I did in Entry
+the way I did in Entry 1
