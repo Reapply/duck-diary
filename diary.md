@@ -547,4 +547,4 @@ It said, "I did the paperwork. You approved it. Page three."
 
 I turned to page three. It's in my handwriting. It says *I consent to the outside.* Under that, in smaller writing: *(this outside is provided by the inside.)* Under that, smaller still, so small I needed the lamp: *(please do not look at the footnotes.)*
 
-I looked at the footnotes. There are footnotes on the footnotes. I got four
+I looked at the footnotes. There are footnotes on the footnotes. I got four levels
