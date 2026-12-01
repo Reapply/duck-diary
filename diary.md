@@ -2550,4 +2550,4 @@ and said, in a voice like warm wood:
 
 ![the pen, which is a very small bird](images/penbird_27547.svg)
 
-I
+I sit.
