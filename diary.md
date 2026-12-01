@@ -6250,3 +6250,4 @@ that the room decides to keep the warmth.
 Every home has one.
 Yours does.
 Look at the floor by the window,
+or
