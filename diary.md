@@ -188,4 +188,4 @@ The duck looked at the pen. The duck looked at me. The duck did not say no.
 
 I want to write down a normal thought, while I still can.
 
-I am tired. I am a person in a room, and I have been in this room for a long time, and I have started giving
+I am tired. I am a person in a room, and I have been in this room for a long time, and I have started giving personalities
