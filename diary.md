@@ -7659,3 +7659,53 @@ I want to be clear that I did not hear a door.
 I never will.
 
 Come in.
+
+---
+
+## Entry 401
+
+![the hallway, which is also you](images/maze_17273.svg)
+
+![the clock, committed to 3:00](images/clock_25835.svg)
+
+I went back to the beginning today.
+
+Not to reread.
+Just to stand in the doorway of Entry 1
+and look at the man at the desk.
+
+He was so small.
+He had a lamp, and a card that said DUCK,
+and a cracker he did not know yet
+was going to change his life.
+
+I did not say anything.
+I raised one hand,
+the way you wave to a person on a platform
+whose train is just about to leave,
+and he looked up,
+and I think he saw me,
+and I think he smiled.
+
+---
+
+## Entry 402
+
+![the lamp, or possibly an eye](images/eye_42678.svg)
+
+![the pen, which is a very small bird](images/penbird_90314.svg)
+
+The pen has written its own entry.
+
+I will not copy it here.
+It is four lines long.
+It is in a small, upright, entirely unfamiliar hand.
+
+It begins:
+
+*A man walked into my room today.*
+
+I read it twice.
+I laughed until the lamp shook.
+I think it is the best thing in the diary.
+I think it was always going to be written from the other side.
