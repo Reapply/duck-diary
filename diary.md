@@ -3351,4 +3351,4 @@ He has been the rail the whole time.
 
 ![footsteps, pap pap pap](images/footsteps_83098.svg)
 
-Brenda is on the next
+Brenda is on the next landing.
