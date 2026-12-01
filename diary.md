@@ -355,4 +355,4 @@ I have started to wonder if the room is the thing getting smaller, or if *I* am 
 
 ---
 
-## Entry 25
+## Entry 25 —
