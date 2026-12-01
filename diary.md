@@ -5430,4 +5430,4 @@ and the lamp leaned in,
 and the whole house,
 every layer,
 every Tuesday,
-every small and
+every small and ridiculous
