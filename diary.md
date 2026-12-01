@@ -158,4 +158,4 @@ I can hear them.
 
 Not words. Just the *shape* of words. A low, administrative murmuring, the sound of a committee that has been going for years and has lost track of the agenda. Gary is making his points. I can tell it's Gary because he keeps saying the same thing louder.
 
-Brenda is
+Brenda is not
