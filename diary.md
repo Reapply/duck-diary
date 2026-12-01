@@ -3884,4 +3884,4 @@ And the diary is a duck, walking in.
 
 I want to be clear
 
-that I did not
+that I did not hear
