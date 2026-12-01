@@ -640,4 +640,4 @@ Each lap I leave something behind. Lap one I left my certainty. Lap two I left m
 
 The word is *chair.* I got it back. It cost me my middle name.
 
-I do not remember my middle name. It was on
+I do not remember my middle name. It was on the
