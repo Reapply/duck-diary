@@ -5170,4 +5170,4 @@ It is the only policy I have ever had.
 
 ![a moon, for the night shift](images/moon_22033.svg)
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_89067.svg)
