@@ -1980,4 +1980,4 @@ I will tell you what I know.
 
 I know the lamp is kind.
 I know the walls are loud because they love the room.
-I
+I know
