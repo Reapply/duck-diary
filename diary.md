@@ -9432,3 +9432,10 @@ I sat with the clock for an hour and asked it what time it is. It said, in a voi
 ![the floor, in tiles](images/tiles_60419.svg)
 
 I found the walls writing letters to each other, in the damp, in tiny, looping, plaster-coloured script. Gary to Brenda: *dear B, I held the whole room today and nobody noticed. It was lovely.* Brenda to Gary: *dear G, I noticed.* They have been writing to each other for years. I put them in the drawer inside the drawer. It is the best correspondence I have ever read.
+---
+
+## Entry 539
+
+![a keyhole, for a door that was never locked](images/keyhole_30888.svg)
+
+Tuesday's cat has had kittens. They are small, soft, golden, and shaped like afternoons. There are seven of them. They are named *Wednesday, Thursday, Friday, Saturday, Sunday, Monday,* and one, very quiet, at the back, who is just called *Later.* They sleep in a heap on the duck. I would like it known that I have never been happier, and have never felt so *scheduled.*
