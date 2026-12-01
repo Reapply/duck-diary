@@ -5096,4 +5096,4 @@ and they are.
 
 ![a very official duck](images/bathduck_27652.svg)
 
-![the lamp, or
+![the lamp, or possibly
