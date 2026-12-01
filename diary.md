@@ -1167,4 +1167,4 @@ holding the whole sheet up.
 
 "I know, Gary."
 
-"Don't tell Brenda I
+"Don't tell Brenda I said
