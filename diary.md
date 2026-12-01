@@ -2664,4 +2664,4 @@ I stand.
 The chair, which has held so much, lets me go without a sound.
 
 I walk to the wall.
-I put my hand on
+I put my hand on Gary.
