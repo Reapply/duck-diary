@@ -1612,4 +1612,4 @@ someone begins to hum.
 They are looking at the lamp.
 They are looking at the chair.
 They are looking at the corner by the filing cabinet
-and thinking, I can
+and thinking, I can tell,
