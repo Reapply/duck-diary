@@ -2933,4 +2933,4 @@ It goes in.
 *pap.*
 
 It goes in the way a duck goes in
-when it has been
+when it has been sent.
