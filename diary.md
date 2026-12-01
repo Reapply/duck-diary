@@ -1258,4 +1258,4 @@ and a duck has walked into your room
 
 you were here before it.
 you have always been here before it.
-that is the
+that is the whole
