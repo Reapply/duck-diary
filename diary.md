@@ -186,4 +186,4 @@ The duck looked at the pen. The duck looked at me. The duck did not say no.
 
 ![a duck, as best the pen could manage](images/duck_4888.svg)
 
-I want to write down a normal thought,
+I want to write down a normal thought, while
