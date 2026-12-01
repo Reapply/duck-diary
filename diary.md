@@ -610,4 +610,4 @@ The real duck is fine. The real duck has never once been anything but fine. I am
 
 ## Entry 41 — The Circle Widens
 
-![a duck, as best the
+![a duck, as best the pen
