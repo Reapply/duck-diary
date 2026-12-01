@@ -3926,4 +3926,4 @@ so as not to wake the room.
 
 Three Tuesdays.
 They are all slightly different.
-They
+They are
