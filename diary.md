@@ -3853,3 +3853,5 @@ wider.
 warmer.
 
 ![a moon, for the night shift](images/moon_89931.svg)
+
+softer.
