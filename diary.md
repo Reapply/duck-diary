@@ -477,4 +477,4 @@ I don't know. I'm not going to figure it out. I'm putting it down with the lamp 
 
 The office is behind me. I can still hear the walls, faintly, resuming their meeting. Gary is making a point. Brenda is denying something. The Ceiling is sighing at the next person, whoever that is, I hope they have a duck.
 
-I'm leaving the diary here, on the desk, under the lamp. It can
+I'm leaving the diary here, on the desk, under the lamp. It can stay.
