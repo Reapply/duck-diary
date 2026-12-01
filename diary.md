@@ -172,4 +172,4 @@ The duck stood next to me, with its head tilted, and listened to the wall too. I
 
 I have noticed that I am writing a lot.
 
-I do not know how many entries there are. I have lost count, and I'm afraid to count, because counting would make it a number, and a number would be a deadline. The diary has gotten longer than I intended. It has gotten longer than the
+I do not know how many entries there are. I have lost count, and I'm afraid to count, because counting would make it a number, and a number would be a deadline. The diary has gotten longer than I intended. It has gotten longer than the *room.*
