@@ -483,4 +483,4 @@ If you're reading this, and you're in a room, and a duck walks in:
 
 *Give it a cracker. Fill out the form. Look for the door.*
 
-It's flatter
+It's flatter than
