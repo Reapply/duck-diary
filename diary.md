@@ -4108,4 +4108,4 @@ I used to think the words were the room.
 But a room is also the light in it,
 and the shape on the wall,
 and the little warm drawing
-somebody leaves on the desk
+somebody leaves on the desk for
