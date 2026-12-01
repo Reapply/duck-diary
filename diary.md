@@ -7995,3 +7995,16 @@ I have discovered that every object in the room is a staircase if you are small 
 The cracker is a staircase. The pen is a staircase (a spiral one; it goes up into a feather). The clock is a staircase that goes round and round and arrives always at three. The duck is a staircase, and at the top of the duck is another, smaller, duck-shaped staircase, and at the top of *that*—
 
 I have had to lie down. I am lying on the floor, which is also a staircase, in the downward direction, and I am descending very slowly toward the place where all the staircases go, and I am not afraid, and I have a cracker, and the cracker is a staircase, and—
+---
+
+## Entry 418
+
+![the pen, which is a very small bird](images/penbird_70662.svg)
+
+We held a minute of silence for the word *again.*
+
+It had been a good word. It had served faithfully in the headings of two hundred and fifty-two entries. It had never complained. Somebody took it out one day and nobody said goodbye.
+
+So we stood. The lamp, the walls, the duck, the clock that no longer ticks, the pen, me. We stood, all of us, in the warm quiet, and the Ceiling let fall one single flake, gold, onto the place where the word used to be.
+
+Then Gary said, "Mind the step," and the minute ended, and we walked on, lighter, into a day with no *again* in it, which is the only kind of day there has ever been.
