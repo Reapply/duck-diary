@@ -3967,4 +3967,4 @@ and the page is warm.
 
 ## Entry 242
 
-![the drawer
+![the drawer inside
