@@ -184,4 +184,4 @@ The duck looked at the pen. The duck looked at me. The duck did not say no.
 
 ## Entry 13 — A Brief Lucid Moment
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_4888.svg)
