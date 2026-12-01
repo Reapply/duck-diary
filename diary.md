@@ -1397,3 +1397,5 @@ and is the thing the sun was a hat for.
 ![a window onto the next room](images/window_43031.svg)
 
 I am very small and very warm and it is fine.
+
+---
