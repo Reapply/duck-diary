@@ -3476,4 +3476,4 @@ I did not draw it.
 I do not remember anyone drawing it.
 It was simply there, the way a word is there after you have said it too many times.
 
-![the floor, in
+![the floor, in tiles](images/tiles_75490.svg)
