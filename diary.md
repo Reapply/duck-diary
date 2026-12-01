@@ -4366,4 +4366,4 @@ that has just been told it was loved.
 
 ![the circle](images/circle_3154.svg)
 
-![the circle, in
+![the circle, in bloom](images/mandala_83186.svg)
