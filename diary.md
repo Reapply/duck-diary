@@ -4032,4 +4032,4 @@ It says:
 
 ## Entry 246
 
-![the pen, which is a
+![the pen, which is a very
