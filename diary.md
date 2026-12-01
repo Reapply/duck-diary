@@ -2339,4 +2339,4 @@ There is no bottom to it.
 There never was.
 
 But I have found, down here,
-in the long warm
+in the long warm spiral
