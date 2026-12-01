@@ -6079,4 +6079,4 @@ A host says *there is a cracker,*
 and *sit anywhere,*
 and *don't mind Gary,*
 and then gets out of the way
-of whatever is about to
+of whatever is about to be
