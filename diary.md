@@ -4916,3 +4916,5 @@ and a duck is only a very small way of saying
 ![the lamp, as seen by the lamp](images/sunburst_92274.svg)
 
 ![the staircase](images/spiral_18823.svg)
+
+![footsteps](images/footsteps_25050.svg)
