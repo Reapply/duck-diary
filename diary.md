@@ -3397,4 +3397,4 @@ in dust, and weight, and long patience.
 *It only keeps company.*
 
 I look up.
-For the
+For the first
