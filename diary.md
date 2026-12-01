@@ -5697,4 +5697,4 @@ I kept writing.
 
 The door is open.
 
-I walk
+I walk through
