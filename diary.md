@@ -5272,4 +5272,4 @@ underlined twice:
 I looked through the window.
 
 In the next room there was a man at a desk,
-writing in
+writing in a
