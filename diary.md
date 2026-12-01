@@ -4556,4 +4556,4 @@ The new duck takes its first steps across the floor.
 
 *pap.*
 
-It
+It stops.
