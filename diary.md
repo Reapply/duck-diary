@@ -286,4 +286,4 @@ The duck looked at me for a very long time. Then it turned its head, slowly, and
 
 I understand. I understand *completely.* I do not understand at all.
 
-I think the answer is either "everything" or "nothing," and I think the duck's great strength is that those two answers sound exactly
+I think the answer is either "everything" or "nothing," and I think the duck's great strength is that those two answers sound exactly the
