@@ -1010,4 +1010,4 @@ It says nothing a little closer this time.
 It is still here.
 
 It has chosen the corner.
-It has chosen *my*
+It has chosen *my* corner.
