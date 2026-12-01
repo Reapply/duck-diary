@@ -4410,4 +4410,4 @@ who has just decided to follow.
 
 Entry two hundred.
 
-I would like to take a
+I would like to take a moment.
