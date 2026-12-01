@@ -5065,4 +5065,4 @@ Quiet.
 The outside, the real one, with the committee-free sky,
 and a very small light on the largest peak
 that is either the sun
-or a
+or a lamp
