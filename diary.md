@@ -3920,4 +3920,4 @@ so as not to wake the room.
 
 ![Tuesday](images/tuesday_7050.svg)
 
-![the
+![the clock,
