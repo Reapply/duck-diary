@@ -1976,4 +1976,4 @@ It smells a little like a cracker.
 
 ![the lamp, leaning in](images/lamp_8626.svg)
 
-I will tell
+I will tell you
