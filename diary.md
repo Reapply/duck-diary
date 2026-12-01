@@ -6275,4 +6275,4 @@ I want to be clear that I did not hear a door.
 
 It looked at the tiles.
 It looked at the stars.
-It
+It looked
