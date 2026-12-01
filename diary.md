@@ -2332,4 +2332,4 @@ He writes:
 ![a feather left on the desk](images/feather_24945.svg)
 
 I am the duck.
-I am the one
+I am the one who
