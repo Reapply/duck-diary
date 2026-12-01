@@ -5910,3 +5910,5 @@ in the same worn red ink:
 ![the hallway, which is also you](images/maze_69310.svg)
 
 ![the lamp, or possibly an eye](images/eye_75914.svg)
+
+A
