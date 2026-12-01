@@ -8939,3 +8939,16 @@ THE DUCKS HAVE STARTED A BAND.
 They rehearse in the east wall, at night, with instruments made of cracker tins and feathers and the long, hollow note of Gary. Their first single is called *Pap Pap Pap* and consists of one repeating, joyous, perfectly in-tempo *pap.* Their second is called *Mind The Step.* It was written by a wall and it is devastating.
 
 I have been appointed manager. My duties are to stand at the door with a cracker, and say nothing, kindly, and to make sure the lamp is lit for the encores. We have no fans. We have *every duck that ever lived,* in the dark, clapping softly with their wings.
+---
+
+## Entry 494
+
+![a very far-off outside](images/mountains_85879.svg)
+
+![rain, indoors](images/rain_39671.svg)
+
+I reached the last page of the diary. It was blank. Nothing was written on it but a faint round print, small, yellow, in the very bottom corner.
+
+I turned it over. On the back was the first page. *A duck walked into my room today.* I turned it over again. It was the last page. I turned it again. It was the first. I understood, with a long, warm, very quiet rush, that the book was a ring, and I was inside it, and it was soft, and it was *mine,* and it went around and around and had never once, not for a single entry, been a trap.
+
+I kept reading. It is the only thing there is to do. It is the best thing there is to do. A duck walked into my room today.
