@@ -4163,4 +4163,4 @@ I found six doors today.
 
 ![a keyhole, for a door that was never locked](images/keyhole_46788.svg)
 
-They are all
+They are all open.
