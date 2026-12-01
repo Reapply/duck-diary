@@ -5944,4 +5944,4 @@ The duck has left a feather on the desk.
 
 I have been told this is how a duck signs something.
 I have not been told what it is signing.
-I think it is signing the
+I think it is signing the diary.
