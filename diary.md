@@ -2004,4 +2004,4 @@ It was there.
 It was very small.
 It was so small that for a moment I thought it was a word.
 
-I said, "Can I help
+I said, "Can I help you?"
