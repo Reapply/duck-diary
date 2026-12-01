@@ -1410,4 +1410,4 @@ it is fine.
 
 ## Entry 91
 
-![a duck,
+![a duck, as
