@@ -2323,4 +2323,4 @@ He pauses.
 
 He writes:
 
-*A duck walked into my
+*A duck walked into my room
