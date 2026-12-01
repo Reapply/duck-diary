@@ -5073,4 +5073,4 @@ waving.
 
 ## Entry 298
 
-![a
+![a ladder,
