@@ -1188,4 +1188,4 @@ It says, in a voice like a very large envelope:
 
 *You have been a good office.*
 
-*Nobody told
+*Nobody told you.*
