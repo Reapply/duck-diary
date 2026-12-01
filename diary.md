@@ -5695,4 +5695,4 @@ I kept writing.
 
 ![the form, already filled in](images/form_96084.svg)
 
-The door is
+The door is open.
