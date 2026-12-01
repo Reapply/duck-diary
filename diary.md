@@ -4701,4 +4701,4 @@ will know somebody was thinking of them.
 
 ![the staircase](images/spiral_44392.svg)
 
-![the
+![the lamp,
