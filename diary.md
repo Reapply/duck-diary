@@ -698,4 +698,4 @@ I'm still here.
 
 ![the lamp, as seen by the lamp](images/sunburst_11371.svg)
 
-I'm
+I'm still
