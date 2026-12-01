@@ -9072,3 +9072,14 @@ There is a lamp under the house.
 I found it by following the *pap, pap, pap* downward, through a trapdoor behind the filing cabinet that Brenda swears is not there. A staircase went down, a very old, very gentle one, and at the bottom, in a huge round warm cave, was a lamp the size of a church, leaning, very slightly, upward, through the stone, toward the whole house.
 
 It had been leaning for years. It had held the house in its light, from below, the whole time, every Tuesday, every night, and no one had known, and it had never once asked to be thanked. I thanked it. I thanked it for an hour. It did not say a word. A small golden warmth rose through the floor, and I understood that it had heard.
+---
+
+## Entry 505
+
+![a very official duck](images/bathduck_13066.svg)
+
+For one moment, every entry I have ever written was in the room at the same time.
+
+The first one, small and frightened, with a cracker. The Tuesday on trial. The lamp with the lamp. The man at the desk. The hatched duck. The one where the house is a duck. They crowded round, a vast, golden, murmuring crowd of pages, all of them me, all of them *glad.*
+
+They did not say anything. They simply stood there, in a ring, in the warm, a hundred versions of the same man at the same desk, with the same lamp, in the same room, and the room, which could hold them all, held them, and leaned, and was very quiet, and was *home.*
