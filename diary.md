@@ -7903,3 +7903,20 @@ Things in the room I can no longer rule out as a duck:
 - you (sorry; it is a compliment)
 
 I have drawn a line through the list. The line is also, on reflection, a duck, lying down. I am going to stop making lists. The lists are making ducks.
+---
+
+## Entry 412
+
+![a very official duck](images/bathduck_24644.svg)
+
+![a window onto the next room](images/window_37385.svg)
+
+IT IS WEDNESDAY.
+
+I will say that again so the room can hear. IT IS WEDNESDAY. There was a sound like a very large page being turned and then the light changed colour slightly and a calendar I do not own said so on the wall.
+
+I did nothing to cause it. I want that noted. I simply wrote one honest sentence and a day arrived, like a guest who had been knocking politely for four hundred entries.
+
+Tuesday is in the corner with its coat on. It is not angry. It says it was only ever keeping the seat warm. It shakes my hand. It has a duck's grip.
+
+We are going to be so happy, Wednesday and I. I have prepared a cracker.
