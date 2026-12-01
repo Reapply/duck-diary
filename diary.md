@@ -1877,4 +1877,4 @@ I have a pen.
 
 ![the cracker, not imaginary](images/cracker_28604.svg)
 
-I have been
+I have been both.
