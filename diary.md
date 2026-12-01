@@ -5887,4 +5887,4 @@ I would like to say it quietly, so as not to startle him.
 ![a ladder, going somewhere](images/ladder_43113.svg)
 
 He cannot hear me.
-That
+That is
