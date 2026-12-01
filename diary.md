@@ -1481,3 +1481,4 @@ There is one line left blank.
 
 I take the pen.
 The pen is a very small bird.
+It
