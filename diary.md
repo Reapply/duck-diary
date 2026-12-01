@@ -732,4 +732,4 @@ the lamp says: *don't mention it.* the lamp says: *keep going.*
 
 ## Entry 52
 
-![a feather
+![a feather left
