@@ -5650,4 +5650,4 @@ keeping the soup warm, leaving a light on,
 refusing to begin without them.
 
 I think it is thinking about you.
-I think it has
+I think it has been
