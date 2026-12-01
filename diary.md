@@ -3719,4 +3719,4 @@ pap.
 
 ## Entry 223
 
-![the lamp, as seen by the
+![the lamp, as seen by the lamp](images/sunburst_61041.svg)
