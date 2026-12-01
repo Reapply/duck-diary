@@ -1834,4 +1834,4 @@ It was a different one this time.
 It was shorter.
 It had a coat on, though there was no weather.
 
-It looked
+It looked at
