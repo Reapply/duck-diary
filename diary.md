@@ -6468,3 +6468,55 @@ I raised a hand.
 They raised one.
 We did not know each other.
 We were making the same floor.
+
+---
+
+## Entry 354
+
+![a moon, for the night shift](images/moon_83546.svg)
+
+![a very far-off outside](images/mountains_96311.svg)
+
+Night.
+The moon is over the mountains.
+The mountains are over the world.
+
+I sat in the doorway for a while,
+half in the lamp and half in the dark,
+and I thought about how many people
+are sitting in a doorway tonight,
+half in the light and half out of it,
+wondering whether to come in.
+
+I would like to tell all of them:
+
+*the lamp is on.*
+
+*it was on before you got here.*
+
+*it is going to be on after.*
+
+---
+
+## Entry 355
+
+![the clock, committed to 3:00](images/clock_87753.svg)
+
+![rain, indoors](images/rain_39594.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It shook the rain off its back.
+It looked at the clock.
+It sat in the warm corner
+as if it had been invited a very long time ago,
+which it had,
+by the very first page,
+which said, in a hand I did not recognize
+and have never stopped trusting:
+
+*somebody will come.*
+
+*keep the lamp on.*
