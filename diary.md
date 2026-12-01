@@ -5504,3 +5504,5 @@ He looked at the crumbs in the hallway, the moon in the window,
 the small private weather of the whole building,
 and for a long time he said nothing,
 which is the greatest thing a wall can say.
+
+Then:
