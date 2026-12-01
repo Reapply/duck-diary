@@ -6151,4 +6151,4 @@ So I will keep setting it out.
 
 ![the pen, which is a very small bird](images/penbird_16630.svg)
 
-![the floor,
+![the floor, in
