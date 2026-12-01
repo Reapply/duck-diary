@@ -1505,4 +1505,4 @@ Whoever is in the room is the duck.
 Whoever walks in is the one who is in the room.
 The door is the color of the wall
 because it is the wall
-because it is whoever is looking at
+because it is whoever is looking at it.
