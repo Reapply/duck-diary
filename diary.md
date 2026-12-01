@@ -3225,4 +3225,4 @@ and
 
 out
 
-and the
+and the lamp
