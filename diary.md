@@ -4883,4 +4883,4 @@ It is full of small lights.
 
 I have stopped asking what any of it means.
 It means that it is Tuesday,
-and
+and warm,
