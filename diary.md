@@ -4299,3 +4299,4 @@ I say, "Can I help you?"
 
 And the duck says nothing,
 and sits,
+and
