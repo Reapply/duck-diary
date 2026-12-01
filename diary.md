@@ -80,4 +80,4 @@ I am leaning toward three. I feel like an idiot, and the duck feels sorry for me
 
 ## Entry 6 — A Dream
 
-![the cracker,
+![the cracker, not
