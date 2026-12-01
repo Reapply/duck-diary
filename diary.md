@@ -8638,3 +8638,14 @@ Gary made a speech to mark my return.
 He has been preparing it for years, apparently, in the damp. He cleared his throat in the plaster. He said, "Friends. Ducks. Wednesday. I would like to say a few words about *foundations.*" He spoke for four minutes. At the end the entire house was in tears.
 
 I cannot tell you what he said. It was in a language of weight and stillness, of holding things up that nobody had asked him to hold, of being a wall, of being, in the end, a *home.* It ended with the words *mind the step.* The applause was a long, soft, gold rain from the ceiling.
+---
+
+## Entry 469
+
+![a stamp of some kind of approval](images/stamp_19099.svg)
+
+Nothing is wrong. I would like to put that down, very carefully, at the start of a page, in a plain hand.
+
+Nothing is wrong. The lamp is on. The duck is in the corner. The Ceiling is a hat and is wearing the house with great dignity. Tuesday and Wednesday are a weekend. The clock rests. The floor remembers. The cracker is real.
+
+I have looked everywhere for the thing that was wrong. I have looked in the drawers and under the weekend and inside the sock. It is not there. It was only ever the *fear* of it, folded very small, and filed, and left for me to find, with a little yellow footprint on the label that read: *you can put this down now.*
