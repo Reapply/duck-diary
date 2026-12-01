@@ -5473,4 +5473,4 @@ I said, "Go on."
 
 He said, "I would like to apologize for the factory."
 
-I said, "It
+I said, "It was
