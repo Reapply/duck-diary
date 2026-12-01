@@ -5168,4 +5168,4 @@ It is the only policy I have ever had.
 
 ## Entry 302
 
-![a moon, for
+![a moon, for the
