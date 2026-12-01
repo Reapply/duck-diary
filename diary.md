@@ -5783,4 +5783,4 @@ and so are you.
 
 ![rain, indoors](images/rain_30767.svg)
 
-![a
+![a constellation
