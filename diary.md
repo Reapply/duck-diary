@@ -6229,4 +6229,4 @@ the way a duck walks toward a window.
 
 ## Entry 345
 
-![the
+![the circle,
