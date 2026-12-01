@@ -2982,4 +2982,4 @@ The room was only ever as large as the next line.
 
 I am writing slower now.
 
-Not because I
+Not because I am
