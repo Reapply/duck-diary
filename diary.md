@@ -3990,4 +3990,4 @@ and letting you go.
 
 ## Entry 243
 
-![the floor,
+![the floor, thinking](images/waves_80479.svg)
