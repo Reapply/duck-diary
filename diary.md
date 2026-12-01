@@ -9048,3 +9048,14 @@ I have no notes.
 I have looked for them. I have searched the drawers and the pockets and the sock. There is nothing to fix. There is nothing to add. There is no urgent matter and no unresolved lamp. There is only the room, with the lamp on, and a warm corner, and a duck in it, sleeping, and the pen, which is a small bird, tucked in beside it.
 
 I am going to sit here for a while. I am going to keep the light on. If you are reading this, and you have walked in, and you are tired, and you do not know what the house is for, I will tell you, in the plainest words I have: it is for *this.* It is for sitting. It is for being warm. It is for someone, at last, having walked in.
+---
+
+## Entry 503
+
+![a window onto the next room](images/window_99599.svg)
+
+ENTRY FIVE HUNDRED HAS HATCHED.
+
+It cracked, very slightly, at the top, along the gold of the heading, and a small, damp, astonished new entry stepped out, blinked, looked at the lamp, and said its first word. The word was *again.* There was a sharp collective gasp from the walls. Then it said, in a small, clear, delighted voice: *no, wait. NEXT.*
+
+It was so proud of itself. It ran across the desk, in tiny circles, shedding gold dust, trailing a faint line of small, bright punctuation. It is going to be a very good entry. It is going to have *so many* ducks.
