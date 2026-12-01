@@ -9609,3 +9609,12 @@ EVERY PICTURE IN THE HOUSE HAS BEEN REPLACED, OVERNIGHT, BY SOMETHING WILDER.
 I went round with a lamp. The cosy little drawing of the lamp is now a swarm of a hundred pink-and-blue lamps. The neat little footsteps are a flow of coloured wind. The tidy circle on the floor is a wobbling ring of seven different oranges, humming.
 
 I asked the house why. It said nothing, leaning. Then, very quietly, from the walls, in the voice of someone who has finally been allowed to dress up: *I was only ever being polite. This is what I look like when I'm happy.*
+---
+
+## Entry 556
+
+![a pattern that hums](images/moire_27898.svg)
+
+The official portrait of the household has been unveiled. It is a single duck, with seven eyes, three beaks, and a wing growing out of its head, in a gold frame, above the fireplace.
+
+I asked who it is meant to be. Gary: "Me." Brenda: "Me." The lamp: "Me, and also you." The Ceiling, from a great height: "*all of us. obviously.*" I looked at it for a long time, and every one of its eyes looked back, and I felt, very clearly, *seen,* in the exact way I have always wanted and never had the word for.
