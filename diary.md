@@ -6282,4 +6282,4 @@ and for the first time I understood the look:
 
 it was not an inspector's.
 It was not a stranger's.
-It
+It was
