@@ -1533,4 +1533,4 @@ all starting the same way.
 
 ## Entry 99
 
-![a moon, for
+![a moon, for the
