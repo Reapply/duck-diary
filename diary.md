@@ -7,3 +7,5 @@
 ## Entry 1 — The Duck
 
 ![a duck, as best the pen could manage](images/duck_8464.svg)
+
+A
