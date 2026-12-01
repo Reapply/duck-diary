@@ -2624,4 +2624,4 @@ because I could not bear to let it fall.
 
 ## Entry 150
 
-![a
+![a duck,
