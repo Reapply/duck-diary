@@ -1601,4 +1601,4 @@ They sit.
 The lamp comes on.
 
 Somewhere in the wall,
-someone begins to
+someone begins to hum.
