@@ -18,4 +18,4 @@ I said, "Can I help you?"
 
 It said nothing, because it is a duck. But it said nothing *in a way that implied it had already read my file.*
 
-I
+I have
