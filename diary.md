@@ -4277,4 +4277,4 @@ when I said everything.
 
 A week of Tuesdays.
 
-I am not afraid
+I am not afraid of
