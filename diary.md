@@ -3876,4 +3876,4 @@ softer.
 
 ## Entry 236
 
-![the circle, wide
+![the circle, wide as
