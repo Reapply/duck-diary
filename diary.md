@@ -4139,4 +4139,4 @@ I am the clerk who stamps them *received.*
 
 A circle inside a circle inside a circle.
 
-And in the very
+And in the very middle,
