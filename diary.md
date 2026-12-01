@@ -676,4 +676,4 @@ It said, "Almost."
 
 I asked, "Almost what?"
 
-The
+The duck
