@@ -328,4 +328,4 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 ---
 
-## Entry 23 — A Letter to the
+## Entry 23 — A Letter to the Concept
