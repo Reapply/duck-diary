@@ -1723,3 +1723,4 @@ all beginning with the same sentence.
 "Whose are these?" they ask.
 
 "Everybody's."
+"Mine
