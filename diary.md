@@ -1961,4 +1961,4 @@ how every office began.
 
 ![a feather left on the desk](images/feather_87318.svg)
 
-Time does the thing
+Time does the thing it
