@@ -1922,4 +1922,4 @@ It does not wait to be asked.
 It has been here before.
 They all have.
 
-"Long day,"
+"Long day," it
