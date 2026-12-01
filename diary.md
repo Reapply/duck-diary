@@ -7434,3 +7434,69 @@ And it said nothing,
 and I understood
 that I had been the one being helped
 all along.
+
+---
+
+## Entry 392
+
+![a ladder, going somewhere](images/ladder_43283.svg)
+
+![the pen, which is a very small bird](images/penbird_36230.svg)
+
+The pen has learned to climb the ladder by itself.
+
+It hops from rung to rung,
+very seriously,
+with the little determined bounce of a creature
+who has decided that the top is worth it.
+
+I did not help.
+I have learned not to.
+
+At the top it sat for a while
+and looked out over the house,
+and then it wrote one line in the air
+that I could not read
+and did not need to.
+
+---
+
+## Entry 393
+
+![the drawer inside the drawer](images/drawers_15763.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_51884.svg)
+
+The drawer inside the drawer has a smaller drawer inside it now.
+
+I did not make it.
+It is the right size for a single folded note.
+
+I put one in.
+It says what I have been trying to say
+for three hundred and ninety-three entries,
+and it is only four words,
+and Gary, reading over my shoulder through the wall,
+said it was the best thing I had ever built.
+
+I did not tell him which four.
+He knows.
+
+---
+
+## Entry 394
+
+![a window onto the next room](images/window_88527.svg)
+
+![the hallway, which is also you](images/maze_16537.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I said, "Can I help you?"
+
+And it said nothing,
+and the pen finished its line,
+and the lamp leaned in,
+and I turned the page.
