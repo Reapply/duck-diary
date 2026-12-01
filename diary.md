@@ -454,3 +454,5 @@ He was not getting to it.
 I put my hand on the handle. It was warm, the way a hand is warm. The duck stood beside me. It did not say it was time. It did not need to. It just stood there, small and certain, a duck with an approved form, patient as a Tuesday.
 
 ---
+
+##
