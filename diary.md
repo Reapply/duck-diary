@@ -2186,3 +2186,4 @@ It goes.
 And I do the thing a duck does.
 
 I sit in the lamp.
+I
