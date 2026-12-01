@@ -643,3 +643,5 @@ The word is *chair.* I got it back. It cost me my middle name.
 I do not remember my middle name. It was on the form. The duck has it. The duck says it will keep it safe, and that it's "in the circle now," and that this is "standard." I'd like to see the standards. The duck says they're in the footnotes. I'm not going back to the footnotes.
 
 ---
+
+##
