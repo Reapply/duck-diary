@@ -130,4 +130,4 @@ Verdict: not guilty. Reason: I was tired. The lamp has been released with no apo
 
 ![the pen, which is a very small bird](images/penbird_42899.svg)
 
-I looked at
+I looked at the
