@@ -4255,4 +4255,4 @@ Thank you.
 Thank you for the light.
 Thank you for leaning in.
 Thank you for not saying anything
-when I
+when I said
