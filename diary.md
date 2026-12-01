@@ -3890,4 +3890,4 @@ that I did not hear a door.
 
 ## Entry 237
 
-![the lamp, or possibly
+![the lamp, or possibly an
