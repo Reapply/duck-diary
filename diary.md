@@ -8516,3 +8516,14 @@ The furniture has called an emergency meeting. The chair is in the chair. The de
 Motion one: that the man be told he is doing fine. Carried. Motion two: that he be given a better cushion. Carried, narrowly (the old cushion objected). Motion three: that the table be allowed to say what it has been thinking for four hundred entries. Carried unanimously. The table said, "It is a very nice room." Everyone wept slightly.
 
 The minutes are in my handwriting. I do not remember taking them. They end: *Adjourned. A cracker was had.*
+---
+
+## Entry 459
+
+![a keyhole, for a door that was never locked](images/keyhole_54897.svg)
+
+I taught the clock to dance.
+
+It was not hard. I simply put on a little music, nobody knows from where, and the clock, which has not ticked since Entry 1, swayed on its nail, and its two golden hands, frozen at a quarter past, rose together like a pair of arms, and it went *round,* in a slow, shy waltz around the room, and I took its hand, and we turned, and the lamp leaned, and the floor kept time.
+
+It stopped when the music stopped. It said nothing. It went back to its nail. It is three o'clock, and a quarter past, and a little bit more, and the little bit more is *me.*
