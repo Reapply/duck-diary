@@ -1,3 +1,3 @@
 # THE DIARY
 
-*Property of the office. If found,
+*Property of the office. If found, please
