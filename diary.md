@@ -3936,4 +3936,4 @@ until the remembering is the person.
 
 ## Entry 240
 
-![the
+![the lamp,
