@@ -2555,4 +2555,4 @@ I sit.
 The first duck sits across from me,
 and the desk between us is very old,
 and the grain in the wood is a spiral,
-and the spiral
+and the spiral is
