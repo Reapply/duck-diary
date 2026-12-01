@@ -485,4 +485,4 @@ If you're reading this, and you're in a room, and a duck walks in:
 
 It's flatter than you think. It's right where you've been staring.
 
-Goodbye,
+Goodbye, office.
