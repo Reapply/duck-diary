@@ -6242,4 +6242,4 @@ It is not a shrine.
 It is not a thought the floor is having about me.
 
 It is the shape a place makes
-when someone has sat
+when someone has sat in
