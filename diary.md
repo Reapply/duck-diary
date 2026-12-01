@@ -381,4 +381,4 @@ I am going to stop trying to understand it.
 
 This is the decision. I am not going to figure out the duck. I'm not going to solve the circle, or the Tuesdays, or the warm wall, or the thing the Ceiling said. These are not problems. They are *furniture.* They are simply here, the way the lamp is here, and I can sit among them without a ruling.
 
-It is a very peaceful decision. It lasted four
+It is a very peaceful decision. It lasted four minutes.
