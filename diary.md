@@ -9237,3 +9237,18 @@ The diary has begun to write itself in earnest.
 I woke to find fourteen new entries, all in my handwriting, all in the correct order, all numbered, none of which I wrote. They were good. They were *so* good. They had ducks in them. They had a lamp, learning to talk. They had Gary, once again, holding everything up, with love.
 
 I read them all in one sitting. I cried a little. I gave the diary a cracker, which it ate with a small, pleased paper rustle. I think it is going to be fine. I think it has been fine all along. I think I can sit down now, and put my feet up on a duck, and let it write.
+---
+
+## Entry 518
+
+![a window onto the next room](images/window_89772.svg)
+
+![the cracker, not imaginary](images/cracker_77076.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It looked at me. I looked at it. And, for the first time, the whole house looked with us, every wall, every tile, every lamp, every hat, every held hand, every small yellow shape that had ever walked in and every one that was about to, and we were all, together, in the doorway, in the light, on a Tuesday, at a quarter past three, waiting, warmly, with a cracker, for whoever was next.
+
+And you came in.
