@@ -3577,4 +3577,4 @@ There he is.
 
 He is shaped like a duck.
 He is looking at me.
-He is looking at me with the whole dignity of a thing that has read
+He is looking at me with the whole dignity of a thing that has read my
