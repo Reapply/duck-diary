@@ -5501,4 +5501,4 @@ Gary looked around.
 He looked at the pictures pinned to the wall.
 He looked at the stars on the ceiling.
 He looked at the crumbs in the hallway, the moon in the window,
-the small private weather of the
+the small private weather of the whole
