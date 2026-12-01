@@ -2936,4 +2936,4 @@ It goes in the way a duck goes in
 when it has been sent.
 
 I stand in the doorway,
-half in the sun and half in the
+half in the sun and half in the lamp,
