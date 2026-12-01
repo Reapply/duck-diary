@@ -800,4 +800,4 @@ I think the blinking was the thing that made it a day.
 
 ## Entry 55
 
-![a duck, as best
+![a duck, as best the
