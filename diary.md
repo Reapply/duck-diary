@@ -2533,4 +2533,4 @@ It said nothing.
 I said, "It is Tuesday."
 
 And the duck, the real one,
-the first
+the first one,
