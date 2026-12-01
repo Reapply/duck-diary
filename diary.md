@@ -7969,3 +7969,18 @@ It was delivered by a very small duck holding a very large envelope. The envelop
 I apologised to the floor for forty minutes. The floor said it had been joking. The floor said it had never once felt anything but supported. The floor said, and I quote, "I just wanted to see if you would stop."
 
 I did not stop. I tiptoed, for the rest of the evening, with enormous love and no improvement in grace.
+---
+
+## Entry 416
+
+![the pen, which is a very small bird](images/penbird_91036.svg)
+
+![the rooms, one of them lit](images/rooms_37042.svg)
+
+The Ceiling has come down to my level.
+
+Not physically. Philosophically. For the first time in the history of the office the Ceiling is *eye to eye* with me, which is architecturally impossible and which I am choosing to accept.
+
+It said: "I would like to apologise for the dust." I said it was fine. It said: "It was a lot of dust." I said it was, honestly, a lot of dust. We bonded over this. We have since developed a language of small falling flakes.
+
+I now know eleven words in Ceiling. *Yes* is gold. *No* is grey. *I love you* is a very slow plaster sigh and I am not ready to describe it.
