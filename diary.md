@@ -993,4 +993,4 @@ I want to be clear that I did not hear a door.
 
 It was there.
 
-It was there the
+It was there the way
