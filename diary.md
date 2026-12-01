@@ -1463,4 +1463,4 @@ The duck sits.
 The room sighs, all of it, a long warm sigh like a building exhaling after a very long day,
 and somewhere in the wall,
 very faintly,
-Brenda
+Brenda says:
