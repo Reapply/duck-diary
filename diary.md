@@ -1946,4 +1946,4 @@ to a load-bearing wall.
 
 ## Entry 117
 
-![the lamp, as seen by
+![the lamp, as seen by the
