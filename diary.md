@@ -118,4 +118,4 @@ I have put the lamp on trial.
 
 It is the only way. The lamp has been in a suspicious position, and nobody else is going to hold it accountable. Gary has volunteered to be the judge. I have declined, because Gary once tried to convict a spreadsheet of arson.
 
-I am the judge. The Duck is the prosecutor. The duck, the real duck, is the jury, and also the defendant's only character witness, because it has been sitting in the lamp's light all week and refuses to say
+I am the judge. The Duck is the prosecutor. The duck, the real duck, is the jury, and also the defendant's only character witness, because it has been sitting in the lamp's light all week and refuses to say anything
