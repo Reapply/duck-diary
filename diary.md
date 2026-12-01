@@ -5231,4 +5231,4 @@ It leaves a small dark shape on the page
 that Gary says is a factory,
 and that I think is a pair of clouds
 that have decided, after a long afternoon,
-to shake
+to shake hands.
