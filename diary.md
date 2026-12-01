@@ -3200,4 +3200,4 @@ door.
 
 ## Entry 189
 
-![the cracker,
+![the cracker, not
