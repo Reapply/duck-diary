@@ -756,4 +756,4 @@ i think it says
 
 *It's Tuesday.*
 
-*(It's always
+*(It's always been
