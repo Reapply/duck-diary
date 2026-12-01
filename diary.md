@@ -1421,3 +1421,5 @@ it is
 ![a stamp of some kind of approval](images/stamp_86362.svg)
 
 i
+
+---
