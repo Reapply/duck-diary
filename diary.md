@@ -5033,4 +5033,4 @@ He was moved.
 
 ![rain, indoors](images/rain_88084.svg)
 
-It rained in
+It rained in the
