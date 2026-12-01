@@ -7882,3 +7882,24 @@ I knew at once. Brenda, in Gary's position, held up the ceiling with a small, sp
 I asked what was going on. Both said, in each other's voices, "Nothing, and I have never said that."
 
 The Ceiling watched the whole thing and held its tongue, which, for a ceiling, means a very long silence full of plaster. I think it arranged it. I think it wanted to see if we would notice. We noticed. We are noticing now. We are the noticing.
+---
+
+## Entry 411
+
+![the lamp, as seen by the lamp](images/sunburst_84588.svg)
+
+Things in the room I can no longer rule out as a duck:
+
+- the lamp (leans like one)
+
+- the chair (quiet, loyal, possibly yellow under the cushion)
+
+- the form (it pecks at my pen)
+
+- the diary itself (I keep finding it in the corner)
+
+- me (see Entry 406)
+
+- you (sorry; it is a compliment)
+
+I have drawn a line through the list. The line is also, on reflection, a duck, lying down. I am going to stop making lists. The lists are making ducks.
