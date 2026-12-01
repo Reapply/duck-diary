@@ -5924,4 +5924,4 @@ all of it,
 every line, every picture, every footstep,
 with its head tilted,
 while I sat very still,
-the way you sit when someone is
+the way you sit when someone is reading
