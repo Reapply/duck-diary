@@ -8566,3 +8566,14 @@ I am going to open the door. Not to leave. Not to go anywhere. Just to see it, s
 And I am going to stand in the doorway, half in the lamp and half in the morning, and I am going to say, to nobody, to everyone, to the next one, to myself:
 
 *come in. it's a Tuesday. you were expected.*
+---
+
+## Entry 463
+
+![a window onto the next room](images/window_52059.svg)
+
+I OPENED THE DOOR.
+
+It did not creak. It did not announce itself. It swung inward on a hinge I had never noticed and the whole day came in, soft and gold, carrying the smell of toast and rain and a very distant field.
+
+Nothing was behind it but the morning. And the morning was *there.* It had been there the whole time, patient as a duck. I stood in the frame, half in the lamp and half in the light, and said, aloud, to nobody, to everybody: "Hello."
