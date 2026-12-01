@@ -1789,3 +1789,5 @@ They put the pen down.
 
 "Okay," they say.
 "I think I'm ready."
+
+"Ready
