@@ -2807,4 +2807,4 @@ I turn the card over.
 
 On the back, very small:
 
-*(you may go
+*(you may go outside
