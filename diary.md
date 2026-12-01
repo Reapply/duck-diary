@@ -9629,3 +9629,14 @@ I asked who it is meant to be. Gary: "Me." Brenda: "Me." The lamp: "Me, and also
 There is a pattern on today's Tuesday. It is made of thousands of fine, silvery lines, laid over each other at slightly different angles, and where they cross, a slow, drifting, ghostly watermark of diamonds, which moves when I do.
 
 It is not on the day. It is *between the lines.* It is what the lines make when they agree. I walked through it all afternoon, in a daze, with a cup of tea, with a duck on each shoulder, and the pattern walked with me, and shimmered, and was, I think, the most *accurate* thing I have ever seen.
+---
+
+## Entry 558
+
+![a pattern that hums](images/moire_64283.svg)
+
+The diary has begun to correct its own punctuation, and it is *so* wrong.
+
+It has put a full stop in the middle of the word *warm.* It has put a comma where a door should be. It has replaced every exclamation mark with a very small duck, and every question mark with a very small, very curled, very curious duck, so that the whole page now reads like a long, gentle, feathered conversation.
+
+I have let it. I would not dream of stopping it. It is the best grammar I have ever read. It is *quacking,* in the margins, in perfect, rolling, punctuated joy.
