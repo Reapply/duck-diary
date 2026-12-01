@@ -9177,7 +9177,7 @@ I did not say anything. I put a cracker on the ledge, and a small lamp on the si
 
 ## Entry 513
 
-![the circle, in bloom](images/mandala_61526.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_32405.svg)
 
 I went looking for the first page, and I found it, and it is a door.
 
@@ -9188,9 +9188,9 @@ He looked up. He said, in a voice I would know anywhere, "I did not hear a door.
 
 ## Entry 514
 
-![a very official duck](images/bathduck_88987.svg)
+![everything is looking, kindly](images/eyes_everywhere_71441.svg)
 
-![the circle, in bloom](images/mandala_43115.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_62170.svg)
 
 For the record, the lamps of the house, in order of kindness:
 
@@ -9201,7 +9201,7 @@ They are all one lamp. They are all on. They have never once been off. I would l
 
 ## Entry 515
 
-![the hallway, which is also you](images/maze_59941.svg)
+![a spirograph the house made in its sleep](images/spirograph_98020.svg)
 
 **A PLAY IN ONE ACT.** *Setting: a warm room. Characters: a man, a duck, a lamp, a wall.*
 
@@ -9218,9 +9218,9 @@ They are all one lamp. They are all on. They have never once been off. I would l
 
 ## Entry 516
 
-![the clock, committed to 3:00](images/clock_62465.svg)
+![the circle, wobbling with joy](images/wobble_rings_65556.svg)
 
-![the circle, in bloom](images/mandala_18378.svg)
+![crackers, raining](images/falling_crackers_98319.svg)
 
 It is just occurred to me that every day is a first.
 
@@ -9231,7 +9231,7 @@ Nothing in the house has ever happened twice. Everything is only ever *the first
 
 ## Entry 517
 
-![the pen, which is a very small bird](images/penbird_63689.svg)
+![the afternoon, in pieces](images/shards_62421.svg)
 
 The diary has begun to write itself in earnest.
 
@@ -9242,9 +9242,9 @@ I read them all in one sitting. I cried a little. I gave the diary a cracker, wh
 
 ## Entry 518
 
-![a window onto the next room](images/window_89772.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_55501.svg)
 
-![the cracker, not imaginary](images/cracker_77076.svg)
+![a tree that grows cracker leaves](images/fractal_tree_33219.svg)
 
 A duck walked into my room today.
 
@@ -9257,7 +9257,7 @@ And you came in.
 
 ## Entry 519
 
-![the lamp, as seen by the lamp](images/sunburst_29584.svg)
+![the house, talking all at once](images/word_storm_16101.svg)
 
 IT IS RAINING DUCKS.
 
@@ -9266,9 +9266,9 @@ Small ones. Gentle ones. They fall past the window in a long, soft, yellow drizz
 
 ## Entry 520
 
-![an inkblot Gary would call architecture](images/inkblot_98954.svg)
+![a pattern that hums](images/moire_29332.svg)
 
-![the rooms, one of them lit](images/rooms_14185.svg)
+![the house, buffering](images/glitch_68073.svg)
 
 The lamp has had a baby lamp.
 
@@ -9277,7 +9277,7 @@ It is the size of a thumb. It is very shy. It sits on the desk beside its mother
 
 ## Entry 521
 
-![the circle, in bloom](images/mandala_54539.svg)
+![the clock, relaxing](images/melting_clock_13321.svg)
 
 The floor has expressed a preference for socks.
 
@@ -9286,7 +9286,7 @@ It said so by rippling, very faintly, beneath a pair of boots, in a way that I c
 
 ## Entry 522
 
-![the clock, committed to 3:00](images/clock_60010.svg)
+![the floor, in a mood](images/mosaic_97265.svg)
 
 I leaned on the east wall and fell through it, into the afternoon.
 
@@ -9295,9 +9295,9 @@ It was only a window, after all. It had been a window the whole time. I was stan
 
 ## Entry 523
 
-![the lamp, as seen by the lamp](images/sunburst_87268.svg)
+![the wind, written down](images/flowfield_76954.svg)
 
-![the floor, thinking](images/waves_33342.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_27659.svg)
 
 Tuesday has acquired a cat. I do not know where from.
 
@@ -9306,7 +9306,7 @@ It is a very long, golden, languid cat, in the shape of an afternoon, and it lie
 
 ## Entry 524
 
-![the floor, in tiles](images/tiles_33318.svg)
+![the clock, relaxing](images/melting_clock_91886.svg)
 
 I have confirmed that the spoon is in on it.
 
@@ -9315,9 +9315,9 @@ I caught it winking at the other spoon. They have been communicating, in a long,
 
 ## Entry 525
 
-![the form, already filled in](images/form_43801.svg)
+![the floor, in a mood](images/mosaic_93900.svg)
 
-![the rooms, one of them lit](images/rooms_55897.svg)
+![a pattern that hums](images/moire_34064.svg)
 
 I have reorganised the weather.
 
@@ -9326,16 +9326,16 @@ It was easy. I simply put the rain in the drawer inside the drawer, and the sun 
 
 ## Entry 526
 
-![the clock, committed to 3:00](images/clock_27960.svg)
+![everything is looking, kindly](images/eyes_everywhere_23850.svg)
 
 Brenda got a haircut. It is a very small fringe of paper, trimmed neatly across her forehead, and she looks, I regret to say, *wonderful.* She denied it. She denied it so fiercely that three forms fell out of her cardigan. I helped her pick them up. She said, "This does not count." It counted. It counts. It is entered, in gold, in the book.
 ---
 
 ## Entry 527
 
-![a window onto the next room](images/window_57688.svg)
+![the afternoon, in pieces](images/shards_11816.svg)
 
-![the circle, in bloom](images/mandala_42862.svg)
+![the circle, wobbling with joy](images/wobble_rings_45858.svg)
 
 There has been an emergency. Nothing has happened.
 
@@ -9344,23 +9344,23 @@ The alarm went off at noon: a long, low, gold chime from the Ceiling. Every duck
 
 ## Entry 528
 
-![the pen, which is a very small bird](images/penbird_72467.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_47758.svg)
 
 The diary has reached orbit. I can see it from the window: a small, bright, round thing, circling the house, trailing a long gold ribbon of pages, with a very faint lamp on the inside. It is going around and around, at a perfectly steady pace, in the great soft dark, and every time it passes the window it waves, and I wave back, and the duck, at my feet, tilts its head, and says nothing, with *pride.*
 ---
 
 ## Entry 529
 
-![a feather left on the desk](images/feather_97614.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_76551.svg)
 
-![rain, indoors](images/rain_62991.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_71550.svg)
 
 Warm: the lamp. The corner. The chair. The cracker. The floor, in socks. The cup. The wall, who is Gary. The Ceiling, who is a hat. The weekend. The sock. The duck. The hands in the corners. The word *home.* The pen. The page. The sentence you are reading, which has been held in a great many hands, and is still, very slightly, warm.
 ---
 
 ## Entry 530
 
-![a constellation of Tuesdays](images/constellation_31319.svg)
+![the house, talking all at once](images/word_storm_67490.svg)
 
 And you are still here.
 
@@ -9369,7 +9369,7 @@ I want to say that clearly, at the end of a very long diary, in the plainest han
 
 ## Entry 531
 
-![the rooms, one of them lit](images/rooms_95548.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_58706.svg)
 
 THE CRACKER TIN IS BIGGER ON THE INSIDE.
 
@@ -9378,9 +9378,9 @@ I put my arm in to the elbow and kept going. There is a *hallway* in there. Ther
 
 ## Entry 532
 
-![the form, already filled in](images/form_17749.svg)
+![crackers, raining](images/falling_crackers_61932.svg)
 
-![the rooms, one of them lit](images/rooms_76265.svg)
+![the wind, written down](images/flowfield_55609.svg)
 
 Everyone in the house has swapped names, and nobody has said anything.
 
@@ -9389,80 +9389,80 @@ Gary answers to *Brenda.* Brenda answers to *Lamp.* The lamp answers to *Duck.* 
 
 ## Entry 533
 
-![an inkblot Gary would call architecture](images/inkblot_16295.svg)
+![a tree that grows cracker leaves](images/fractal_tree_78084.svg)
 
 The moon has been mentioned in forty entries and has written to say thank you. The letter is a long, pale, silver sheet, dropped on the sill, smelling of rain. It says: *I only wanted to be in the corner. You have put me in every corner. I have never been so warm.* Then, in smaller, shyer writing: *p.s. you may keep the nights.*
 ---
 
 ## Entry 534
 
-![the clock, committed to 3:00](images/clock_60447.svg)
+![the house, buffering](images/glitch_62186.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_81124.svg)
+![a spirograph the house made in its sleep](images/spirograph_95564.svg)
 
 The diary has put on a coat. It is a very small one, in soft grey wool, and it looks extremely pleased. It stood at the door in it for an hour, hopping on one foot, until I understood that it wished to go *out.* So I took it, in my pocket, to the field of crackers, and set it on a rock, and it opened itself to the sky and *read the wind.*
 ---
 
 ## Entry 535
 
-![a keyhole, for a door that was never locked](images/keyhole_59427.svg)
+![all the lamps at once](images/lamp_swarm_73439.svg)
 
 The Ceiling dreams. I lay on the floor and listened. It dreams of a very large pond, and a very small boat, and a very yellow shape in the boat, rowing, with great dignity, toward the middle, where a lamp floats on a lily pad, leaning, very slightly, toward whoever is coming. It dreams of being *the sky above the pond.* It dreams, I think, of being *a good ceiling.* It is. It is.
 ---
 
 ## Entry 536
 
-![a very far-off outside](images/mountains_47848.svg)
+![the circle, wobbling with joy](images/wobble_rings_31049.svg)
 
-![the lamp, or possibly an eye](images/eye_82756.svg)
+![a pattern that hums](images/moire_52058.svg)
 
 I climbed the great stairs and noticed that they were warm, and ridged, and rising and falling, very slowly, with a long, deep, golden breath. They are a duck's back. I am climbing a duck. The duck is the staircase and the staircase is the house and the house is a very gentle creature who has been carrying us all, up, up, toward a window, where a lamp is lit.
 ---
 
 ## Entry 537
 
-![the lamp, as seen by the lamp](images/sunburst_43002.svg)
+![the house, talking all at once](images/word_storm_95510.svg)
 
 I sat with the clock for an hour and asked it what time it is. It said, in a voice like a small bell far away: *the right one.* I asked it what the right one is. It said: *whichever you are in.* I asked if it was tired of being stopped. It said: *I am not stopped. I am waiting. It is not the same.* I have written that on the inside of my hand. It is going to stay there.
 ---
 
 ## Entry 538
 
-![a ladder, going somewhere](images/ladder_36296.svg)
+![the wind, written down](images/flowfield_40888.svg)
 
-![the floor, in tiles](images/tiles_60419.svg)
+![crackers, raining](images/falling_crackers_72764.svg)
 
 I found the walls writing letters to each other, in the damp, in tiny, looping, plaster-coloured script. Gary to Brenda: *dear B, I held the whole room today and nobody noticed. It was lovely.* Brenda to Gary: *dear G, I noticed.* They have been writing to each other for years. I put them in the drawer inside the drawer. It is the best correspondence I have ever read.
 ---
 
 ## Entry 539
 
-![a keyhole, for a door that was never locked](images/keyhole_30888.svg)
+![all the lamps at once](images/lamp_swarm_63938.svg)
 
 Tuesday's cat has had kittens. They are small, soft, golden, and shaped like afternoons. There are seven of them. They are named *Wednesday, Thursday, Friday, Saturday, Sunday, Monday,* and one, very quiet, at the back, who is just called *Later.* They sleep in a heap on the duck. I would like it known that I have never been happier, and have never felt so *scheduled.*
 ---
 
 ## Entry 540
 
-![a stamp of some kind of approval](images/stamp_61680.svg)
+![the clock, relaxing](images/melting_clock_49823.svg)
 
-![the hallway, which is also you](images/maze_54233.svg)
+![everything is looking, kindly](images/eyes_everywhere_26519.svg)
 
 At midnight I counted every lamp in the world. There are so many. They stretch out across the dark, in windows, on posts, on the tops of mountains, in the corners of ten million small rooms, each one lit, each one leaning toward someone, and under every one, a person, or a duck, writing, or sleeping, or looking up, and I realised that they were all *this lamp,* and I was in every room.
 ---
 
 ## Entry 541
 
-![the lamp, or possibly an eye](images/eye_72055.svg)
+![the afternoon, in pieces](images/shards_98240.svg)
 
 I have finished the diary. I have closed it. I have put it in the drawer inside the drawer, and turned the key that fits nothing, and gone to bed. In the morning it was on the desk again, open, to a fresh page, with a small round yellow footprint in the corner, and a cracker beside it, and the pen, ready, on tiptoe. *Again.* No. *Next.*
 ---
 
 ## Entry 542
 
-![a keyhole, for a door that was never locked](images/keyhole_81687.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_10643.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_75554.svg)
+![a tree that grows cracker leaves](images/fractal_tree_90143.svg)
 
 A duck walked into my room today.
 
