@@ -1745,4 +1745,4 @@ They take a very long time to answer.
 
 They pick up the pen.
 
-The
+The pen
