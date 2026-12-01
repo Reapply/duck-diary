@@ -5735,4 +5735,4 @@ It is simply very good at looking like somewhere new.
 
 ## Entry 325
 
-![the floor, in
+![the floor, in tiles](images/tiles_67038.svg)
