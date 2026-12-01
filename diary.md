@@ -3064,4 +3064,4 @@ walked
 
 ## Entry 172
 
-![a moon, for the night
+![a moon, for the night shift](images/moon_53360.svg)
