@@ -2838,3 +2838,4 @@ I can see it perfectly.
 
 I do not open it yet.
 I stand there, with my hand on the warm handle,
+and
