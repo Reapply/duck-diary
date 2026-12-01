@@ -4871,4 +4871,4 @@ the way a story finds the person who needs it.
 
 ![a stamp of some kind of approval](images/stamp_83751.svg)
 
-![the
+![the lamp](images/lamp_60143.svg)
