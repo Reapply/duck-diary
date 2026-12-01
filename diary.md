@@ -3184,4 +3184,4 @@ hear
 
 ## Entry 187
 
-![the
+![the floor,
