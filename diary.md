@@ -4891,4 +4891,4 @@ and that is a great deal.
 
 ## Entry 289
 
-![a window onto the next
+![a window onto the next room](images/window_57339.svg)
