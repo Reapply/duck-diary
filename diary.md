@@ -5047,3 +5047,5 @@ the way you do when you have finally been understood.
 ## Entry 297
 
 ![the hallway, which is also you](images/maze_98961.svg)
+
+![a
