@@ -5229,4 +5229,4 @@ It goes toward the window.
 It goes toward whoever has just arrived.
 It leaves a small dark shape on the page
 that Gary says is a factory,
-and that I think is
+and that I think is a
