@@ -3554,4 +3554,4 @@ closer.
 
 and in the middle, a small warm point,
 which is either the sun
-or a duck seen from very far
+or a duck seen from very far away.
