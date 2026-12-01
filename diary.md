@@ -4505,4 +4505,4 @@ for a room.
 
 ## Entry 269
 
-![a window onto the next
+![a window onto the next room](images/window_31643.svg)
