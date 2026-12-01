@@ -4668,3 +4668,5 @@ And the lamp, at the end of all of it,
 leans in.
 
 I want to be clear that I did not hear a door.
+
+I
