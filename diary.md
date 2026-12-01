@@ -3441,4 +3441,4 @@ to be excellent.
 
 I say, "Can I help you?"
 
-And
+And the
