@@ -1793,4 +1793,4 @@ They put the pen down.
 "Ready for what?"
 
 "I don't know."
-"But the door is
+"But the door is right
