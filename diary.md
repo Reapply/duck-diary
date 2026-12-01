@@ -2216,3 +2216,4 @@ and the whole long staircase still ahead.
 I said, "Can I help you?"
 
 He said nothing.
+He
