@@ -3184,4 +3184,4 @@ hear
 
 ## Entry 187
 
-![the floor, in
+![the floor, in tiles](images/tiles_60488.svg)
