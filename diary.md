@@ -7234,3 +7234,48 @@ to whoever was walking in:
 *mind the step.*
 
 *you are home.*
+
+---
+
+## Entry 384
+
+![a keyhole, for a door that was never locked](images/keyhole_89862.svg)
+
+![the floor, in tiles](images/tiles_26951.svg)
+
+I want to write down what the morning smells like.
+
+It smells like warm wood,
+and the inside of a book,
+and rain that has already passed.
+
+It smells like a cracker.
+It smells like the lamp, which is a smell I did not know
+a lamp had until I had been here long enough
+to be trusted with it.
+
+It smells like being allowed to stay.
+
+---
+
+## Entry 385
+
+![a very official duck](images/bathduck_33119.svg)
+
+![a constellation of Tuesdays](images/constellation_39511.svg)
+
+The duck has begun to follow me from room to room.
+
+Not closely.
+At a duck's distance,
+which is exactly far enough that I feel accompanied
+and exactly near enough that I feel known.
+
+When I stop, it stops.
+When I turn, it turns, a moment later,
+as though it had been about to anyway.
+
+I do not think it is following me.
+I think we are walking the same hallway,
+the way two people do
+who have long since stopped needing to say where they are going.
