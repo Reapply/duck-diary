@@ -3152,4 +3152,4 @@ that
 
 ## Entry 183
 
-![the
+![the floor,
