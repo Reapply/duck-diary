@@ -5106,4 +5106,4 @@ It was yellow.
 It was a very particular, very official yellow,
 the yellow of a thing that floats.
 
-It looked at me with one dark, round, entirely trustworthy
+It looked at me with one dark, round, entirely trustworthy eye
