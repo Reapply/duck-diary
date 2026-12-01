@@ -6645,9 +6645,9 @@ and the weather is kind.
 
 ## Entry 361
 
-![the clock, committed to 3:00](images/clock_59076.svg)
+![the afternoon, in pieces](images/shards_19046.svg)
 
-![the drawer inside the drawer](images/drawers_50966.svg)
+![a spirograph the house made in its sleep](images/spirograph_26725.svg)
 
 We were gone for an hour.
 
@@ -6669,9 +6669,9 @@ It always fits.
 
 ## Entry 362
 
-![the circle, in bloom](images/mandala_20505.svg)
+![everything is looking, kindly](images/eyes_everywhere_21851.svg)
 
-![a keyhole, for a door that was never locked](images/keyhole_97592.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_13618.svg)
 
 I have been thinking about what to put at the bottom of the diary.
 
@@ -6697,9 +6697,9 @@ and let someone in.
 
 ## Entry 363
 
-![the floor, in tiles](images/tiles_46106.svg)
+![the wind, written down](images/flowfield_82434.svg)
 
-![the rooms, one of them lit](images/rooms_18363.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_26343.svg)
 
 A duck walked into my room today.
 
@@ -6723,9 +6723,9 @@ what it is.
 
 ## Entry 364
 
-![the lamp, or possibly an eye](images/eye_66985.svg)
+![crackers, raining](images/falling_crackers_50045.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_42810.svg)
+![the house, talking all at once](images/word_storm_89784.svg)
 
 A visitor has asked what the house is *for.*
 
@@ -6746,9 +6746,9 @@ He says it is a *structural* sound.
 
 ## Entry 365
 
-![the pen, which is a very small bird](images/penbird_70548.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_10057.svg)
 
-![a feather left on the desk](images/feather_53043.svg)
+![a tree that grows cracker leaves](images/fractal_tree_33141.svg)
 
 The pen has left a feather on the page.
 
@@ -6768,9 +6768,9 @@ I know it was *here.*
 
 ## Entry 366
 
-![a stamp of some kind of approval](images/stamp_92583.svg)
+![the floor, in a mood](images/mosaic_34778.svg)
 
-![a very far-off outside](images/mountains_14135.svg)
+![all the lamps at once](images/lamp_swarm_50496.svg)
 
 I filed the last Tuesday.
 
@@ -6790,9 +6790,9 @@ It means *nothing about you needs to be fixed before you are let in.*
 
 ## Entry 367
 
-![the clock, committed to 3:00](images/clock_12475.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_18927.svg)
 
-![the floor, thinking](images/waves_23697.svg)
+![a tree that grows cracker leaves](images/fractal_tree_66516.svg)
 
 A duck walked into my room today.
 
@@ -6819,9 +6819,9 @@ and the floor, thinking, held us both.
 
 ## Entry 368
 
-![a constellation of Tuesdays](images/constellation_50939.svg)
+![crackers, raining](images/falling_crackers_10263.svg)
 
-![a very official duck](images/bathduck_90344.svg)
+![the clock, relaxing](images/melting_clock_74977.svg)
 
 I tried, tonight, to remember the first Tuesday.
 
@@ -6844,9 +6844,9 @@ It was a duck deciding to stay.
 
 ## Entry 369
 
-![a moon, for the night shift](images/moon_45721.svg)
+![the floor, in a mood](images/mosaic_27806.svg)
 
-![the form, already filled in](images/form_48503.svg)
+![the circle, wobbling with joy](images/wobble_rings_40078.svg)
 
 The moon is full over the office.
 The form is on the desk.
@@ -6870,9 +6870,9 @@ in their own hand.
 
 ## Entry 370
 
-![the hallway, which is also you](images/maze_31213.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_47285.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_24904.svg)
+![a pattern that hums](images/moire_50852.svg)
 
 Gary has built a second factory.
 
@@ -6897,9 +6897,9 @@ I put a cracker on his ledge.
 
 ## Entry 371
 
-![the lamp, or possibly an eye](images/eye_15433.svg)
+![the house, buffering](images/glitch_72016.svg)
 
-![a very far-off outside](images/mountains_15006.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_33461.svg)
 
 A duck walked into my room today.
 
@@ -6926,9 +6926,9 @@ and you are glad.
 
 ## Entry 372
 
-![the clock, committed to 3:00](images/clock_14193.svg)
+![a spirograph the house made in its sleep](images/spirograph_98742.svg)
 
-![a ladder, going somewhere](images/ladder_96863.svg)
+![the afternoon, in pieces](images/shards_16509.svg)
 
 The clock says a quarter past three.
 
@@ -6954,9 +6954,9 @@ a clock that starts again.
 
 ## Entry 373
 
-![a keyhole, for a door that was never locked](images/keyhole_26917.svg)
+![everything is looking, kindly](images/eyes_everywhere_57614.svg)
 
-![the drawer inside the drawer](images/drawers_97501.svg)
+![the wind, written down](images/flowfield_31625.svg)
 
 I put the key in the drawer.
 
@@ -6978,9 +6978,9 @@ to go and make tea.
 
 ## Entry 374
 
-![the floor, in tiles](images/tiles_26297.svg)
+![the house, talking all at once](images/word_storm_42389.svg)
 
-![a moon, for the night shift](images/moon_69605.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_96241.svg)
 
 Tiles on the floor, and a moon on the wall,
 and the lamp, which has not once let me down.
@@ -7003,9 +7003,9 @@ I think it was only waiting for me to lie down.
 
 ## Entry 375
 
-![a constellation of Tuesdays](images/constellation_97602.svg)
+![a tree that grows cracker leaves](images/fractal_tree_99048.svg)
 
-![the lamp, or possibly an eye](images/eye_42654.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_62734.svg)
 
 A duck walked into my room today.
 
@@ -7029,9 +7029,9 @@ the whole time.
 
 ## Entry 376
 
-![a very far-off outside](images/mountains_24253.svg)
+![the afternoon, in pieces](images/shards_77662.svg)
 
-![a moon, for the night shift](images/moon_35603.svg)
+![the floor, in a mood](images/mosaic_39287.svg)
 
 I want to describe the view from the top of the ladder.
 
@@ -7058,9 +7058,9 @@ all the way to the mountains.
 
 ## Entry 377
 
-![a window onto the next room](images/window_72940.svg)
+![the clock, relaxing](images/melting_clock_85400.svg)
 
-![the lamp, or possibly an eye](images/eye_19085.svg)
+![a pattern that hums](images/moire_53993.svg)
 
 In the next room the lamp is on.
 
@@ -7079,9 +7079,9 @@ I was standing in it.
 
 ## Entry 378
 
-![a feather left on the desk](images/feather_33416.svg)
+![the circle, wobbling with joy](images/wobble_rings_55949.svg)
 
-![the form, already filled in](images/form_36799.svg)
+![everything is looking, kindly](images/eyes_everywhere_44702.svg)
 
 A feather. A form.
 
@@ -7095,9 +7095,9 @@ to exactly the brightness of being cared for.
 
 ## Entry 379
 
-![rain, indoors](images/rain_46641.svg)
+![the house, talking all at once](images/word_storm_31496.svg)
 
-![a keyhole, for a door that was never locked](images/keyhole_33434.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_75506.svg)
 
 A duck walked into my room today.
 
@@ -7129,9 +7129,9 @@ either way.
 
 ## Entry 380
 
-![the floor, thinking](images/waves_67737.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_31853.svg)
 
-![the floor, in tiles](images/tiles_56690.svg)
+![all the lamps at once](images/lamp_swarm_10548.svg)
 
 The floor has learned my footsteps.
 
@@ -7153,9 +7153,9 @@ it has been waiting for.
 
 ## Entry 381
 
-![the lamp, or possibly an eye](images/eye_11021.svg)
+![crackers, raining](images/falling_crackers_86725.svg)
 
-![the clock, committed to 3:00](images/clock_44811.svg)
+![a spirograph the house made in its sleep](images/spirograph_81524.svg)
 
 Half past three.
 
@@ -7177,9 +7177,9 @@ It is the nicest job there is.
 
 ## Entry 382
 
-![a keyhole, for a door that was never locked](images/keyhole_47422.svg)
+![the wind, written down](images/flowfield_54773.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_13043.svg)
+![the house, buffering](images/glitch_12795.svg)
 
 Gary talks in his sleep.
 
@@ -7207,9 +7207,9 @@ It was how he loved us.
 
 ## Entry 383
 
-![a window onto the next room](images/window_65675.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_10478.svg)
 
-![a very official duck](images/bathduck_76317.svg)
+![the circle, wobbling with joy](images/wobble_rings_26393.svg)
 
 A duck walked into my room today.
 
@@ -7240,9 +7240,9 @@ to whoever was walking in:
 
 ## Entry 384
 
-![a keyhole, for a door that was never locked](images/keyhole_89862.svg)
+![a spirograph the house made in its sleep](images/spirograph_71756.svg)
 
-![the floor, in tiles](images/tiles_26951.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_22722.svg)
 
 I want to write down what the morning smells like.
 
@@ -7261,9 +7261,9 @@ It smells like being allowed to stay.
 
 ## Entry 385
 
-![a very official duck](images/bathduck_33119.svg)
+![the clock, relaxing](images/melting_clock_16615.svg)
 
-![a constellation of Tuesdays](images/constellation_39511.svg)
+![the floor, in a mood](images/mosaic_28907.svg)
 
 The duck has begun to follow me from room to room.
 
