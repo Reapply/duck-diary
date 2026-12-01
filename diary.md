@@ -2659,4 +2659,4 @@ The first duck looks at me with something very close to a smile.
 
 ![footsteps, pap pap pap](images/footsteps_2236.svg)
 
-I
+I stand.
