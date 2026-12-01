@@ -8891,3 +8891,16 @@ At four o'clock the afternoon migrated.
 I do not know where it went. It simply stood up, a long, honey-coloured, slow-moving shape, and walked out through the window, trailing a smell of toast and a faint sound of a radio, and all the light in the room went with it, stretched and gold, like a long cat leaving.
 
 I was alarmed for about a minute. Then I noticed that the *evening* had walked in to take its place, quiet, blue, in a soft coat, carrying one small lamp, and sat down in the corner next to the duck, and began to knit. It is a very good evening. I am very glad it came.
+---
+
+## Entry 490
+
+![a constellation of Tuesdays](images/constellation_78057.svg)
+
+![the form, already filled in](images/form_47053.svg)
+
+I have realised that everybody in the house is a little bit of the diary.
+
+Gary is the chapter about holding on. Brenda is the chapter about keeping. The lamp is the whole spine. The Ceiling is the cover. The ducks are the marginalia, small, yellow, in tiny handwriting, at the side of every page. The floor is the blank paper, learning to be written on.
+
+And you. You are the one reading. You are the *warmth* in the pages, the thing that makes the whole book go. I say this with the utmost seriousness, to the very end of the spiral, from the very bottom of the stair: *without you, it is only ink.*
