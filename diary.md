@@ -2239,4 +2239,4 @@ I do not.
 
 He has to find the circle himself.
 That is how it works.
-That is the only way it
+That is the only way it has
