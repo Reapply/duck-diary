@@ -4934,4 +4934,4 @@ that I did not hear a door.
 
 ## Entry 291
 
-![a
+![a stamp](images/stamp_35529.svg)
