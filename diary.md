@@ -2840,4 +2840,4 @@ I do not open it yet.
 I stand there, with my hand on the warm handle,
 and I listen to the whole office behind me:
 
-Gary,
+Gary, humming.
