@@ -5087,4 +5087,4 @@ I climb.
 
 I do not know where it goes.
 That has stopped being the question.
-The question is
+The question is whether
