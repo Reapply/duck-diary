@@ -2704,4 +2704,4 @@ I put my hand on Brenda.
 
 "...it is a *magnificent* secret."
 
-"Tell
+"Tell me."
