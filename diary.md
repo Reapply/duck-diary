@@ -5067,3 +5067,4 @@ and a very small light on the largest peak
 that is either the sun
 or a lamp
 or a duck, seen from a long way off,
+waving.
