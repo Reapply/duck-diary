@@ -3525,4 +3525,4 @@ I put them on the desk and the desk accepts them.
 ![the circle on the floor](images/circle_2201.svg)
 
 The circle.
-It is wider in the drawing than it is on the
+It is wider in the drawing than it is on the floor.
