@@ -1501,4 +1501,4 @@ Nobody corrects it.
 
 So that is how it works.
 
-Whoever
+Whoever is
