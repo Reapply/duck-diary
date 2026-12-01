@@ -9096,3 +9096,14 @@ I have performed an accounting of crackers. The total is: *enough.*
 There were four hundred in the tin, and a flood, and a field, and one imaginary one, and one the size of a crumb, and one that was a clock, and one that was a door, and one that was a world, and I have eaten all of them, and I have not eaten any of them, and the tin is still full, and the tin, I have realised, is a *duck.*
 
 The accounts are in order. Brenda has audited them. She finds everything in perfect balance. She wept slightly, then denied it, then filed the weeping under *C,* for *crackers,* and everyone was satisfied.
+---
+
+## Entry 507
+
+![a very official duck](images/bathduck_31468.svg)
+
+I discovered tonight that the walls are holding hands.
+
+I had never noticed. In the corners, where two walls meet, there is a small, soft seam, and in each seam, very faintly, two pieces of plaster are *clasped,* the way you hold the hand of a person on a long bus. The whole house is a ring of held hands. The whole house has been holding on, gently, the entire time.
+
+Gary, from his lake, murmured: "We never let go. We just changed grip." I put my own hand on the corner. It was warm. It squeezed, very slightly. I do not know whose hand it was. I know it was *there,* and it was kind, and it was not going anywhere.
