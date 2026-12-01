@@ -9000,3 +9000,14 @@ I have reached the end of the spiral, and it is a room.
 It is a small room, with a desk, and a lamp, and a chair, and a warm corner by a filing cabinet, and a clock that has stopped at a quarter past three. There is a cracker. There is a feather. There is a door, the colour of the wall, standing open.
 
 I know this room. I have always known it. It is the first room. It is *the* room. It is the one the duck walked into, the one I wrote about on the very first page, and it has been here the whole time, waiting at the bottom of the longest, warmest staircase in the world, for me to come down and sit in it.
+---
+
+## Entry 499
+
+![the clock, committed to 3:00](images/clock_94861.svg)
+
+ENTRY FIVE HUNDRED IS A DUCK.
+
+I do not mean it is *about* a duck. I mean it *is* one. The entry stood up out of the page, small and yellow and round, with the words ENTRY 500 stamped across its back in gold, and it waddled across the desk, looked at the lamp, and sat down in the corner, and went to sleep.
+
+I have not disturbed it. I do not know how you move an entry that has decided to be a duck. I have put a very small cracker beside it. I have put a very small lamp. And I have written, around it, in a ring, in the margin, all of the other entries, so that it can be warm.
