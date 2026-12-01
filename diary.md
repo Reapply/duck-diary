@@ -1611,4 +1611,4 @@ someone begins to hum.
 
 They are looking at the lamp.
 They are looking at the chair.
-They are looking
+They are looking at
