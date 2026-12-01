@@ -4895,4 +4895,4 @@ and that is a great deal.
 
 ![a ladder, going somewhere](images/ladder_41076.svg)
 
-![a very
+![a very official
