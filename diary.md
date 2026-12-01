@@ -702,4 +702,4 @@ I'm still here.
 
 ---
 
-## Entry 49
+## Entry 49 —
