@@ -2079,4 +2079,4 @@ Some things you hold up, and some things you let be.
 
 ## Entry 124
 
-![a duck,
+![a duck, as
