@@ -804,4 +804,4 @@ I think the blinking was the thing that made it a day.
 
 no day.
 
-only the looking, and the page, and the pen, which is
+only the looking, and the page, and the pen, which is a
