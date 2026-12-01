@@ -3369,4 +3369,4 @@ She is smooth, and old, and warm from many hands.
 
 "That is the kindest paperwork anyone has ever done," I say.
 
-"Don't
+"Don't tell
