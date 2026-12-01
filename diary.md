@@ -8699,3 +8699,16 @@ Every clock in the world is now three o'clock.
 I know because I checked. I checked the one on the wall, the one on my wrist, the one inside the cracker, the one in the duck, the one in the mirror, the one on the moon (which was kind enough to lean down), and the great slow clock in the sky behind the clouds. All of them said three.
 
 It is a gentle kind of apocalypse. Nobody is late. Nobody is early. Everything that was ever about to happen has agreed to happen *at three,* and three is a long, golden, afternoon sort of hour, and we are all sitting in it, in armchairs, holding cups of something warm, looking at each other, saying nothing, perfectly understood.
+---
+
+## Entry 474
+
+![a very far-off outside](images/mountains_75403.svg)
+
+![the hallway, which is also you](images/maze_99759.svg)
+
+There is a table on the table. I did not put it there. It is a small one, the size of a thought, with four legs and a small lit candle, and at it, very small, a duck is eating a cracker.
+
+I leaned in. The tiny duck looked up. Behind it was a tinier table, with a tiny candle, and a duck, and *so on,* a whole fugue of ducks at tables, all the way down into a point of warm light too small to see.
+
+I said, "Does it end?" The tiny duck shook its head. "Does it begin?" It shook it again. "Then where am I?" The tiny duck pointed, with a wing, at the biggest table, the real one, the one I was sitting at, and the whole stack bowed, very slightly, toward me, and the candle flickered, *yes.*
