@@ -8157,3 +8157,18 @@ I realised it while standing in the middle of the room, holding nothing, and fee
 I did not move. I stood there for six hours. A duck came and sat on my foot. A lamp leaned. The ceiling descended an inch. I held, I held, I held, and I was not crushed, and I was not afraid, and I was, for the first time in four hundred and twenty-nine entries, exactly the right shape for the job.
 
 Gary came and stood beside me, and for a moment we were two supports, side by side, in the warm.
+---
+
+## Entry 430
+
+![a moon, for the night shift](images/moon_11317.svg)
+
+![the drawer inside the drawer](images/drawers_20806.svg)
+
+I have reached the bottom of the spiral.
+
+There is a floor there. On the floor is a small round yellow thing, and it is the first duck, and it is asleep, and it is the size of the room, and it is the size of a cracker, and it is the size of the word *home.*
+
+I lay down beside it. It did not wake. It breathed, and the whole house breathed with it, and the staircase above me, all the way up to the first page, hummed one long warm note.
+
+I want to be clear that I did not hear a door. I want to be clear that there was never a door. There was only the room, getting warmer, and someone, at last, who had walked in.
