@@ -1686,4 +1686,4 @@ It sounds like a load-bearing sentence.
 
 "...fine."
 
-The Ceiling makes
+The Ceiling makes the
