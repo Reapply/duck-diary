@@ -1,3 +1,3 @@
 # THE DIARY
 
-*Property of the
+*Property of the office.
