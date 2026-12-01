@@ -395,4 +395,4 @@ Here is the most honest thing I have written so far: I don't mind it. The spiral
 
 The walls have stopped meeting. The Ceiling has stopped sighing. Gary is quiet. Brenda is, I think, asleep.
 
-Everything is calm. It is, I realize, the calm you hear right before somebody says "so,
+Everything is calm. It is, I realize, the calm you hear right before somebody says "so, about
