@@ -3684,4 +3684,4 @@ and every one is open.
 Somebody is coming.
 
 I put the cracker on the desk.
-I move the
+I move the chair.
