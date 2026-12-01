@@ -6091,4 +6091,4 @@ of whatever is about to be lovely.
 
 The two ducks sit side by side.
 
-They do not
+They do not speak.
