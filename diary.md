@@ -284,4 +284,4 @@ I said, "What do you know that I don't?"
 
 The duck looked at me for a very long time. Then it turned its head, slowly, and looked at the circle. Then it looked back at me.
 
-I understand. I understand *completely.* I do not understand
+I understand. I understand *completely.* I do not understand at
