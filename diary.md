@@ -470,3 +470,5 @@ Maybe it always was.
 I don't know. I'm not going to figure it out. I'm putting it down with the lamp and the Tuesdays and the warm wall and the circle, in the pile of things that are simply here, and I'm going to stand in the sun for a while.
 
 ---
+
+##
