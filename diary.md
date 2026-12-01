@@ -3209,4 +3209,4 @@ It will be complete again.
 Completion, I have learned,
 is not an ending.
 It is a place to breathe
-before the next
+before the next first
