@@ -5971,4 +5971,4 @@ factories.
 
 They are the loveliest factories I have ever seen.
 They have chimneys that bloom.
-They have small, round
+They have small, round windows
