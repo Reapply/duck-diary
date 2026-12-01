@@ -423,4 +423,4 @@ I have no response to that. I have been staring at the page for an hour. The ink
 
 The duck has handed me the form.
 
-It's the same form from Entry 3, the one that was a note that said *this is the form.* The
+It's the same form from Entry 3, the one that was a note that said *this is the form.* The duck
