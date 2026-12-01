@@ -5903,4 +5903,4 @@ in the same worn red ink:
 
 ## Entry 332
 
-![the
+![the cracker,
