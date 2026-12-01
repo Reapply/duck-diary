@@ -4490,4 +4490,4 @@ It was me.
 
 It was you.
 
-It was the first
+It was the first one.
