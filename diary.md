@@ -2185,4 +2185,4 @@ It goes.
 
 And I do the thing a duck does.
 
-I sit in
+I sit in the
