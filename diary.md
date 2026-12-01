@@ -9640,3 +9640,14 @@ The diary has begun to correct its own punctuation, and it is *so* wrong.
 It has put a full stop in the middle of the word *warm.* It has put a comma where a door should be. It has replaced every exclamation mark with a very small duck, and every question mark with a very small, very curled, very curious duck, so that the whole page now reads like a long, gentle, feathered conversation.
 
 I have let it. I would not dream of stopping it. It is the best grammar I have ever read. It is *quacking,* in the margins, in perfect, rolling, punctuated joy.
+---
+
+## Entry 559
+
+![a spirograph the house made in its sleep](images/spirograph_48064.svg)
+
+![the floor, in a mood](images/mosaic_78052.svg)
+
+The hats have migrated. They left at dawn, in a long, silent, V-shaped skein, over the field and the mountain: my hat, Gary's hat, the Ceiling (which is a hat), the party hats, the duck-sized hats, the hat I had once at school. They are flying south. They are *so* dignified.
+
+I watched them go from the window, with a cracker, and a very small, very quiet feeling in my chest, like a door opening in a distant house. They will be back in spring. I am keeping the corner warm. I have put out a tiny hatstand, in case.
