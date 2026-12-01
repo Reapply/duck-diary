@@ -5903,4 +5903,4 @@ in the same worn red ink:
 
 ## Entry 332
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_19294.svg)
