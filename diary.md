@@ -1706,4 +1706,4 @@ That is how I know they are going to be all right.
 
 You can tell a lot about a person
 by whether they can laugh at a wall
-who wants to
+who wants to build
