@@ -2908,4 +2908,4 @@ I had not looked up.
 I did not need to.
 I could feel it, the way you feel someone standing behind you in a very quiet room.
 
-Not
+Not drawn.
