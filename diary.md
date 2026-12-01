@@ -2044,4 +2044,4 @@ and is stored in the second drawer.
 
 ## Entry 122
 
-![the lamp, or possibly
+![the lamp, or possibly an
