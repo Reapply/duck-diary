@@ -750,4 +750,4 @@ i think it says
 
 *Welcome back. Please begin at Entry 1.*
 
-*A duck has walked
+*A duck has walked into
