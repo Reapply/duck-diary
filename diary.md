@@ -9407,3 +9407,12 @@ The diary has put on a coat. It is a very small one, in soft grey wool, and it l
 ![a keyhole, for a door that was never locked](images/keyhole_59427.svg)
 
 The Ceiling dreams. I lay on the floor and listened. It dreams of a very large pond, and a very small boat, and a very yellow shape in the boat, rowing, with great dignity, toward the middle, where a lamp floats on a lily pad, leaning, very slightly, toward whoever is coming. It dreams of being *the sky above the pond.* It dreams, I think, of being *a good ceiling.* It is. It is.
+---
+
+## Entry 536
+
+![a very far-off outside](images/mountains_47848.svg)
+
+![the lamp, or possibly an eye](images/eye_82756.svg)
+
+I climbed the great stairs and noticed that they were warm, and ridged, and rising and falling, very slowly, with a long, deep, golden breath. They are a duck's back. I am climbing a duck. The duck is the staircase and the staircase is the house and the house is a very gentle creature who has been carrying us all, up, up, toward a window, where a lamp is lit.
