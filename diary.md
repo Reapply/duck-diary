@@ -58,4 +58,4 @@ I have been saying this to myself all day and I want to put it in writing, becau
 
 If it has been Tuesday for two days, one of us has made a mistake, and I have a rule against assuming the mistake is mine, so the mistake is the duck's, or Tuesday's.
 
-I am declaring Tuesday illegal. Effective immediately. Nobody has
+I am declaring Tuesday illegal. Effective immediately. Nobody has objected,
