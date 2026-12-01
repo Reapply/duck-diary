@@ -2094,4 +2094,4 @@ so softly that it is mostly dust:
 
 ## Entry 125
 
-![the lamp, or possibly
+![the lamp, or possibly an
