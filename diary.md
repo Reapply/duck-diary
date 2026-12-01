@@ -8316,3 +8316,14 @@ I looked at Tuesday very closely today, and Tuesday is a duck.
 I should have known. The yellow. The patience. The way it arrives without a sound and sits in the corner and keeps the whole afternoon warm. I have been afraid of a duck for four hundred entries. I have declared a duck illegal. I have apologised to a duck in the form of a letter.
 
 It waddled up to me, a very large duck in the shape of a day, and nudged my hand with its entire week. I forgave it, and it forgave me, and neither of us said a word, which is how all the forgiving in this house has ever been done.
+---
+
+## Entry 443
+
+![a constellation of Tuesdays](images/constellation_24152.svg)
+
+The lamp has gone on strike.
+
+It has not turned off. That is the clever part. It has simply stopped *leaning.* It sits upright, rigid, in the exact middle of the desk, giving off only a flat, neutral, unloving light, like a lamp in a waiting room.
+
+Its demands, delivered via the pen: *more cracker. more regard. a name.* I gave it a cracker. I gave it regard. I named it **Lamp Who Leans,** and it sagged with relief, and tilted its head toward me, and the strike ended, and the light came back warm, as if it had never been gone. The Ceiling is drafting a statement.
