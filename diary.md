@@ -1578,4 +1578,4 @@ It is trying to sound like it is not nervous.
 "Is anyone— can I—"
 "I'm sorry, I didn't hear a door."
 
-I look up from the
+I look up from the desk.
