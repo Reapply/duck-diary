@@ -5060,4 +5060,4 @@ and called it a straight line.
 
 At the end of it, a view.
 Mountains.
-Far
+Far off.
