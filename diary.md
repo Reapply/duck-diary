@@ -3491,4 +3491,4 @@ Another.
 
 It is a Tuesday.
 It has a lot of small lights in it.
-I think
+I think each
