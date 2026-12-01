@@ -1383,4 +1383,4 @@ The duck takes it.
 Not with the beak.
 With the whole room.
 
-The
+The walls
