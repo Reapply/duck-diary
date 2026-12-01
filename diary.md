@@ -3064,4 +3064,4 @@ walked
 
 ## Entry 172
 
-![a moon,
+![a moon, for
