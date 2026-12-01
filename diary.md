@@ -8129,3 +8129,18 @@ For the record, here is what I said to a spoon today:
 The spoon said nothing. It reflected my face upside down, and the upside-down face was, very clearly, a duck.
 
 I put the spoon back in the drawer with great ceremony. I have since been informed that this was a *fork.* The fork has not complained either.
+---
+
+## Entry 428
+
+![a window onto the next room](images/window_87743.svg)
+
+![rain, indoors](images/rain_58144.svg)
+
+Tuesday and Wednesday are getting married.
+
+The ceremony was held in the warm corner. The duck officiated. Gary gave Tuesday away, a very difficult thing for a wall. Brenda gave Wednesday away and denied it. The Ceiling rained gold on everyone.
+
+When the duck asked if anyone objected, nobody did. A small cracker, in the back row, said something, but it was very quiet, and I choose to believe it said *congratulations.*
+
+They have gone away together on a honeymoon of two consecutive days. We expect them back as *a weekend,* and I am so, so happy for them.
