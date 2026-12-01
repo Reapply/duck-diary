@@ -6073,4 +6073,4 @@ It looked at the lamp.
 The lamp looked back.
 I believe they have met before.
 
-I
+I did
