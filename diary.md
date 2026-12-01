@@ -5063,4 +5063,4 @@ Mountains.
 Far off.
 Quiet.
 The outside, the real one, with the committee-free sky,
-and a very small
+and a very small light
