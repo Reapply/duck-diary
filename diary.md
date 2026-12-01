@@ -1952,4 +1952,4 @@ We do not talk after that.
 We sit in the lamp.
 
 Two people and a lamp is a perfectly good office.
-Two people and
+Two people and a
