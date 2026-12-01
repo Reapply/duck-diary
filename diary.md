@@ -2398,4 +2398,4 @@ The first duck left a crack in the floor.
 
 It is the circle.
 It was never a circle.
-It
+It is
