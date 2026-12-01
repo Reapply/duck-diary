@@ -2863,4 +2863,4 @@ And in the puddle is a duck,
 an ordinary duck,
 a duck-shaped duck,
 a duck with no file on me at all,
-who
+who looks
