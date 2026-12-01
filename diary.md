@@ -2552,4 +2552,4 @@ and said, in a voice like warm wood:
 
 I sit.
 
-The first duck sits across
+The first duck sits across from
