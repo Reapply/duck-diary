@@ -1822,4 +1822,4 @@ to a fresh page.
 
 ## Entry 112
 
-![a feather
+![a feather left
