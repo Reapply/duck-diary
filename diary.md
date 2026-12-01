@@ -7330,3 +7330,53 @@ And the drawer closed.
 And the house breathed.
 And somewhere a lamp stayed on
 for whoever would open it next.
+
+---
+
+## Entry 388
+
+![rain, indoors](images/rain_94279.svg)
+
+![a window onto the next room](images/window_37201.svg)
+
+I woke to rain on the window and a lamp that had been left on.
+
+I did not leave it on.
+I never do.
+It is always on when I wake,
+like a friend who has been up all night
+and does not want to make a point of it.
+
+The diary was back on the desk.
+I do not remember taking it out of the drawer.
+It was open to a fresh page,
+and the pen was sitting on it
+with the expression of a small bird
+who has been very patient.
+
+So I wrote.
+
+---
+
+## Entry 389
+
+![a moon, for the night shift](images/moon_14740.svg)
+
+![a stamp of some kind of approval](images/stamp_60006.svg)
+
+I wrote that it was Tuesday.
+
+It was.
+
+I wrote that the duck was in the corner.
+It was.
+
+I wrote that I was not afraid,
+and the stamp came down in the margin,
+without anyone holding it,
+and for the first time in all these pages
+it did not say *received.*
+
+It said:
+
+*true.*
