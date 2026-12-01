@@ -2142,4 +2142,4 @@ For a while.
 
 ## Entry 128
 
-![a duck, as best the
+![a duck, as best the pen
