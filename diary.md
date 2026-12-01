@@ -8279,3 +8279,16 @@ THE STAIRS ARE GOING SIDEWAYS.
 I stepped onto the staircase as usual and it slid, politely, three feet to the left, and I arrived not at the next floor but at the next *afternoon.* I have been to a Thursday I have never been told about. It was lovely. It had a ladder.
 
 Gary says this is how architecture is supposed to work and has, for the first time ever, given useful advice: "Go with it." I went with it. I am writing this from a staircase that is also a hallway that is also a long, soft, sideways Tuesday.
+---
+
+## Entry 440
+
+![rain, indoors](images/rain_42655.svg)
+
+![the circle, in bloom](images/mandala_22111.svg)
+
+The ducks have convened an audit. There are seventeen of them in a row, in tiny hats, and one clipboard.
+
+They inspected the lamp (satisfactory), the clock (satisfactory, resting), the drawer inside the drawer (satisfactory, wept slightly), the pen (outstanding), Gary (a wall, but making an effort) and me.
+
+The lead duck stamped my forehead. The stamp said *RECEIVED.* The second stamp said *ADEQUATE.* The third, in handwriting I would know anywhere, said *BELOVED.* I do not know how a stamp does that. I did not file an appeal.
