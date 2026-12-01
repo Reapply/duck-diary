@@ -3831,4 +3831,4 @@ They are all leaning toward you.
 
 ![a door](images/door_1056.svg)
 
-It is
+It is behind
