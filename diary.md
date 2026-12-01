@@ -7709,3 +7709,28 @@ I read it twice.
 I laughed until the lamp shook.
 I think it is the best thing in the diary.
 I think it was always going to be written from the other side.
+
+---
+
+## Entry 403
+
+![an inkblot Gary would call architecture](images/inkblot_11462.svg)
+
+![a very official duck](images/bathduck_14059.svg)
+
+A man walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+He stood in the doorway for a long time.
+He looked at the lamp, and the corner, and the floor,
+and at me,
+a small yellow thing in a warm chair,
+and he said, in the voice of someone
+who has not been spoken to kindly in a while,
+"Can I help you?"
+
+And I said nothing,
+in the kindest way I know,
+and moved over,
+and he sat.
