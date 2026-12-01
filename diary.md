@@ -3925,4 +3925,4 @@ so as not to wake the room.
 ![Tuesday](images/tuesday_1832.svg)
 
 Three Tuesdays.
-They are all
+They are all slightly
