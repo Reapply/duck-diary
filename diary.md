@@ -1100,3 +1100,5 @@ writing in a diary,
 and he looks up,
 and he has my face,
 and he says,
+
+"A
