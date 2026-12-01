@@ -3450,4 +3450,4 @@ in a voice like the first morning of the world:
 
 ## Entry 201
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_20781.svg)
