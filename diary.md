@@ -112,4 +112,4 @@ I looked around the office. I looked at the desk and the lamp and the chair that
 
 ## Entry 8 — The Lamp
 
-![the cracker,
+![the cracker, not
