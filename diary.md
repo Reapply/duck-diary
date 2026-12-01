@@ -4904,4 +4904,4 @@ I used to think that was a contradiction.
 I used to think a thing was either coming or going.
 
 I know better now.
-A room is only a place that people go out
+A room is only a place that people go out of
