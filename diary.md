@@ -1745,4 +1745,4 @@ They take a very long time to answer.
 
 They pick up the pen.
 
-The pen is a very
+The pen is a very small
