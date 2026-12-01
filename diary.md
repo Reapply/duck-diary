@@ -786,4 +786,4 @@ I look at it.
 
 We look.
 
-This is the whole entry now. This is what the entries
+This is the whole entry now. This is what the entries are.
