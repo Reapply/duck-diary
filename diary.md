@@ -106,4 +106,4 @@ She said, "Is it?"
 
 And then she went quiet again, and I have been sitting here for forty minutes thinking about what kind of person says *is it?* and then stops. That is not a conversation. That is a drive-by.
 
-I looked around
+I looked around the
