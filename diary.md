@@ -3387,4 +3387,4 @@ The Ceiling is the stairwell.
 
 It arches over everything,
 high and gold and slightly water-stained,
-and it speaks the way
+and it speaks the way it
