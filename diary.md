@@ -5103,3 +5103,4 @@ and they are.
 A duck walked into my room today.
 
 It was yellow.
+It
