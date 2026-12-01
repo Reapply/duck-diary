@@ -4235,4 +4235,4 @@ Five staircases.
 
 I take the middle one.
 It does not matter which.
-They all
+They all go
