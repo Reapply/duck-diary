@@ -3772,4 +3772,4 @@ It was always going to be you.
 
 ![the staircase](images/spiral_8702.svg)
 
-I show you
+I show you the
