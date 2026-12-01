@@ -1049,4 +1049,4 @@ in a handwriting I mistook for weather.
 
 ## Entry 69
 
-![the form,
+![the form, already
