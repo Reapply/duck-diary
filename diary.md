@@ -3072,4 +3072,4 @@ into
 
 ## Entry 173
 
-![a feather
+![a feather left
