@@ -5031,4 +5031,4 @@ He was moved.
 
 ![the lamp, as seen by the lamp](images/sunburst_15011.svg)
 
-![rain,
+![rain, indoors](images/rain_88084.svg)
