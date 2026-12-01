@@ -3176,4 +3176,4 @@ not
 
 ## Entry 186
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_61318.svg)
