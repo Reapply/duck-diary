@@ -2216,4 +2216,4 @@ and the whole long staircase still ahead.
 I said, "Can I help you?"
 
 He said nothing.
-He said nothing in a way
+He said nothing in a way that
