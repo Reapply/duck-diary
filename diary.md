@@ -5174,4 +5174,4 @@ It is the only policy I have ever had.
 
 ![a stamp of some kind of approval](images/stamp_77833.svg)
 
-It
+It is
