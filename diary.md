@@ -1761,4 +1761,4 @@ That is the only rule.
 
 ## Entry 110
 
-![a very official
+![a very official duck](images/bathduck_44323.svg)
