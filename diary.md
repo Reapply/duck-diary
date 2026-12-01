@@ -4660,4 +4660,4 @@ and the page, for once, does not mind.
 
 ![the form, already filled in](images/form_20128.svg)
 
-![the form, already filled
+![the form, already filled in](images/form_72062.svg)
