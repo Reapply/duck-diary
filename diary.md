@@ -228,4 +228,4 @@ I do not know what that means. I wrote it and it felt like the truest thing I ha
 
 ---
 
-## Entry 16 —
+## Entry 16 — Gary's
