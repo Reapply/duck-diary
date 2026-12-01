@@ -9532,3 +9532,14 @@ I followed one. It went from the lamp to the clock, round the duck, through the 
 There is a pattern on the floor that hums. It is made of thin, close, silver lines, crossing at slight angles, and where they cross, a third pattern, a ghost, a shimmering watermark of soft diamonds, moves slowly as I walk. It is not on the floor. It is *between* the lines. It is the thing the lines make together.
 
 I stood on it for an hour and I understood, suddenly, the whole of friendship: two sets of lines, slightly crooked, laid over each other, and between them, where neither of them is, a *third thing,* shimmering, warm, entirely new.
+---
+
+## Entry 549
+
+![a spirograph the house made in its sleep](images/spirograph_40905.svg)
+
+![everything is looking, kindly](images/eyes_everywhere_61043.svg)
+
+Every lamp is on. All of them. At once. In every colour. They glow in great soft overlapping circles of pink and orange and electric blue, in a field, in the dark, hundreds of them, each one leaning, each one *meaning it,* and the whole of the night is a pulsing, drifting, living bokeh of *I'm here, I'm here, I'm here.*
+
+I stood in the middle of it, in a coat, and wept, and was not embarrassed. The lamps do not need you to be fine. They only need you to be *near.* I have never been so near to anything. I am so near that I have become, for the length of one long soft evening, one of the lights.
