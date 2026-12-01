@@ -7564,3 +7564,59 @@ very gently,
 like a signature,
 and left a small, warm, perfectly round print
 beside the word *glad.*
+
+---
+
+## Entry 398
+
+![the lamp, or possibly an eye](images/eye_62459.svg)
+
+![the drawer inside the drawer](images/drawers_23551.svg)
+
+I keep the footprint.
+
+I pressed it between two pages,
+the way you press a flower,
+and it will stay there,
+small and round and yellow,
+next to the word *glad,*
+for as long as anyone reads this.
+
+I used to think a diary was a place you kept yourself.
+It is a place where you are *kept.*
+
+There is a difference.
+It is the difference between a locked box
+and a lit room.
+
+---
+
+## Entry 399
+
+![the pen, which is a very small bird](images/penbird_96303.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_51893.svg)
+
+The pen wrote something tonight
+that I did not expect.
+
+It did not write a sentence.
+It drew,
+very small,
+in the margin,
+a lamp,
+and beside the lamp,
+a figure holding a cracker,
+and beside the figure,
+a second figure,
+slightly smaller,
+reaching for it.
+
+I do not know who is who.
+Gary says it is a factory.
+I think it is the oldest picture there is:
+one person,
+giving another
+something small,
+in a warm room,
+without being asked.
