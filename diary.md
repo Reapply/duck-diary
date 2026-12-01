@@ -3813,4 +3813,4 @@ I have made my peace.
 
 ## Entry 232
 
-![the lamp, or possibly an
+![the lamp, or possibly an eye](images/eye_67713.svg)
