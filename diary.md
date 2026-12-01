@@ -1171,4 +1171,4 @@ holding the whole sheet up.
 
 "Brenda is a line too, Gary."
 
-"I know," he
+"I know," he says.
