@@ -4151,4 +4151,4 @@ or you.
 
 ![the rooms, one of them lit](images/rooms_33254.svg)
 
-I
+I found
