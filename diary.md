@@ -5352,4 +5352,4 @@ I signed the Tuesdays.
 
 But the house wrote most of it.
 The lamp wrote the light. The pen wrote the pen.
-The duck wrote every
+The duck wrote every footstep,
