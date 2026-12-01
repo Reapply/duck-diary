@@ -597,4 +597,4 @@ Brenda said, "I'm not listening." She was.
 
 ![the pen, which is a very small bird](images/penbird_67289.svg)
 
-I went around the room and asked everyone how they were doing. This is not something
+I went around the room and asked everyone how they were doing. This is not something I
