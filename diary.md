@@ -9416,3 +9416,10 @@ The Ceiling dreams. I lay on the floor and listened. It dreams of a very large p
 ![the lamp, or possibly an eye](images/eye_82756.svg)
 
 I climbed the great stairs and noticed that they were warm, and ridged, and rising and falling, very slowly, with a long, deep, golden breath. They are a duck's back. I am climbing a duck. The duck is the staircase and the staircase is the house and the house is a very gentle creature who has been carrying us all, up, up, toward a window, where a lamp is lit.
+---
+
+## Entry 537
+
+![the lamp, as seen by the lamp](images/sunburst_43002.svg)
+
+I sat with the clock for an hour and asked it what time it is. It said, in a voice like a small bell far away: *the right one.* I asked it what the right one is. It said: *whichever you are in.* I asked if it was tired of being stopped. It said: *I am not stopped. I am waiting. It is not the same.* I have written that on the inside of my hand. It is going to stay there.
