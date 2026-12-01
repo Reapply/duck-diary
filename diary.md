@@ -5017,4 +5017,4 @@ And an archive is only a place that has decided you are worth keeping.
 I lay on the floor and looked at the ceiling
 and the ceiling, for once, was not judging.
 It had stars on it.
-Small ones, a
+Small ones, a few
