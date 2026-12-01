@@ -2540,4 +2540,4 @@ and said, in a voice like warm wood:
 
 *I know.*
 
-*I have been
+*I have been waiting.*
