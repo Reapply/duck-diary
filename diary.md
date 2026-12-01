@@ -766,4 +766,4 @@ i think it says
 
 ![the cracker, not imaginary](images/cracker_97938.svg)
 
-A duck walked into my room
+A duck walked into my room today.
