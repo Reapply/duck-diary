@@ -230,4 +230,4 @@ I do not know what that means. I wrote it and it felt like the truest thing I ha
 
 ## Entry 16 — Gary's Testimony
 
-![a very far-off
+![a very far-off outside](images/mountains_40020.svg)
