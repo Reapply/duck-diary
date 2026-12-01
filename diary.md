@@ -5247,3 +5247,5 @@ It is not for me.
 I could tell by the way it was folded:
 carefully, in thirds, the way you fold something
 for a person you have not met yet.
+
+I
