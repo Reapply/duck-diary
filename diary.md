@@ -2566,4 +2566,4 @@ all the way down.
 
 I think about the circle.
 I think about the Tuesdays.
-I think about Gary, and the factory, and
+I think about Gary, and the factory, and the
