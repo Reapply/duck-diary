@@ -5185,3 +5185,5 @@ At the top there is a stamp, and the stamp says what it has always said,
 in the voice of every committee that ever loved a person:
 
 *approved.*
+
+---
