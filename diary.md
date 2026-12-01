@@ -2253,4 +2253,4 @@ I give him a cracker.
 
 ## Entry 133
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_38058.svg)
