@@ -583,4 +583,4 @@ I think the diary has started writing me. I think that's allowed. I think it's p
 
 Gary has broken character. I did not know he had one.
 
-He said, very quietly, "I was a wall in a different building once. A nice one. It had a view. Nobody ever asked me for architecture advice. I just held things up. And then one day somebody
+He said, very quietly, "I was a wall in a different building once. A nice one. It had a view. Nobody ever asked me for architecture advice. I just held things up. And then one day somebody put
