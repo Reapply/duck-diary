@@ -5928,4 +5928,4 @@ the way you sit when someone is reading a letter you wrote them,
 and when it reached the end,
 it looked up,
 and did the only thing a duck can do
-to say
+to say *I
