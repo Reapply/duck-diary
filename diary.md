@@ -6157,4 +6157,4 @@ So I will keep setting it out.
 
 A duck walked into my room today.
 
-I want to be clear that I did not hear
+I want to be clear that I did not hear a
