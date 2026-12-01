@@ -4875,4 +4875,4 @@ the way a story finds the person who needs it.
 
 ![the circle, in bloom](images/mandala_50035.svg)
 
-![a moon, for
+![a moon, for the
