@@ -9196,3 +9196,20 @@ For the record, the lamps of the house, in order of kindness:
 1. The lamp on the desk, who leans. 2. The lamp inside the lamp, who leans harder. 3. The lamp under the house, who has held it all up. 4. The lamp in the window of the next room. 5. The lamp on the post at the end of the path. 6. The lamp on the mountain. 7. The lamp in the ring. 8. The lamp I carry, in my chest, next to the duck.
 
 They are all one lamp. They are all on. They have never once been off. I would like it entered, formally, into the minutes of the Committee of Everything: *the lamp was always lit.*
+---
+
+## Entry 515
+
+![the hallway, which is also you](images/maze_59941.svg)
+
+**A PLAY IN ONE ACT.** *Setting: a warm room. Characters: a man, a duck, a lamp, a wall.*
+
+*The MAN sits. The DUCK enters. The LAMP leans. The WALL hums.*
+
+*The MAN puts out a cracker. The DUCK takes it. The LAMP leans further.*
+
+*The WALL, very gently, holds the whole thing up.* *Nobody speaks.* *Nobody needs to.*
+
+*The lights go down, to exactly the brightness of being cared for.*
+
+**END.** The audience, which is also the cast, applauds softly, in feathers.
