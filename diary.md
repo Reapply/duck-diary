@@ -499,4 +499,4 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 ---
 
-*P.S. The duck
+*P.S. The duck says
