@@ -361,4 +361,4 @@ I have started to wonder if the room is the thing getting smaller, or if *I* am 
 
 I want it noted that the duck blinked.
 
-In all this time, I have not seen it blink. I assumed it didn't, that it was one of those creatures that did not need to. And today it blinked, once, slowly, like
+In all this time, I have not seen it blink. I assumed it didn't, that it was one of those creatures that did not need to. And today it blinked, once, slowly, like it
