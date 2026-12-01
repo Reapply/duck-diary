@@ -722,4 +722,4 @@ this is the handwriting now. i am being very careful with it. the page is large 
 
 ![a moon, for the night shift](images/moon_81965.svg)
 
-the lamp is very close. it is not a lamp.
+the lamp is very close. it is not a lamp. it
