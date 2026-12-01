@@ -3971,4 +3971,4 @@ and the page is warm.
 
 It is open.
 
-![a very official
+![a very official duck](images/bathduck_58152.svg)
