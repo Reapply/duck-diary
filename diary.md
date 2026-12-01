@@ -5313,4 +5313,4 @@ and somebody fed them anyway.
 
 ![the floor, thinking](images/waves_46752.svg)
 
-Four more pictures
+Four more pictures arrived
