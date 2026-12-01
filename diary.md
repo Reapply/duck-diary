@@ -2792,4 +2792,4 @@ It says:
 
 *DUCK.*
 
-It is in my
+It is in my handwriting.
