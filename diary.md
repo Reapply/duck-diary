@@ -2721,4 +2721,4 @@ Some things you only keep by listening.
 
 ![the circle on the floor](images/circle_3789.svg)
 
-I put my
+I put my hand
