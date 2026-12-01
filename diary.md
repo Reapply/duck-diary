@@ -537,4 +537,4 @@ I don't know what that means and I understood it completely.
 
 ---
 
-## Entry 36 — The Duck Is
+## Entry 36 — The Duck Is Not
