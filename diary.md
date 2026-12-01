@@ -2764,4 +2764,4 @@ It is exactly the size of the room.
 
 I sleep.
 
-In the dream the
+In the dream the walls
