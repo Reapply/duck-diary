@@ -4159,4 +4159,4 @@ I found six doors today.
 
 ![a ladder, going somewhere](images/ladder_60385.svg)
 
-![the
+![the rooms,
