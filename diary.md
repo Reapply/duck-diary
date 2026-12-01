@@ -4594,4 +4594,4 @@ We go down together, the new one and I.
 It does not know the staircase is a spiral.
 It thinks it is simply the way the house is built.
 
-I do
+I do not
