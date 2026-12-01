@@ -4672,4 +4672,4 @@ I want to be clear that I did not hear a door.
 I did not need to.
 The room was already open.
 It was always going to be.
-It was only waiting
+It was only waiting for
