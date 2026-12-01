@@ -4222,3 +4222,5 @@ when someone starts, without warning, to sing.
 ## Entry 256
 
 ![the staircase](images/spiral_4360.svg)
+
+![the
