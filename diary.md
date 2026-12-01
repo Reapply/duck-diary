@@ -6239,4 +6239,4 @@ I have worked out what the circle is.
 
 It is not a trap.
 It is not a shrine.
-It is not a
+It is not a thought
