@@ -3584,4 +3584,4 @@ and, on balance, approved.
 
 ## Entry 211
 
-![the floor, in
+![the floor, in tiles](images/tiles_15716.svg)
