@@ -2323,4 +2323,4 @@ He pauses.
 
 He writes:
 
-*A
+*A duck
