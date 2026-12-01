@@ -1931,4 +1931,4 @@ They all have.
 "That is what I was afraid of."
 
 "It's not so bad," it says.
-"Tuesday is just the
+"Tuesday is just the day
