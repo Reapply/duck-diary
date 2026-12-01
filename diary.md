@@ -511,4 +511,4 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 I would like to retract Entry 33.
 
-I did not leave. I want to be precise about this. I stepped through the door and the sky was very large and there was a puddle, and I stood in the sun, and it was lovely, and then I noticed that the sky had a faint circle
+I did not leave. I want to be precise about this. I stepped through the door and the sky was very large and there was a puddle, and I stood in the sun, and it was lovely, and then I noticed that the sky had a faint circle in
