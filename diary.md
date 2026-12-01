@@ -3453,3 +3453,5 @@ in a voice like the first morning of the world:
 ![the lamp, leaning in](images/lamp_20781.svg)
 
 We laugh.
+
+We
