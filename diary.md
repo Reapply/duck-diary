@@ -1497,4 +1497,4 @@ Nobody corrects it.
 
 ## Entry 97
 
-![a feather left on the
+![a feather left on the desk](images/feather_90632.svg)
