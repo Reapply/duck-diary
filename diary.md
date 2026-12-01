@@ -2788,4 +2788,4 @@ The desk is clear except for one thing:
 
 a card.
 
-It
+It says:
