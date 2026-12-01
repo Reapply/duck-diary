@@ -1086,4 +1086,4 @@ Then it said, kindly:
 
 ## Entry 71
 
-![the pen, which
+![the pen, which is
