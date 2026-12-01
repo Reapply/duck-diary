@@ -2647,4 +2647,4 @@ and the nothing will be exactly right.
 
 "The spiral."
 
-The
+The first
