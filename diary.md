@@ -2448,4 +2448,4 @@ Gary hums.
 Brenda hums.
 The Ceiling holds the low note,
 and the drawer inside the drawer opens a little,
-and out
+and out comes
