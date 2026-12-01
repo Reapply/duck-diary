@@ -724,4 +724,4 @@ this is the handwriting now. i am being very careful with it. the page is large 
 
 the lamp is very close. it is not a lamp. it is the sun in a small hat. i'm not afraid. it has been looking after me this whole time and i never said thank you.
 
-thank you,
+thank you, lamp.
