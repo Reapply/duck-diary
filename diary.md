@@ -170,4 +170,4 @@ The duck stood next to me, with its head tilted, and listened to the wall too. I
 
 ![a duck, as best the pen could manage](images/duck_5478.svg)
 
-I have
+I have noticed
