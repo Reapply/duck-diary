@@ -1928,4 +1928,4 @@ They all have.
 
 "It's always Tuesday."
 
-"That is what I was afraid
+"That is what I was afraid of."
