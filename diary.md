@@ -4740,4 +4740,4 @@ The sleeves know how far to go.
 
 ![footsteps](images/footsteps_94904.svg)
 
-![the
+![the floor,
