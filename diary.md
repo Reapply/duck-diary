@@ -5538,4 +5538,4 @@ It writes:
 *you.*
 
 I look at it for a long time.
-I do not
+I do not cross
