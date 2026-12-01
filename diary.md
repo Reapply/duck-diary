@@ -1600,4 +1600,4 @@ They sit.
 
 The lamp comes on.
 
-Somewhere in the
+Somewhere in the wall,
