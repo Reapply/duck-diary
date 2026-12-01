@@ -2886,4 +2886,4 @@ And it is *taken.*
 Behind me, very faintly,
 through a door the color of a wall,
 an office is humming,
-and a lamp
+and a lamp is
