@@ -3287,4 +3287,4 @@ I take the second.
 
 It is warmer.
 
-I do not
+I do not count
