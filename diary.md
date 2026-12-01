@@ -1597,3 +1597,5 @@ Then, because I remember how it felt, I add:
 ![the lamp, leaning in](images/lamp_4486.svg)
 
 They sit.
+
+The
