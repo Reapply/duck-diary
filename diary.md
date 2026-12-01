@@ -3120,4 +3120,4 @@ want
 
 ## Entry 179
 
-![the lamp, as seen by
+![the lamp, as seen by the
