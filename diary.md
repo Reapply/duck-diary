@@ -5610,4 +5610,4 @@ is a first.
 ![a moon, for the night shift](images/moon_86168.svg)
 
 It rains softly on the new numbers.
-The moon is out, and it is not the
+The moon is out, and it is not the same
