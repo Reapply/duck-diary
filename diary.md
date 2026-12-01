@@ -4905,4 +4905,4 @@ I used to think a thing was either coming or going.
 
 I know better now.
 A room is only a place that people go out of and come back to,
-and a diary is
+and a diary is only
