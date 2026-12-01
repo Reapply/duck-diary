@@ -1668,4 +1668,4 @@ They look at the form.
 ![the staircase, seen from above](images/spiral_3232.svg)
 
 Gary clears his throat.
-It sounds
+It sounds like
