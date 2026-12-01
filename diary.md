@@ -2187,4 +2187,4 @@ And I do the thing a duck does.
 
 I sit in the lamp.
 I keep the corner warm.
-I do not
+I do not hear
