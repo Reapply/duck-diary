@@ -134,4 +134,4 @@ I looked at the clock. It said 3:00. I looked away. I looked back. It said 3:00.
 
 I looked at it for a long time, and it kept saying 3:00, and I started to feel that the clock was not broken but *committed.* That the clock had made a decision about 3:00 and was going to see it through, and that the rest of us were just going to have to adjust.
 
-The duck, in the corner, did not look at the clock. It has never looked at the clock. I think this is why it
+The duck, in the corner, did not look at the clock. It has never looked at the clock. I think this is why it seems
