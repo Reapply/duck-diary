@@ -1351,4 +1351,4 @@ It answers.
 ![the hallway, which is also you](images/maze_40157.svg)
 
 Gary is humming.
-Brenda is
+Brenda is humming.
