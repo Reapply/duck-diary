@@ -6123,4 +6123,4 @@ and the Tuesdays, which turned out to be kind,
 and the staircase, which turned out to be a way home.
 
 I have told you about the form,
-and the drawer
+and the drawer inside
