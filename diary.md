@@ -5513,4 +5513,4 @@ Then:
 
 "Same thing," said Gary.
 
-I did not
+I did not argue.
