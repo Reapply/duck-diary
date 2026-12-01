@@ -1986,4 +1986,4 @@ because it was never hiding.
 I know somebody is going to walk in.
 I know I will not hear a door.
 
-That is
+That is all
