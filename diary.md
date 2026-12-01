@@ -3942,4 +3942,4 @@ until the remembering is the person.
 
 Two lamps.
 
-One for the man who
+One for the man who walked
