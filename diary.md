@@ -830,3 +830,4 @@ words.
 I am trying to keep the words.
 
 here are the ones I still have:
+lamp
