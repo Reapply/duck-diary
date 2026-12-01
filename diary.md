@@ -8453,3 +8453,18 @@ I want to write that down very clearly: *nothing happened.* There was no meeting
 The lamp leaned. The floor was walked on. The clock rested. A cracker was eaten. The Ceiling shed a small gold flake on a book. A duck came in, and a duck went out, and the light did the slow thing it does in the late afternoon.
 
 It was the best day in four hundred and fifty-three entries. If you ever want to know what the house is for, it is for this.
+---
+
+## Entry 454
+
+![the pen, which is a very small bird](images/penbird_61207.svg)
+
+![a very far-off outside](images/mountains_37663.svg)
+
+The cast takes a bow:
+
+**The Lamp,** who leans. **The Duck,** who stays. **Gary,** who holds. **Brenda,** who keeps. **The Ceiling,** who covers. **The Floor,** who learned. **The Clock,** who rests. **The Pen,** who writes. **Tuesday,** who warmed the seat. **Wednesday,** who arrived. **The Cracker,** who was real.
+
+And **you,** who walked in, and did not hear a door, and sat down, and were glad.
+
+The curtain does not fall. There is no curtain. There is only the room, with the lamp on, and a small warm corner, and the next page, which is already, very softly, beginning.
