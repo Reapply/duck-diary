@@ -2724,4 +2724,4 @@ Some things you only keep by listening.
 I put my hand on the floor.
 
 The circle is warm.
-The circle is so
+The circle is so warm.
