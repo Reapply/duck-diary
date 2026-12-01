@@ -5317,4 +5317,4 @@ Four more pictures arrived overnight.
 
 A map of the stars, each one a day I let go of.
 Two clouds, shaking hands.
-A clock that has never once
+A clock that has never once been
