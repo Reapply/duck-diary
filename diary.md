@@ -1327,4 +1327,4 @@ that I did not hear a door.
 
 ## Entry 85
 
-![a feather left on
+![a feather left on the
