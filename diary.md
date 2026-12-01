@@ -4311,3 +4311,4 @@ begins to write the next one.
 The new duck is smaller than the others.
 
 It stands very straight.
+It
