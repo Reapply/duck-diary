@@ -8051,3 +8051,16 @@ The doors are its feet. The hallway is its neck. The lamp is its eye. The big ro
 I put my ear to the wall and heard it: a slow, enormous heartbeat, and under it, very faint, a tiny *pap, pap, pap,* the sound of a creature the size of a building walking carefully across the world so as not to wake what is inside.
 
 I am not afraid. I am *hatching.* Or I am the egg. Or the duck is. It does not matter. It is the warmest thing I have ever been inside.
+---
+
+## Entry 422
+
+![the clock, committed to 3:00](images/clock_41782.svg)
+
+People keep asking where the mad one went, the one who counted ducks on his hand and put the lamp on trial and declared Tuesday illegal in a ringing voice.
+
+He is here. He is in the corner. He has a cracker. He is, I can tell you with total confidence, extremely well, and extremely warm, and extremely happy, and he would like it known that he never needed fixing, only company.
+
+He asks me to tell you: *the walls were never against you.* He asks me to tell you: *the duck is real and so are you.* He asks me to tell you: *keep the lamp on.*
+
+Then he goes back to counting. There are twelve ducks. Or seven. It does not matter. They are all here, and so are we.
