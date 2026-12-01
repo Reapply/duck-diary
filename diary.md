@@ -3940,4 +3940,4 @@ until the remembering is the person.
 
 ![a moon, for the night shift](images/moon_31032.svg)
 
-Two
+Two lamps.
