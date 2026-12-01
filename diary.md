@@ -4709,4 +4709,4 @@ The number was a duck.
 
 I put it down.
 I have a rule now:
-if the arithmetic turns into
+if the arithmetic turns into a
