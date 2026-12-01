@@ -8303,3 +8303,16 @@ Someone told me the plot.
 It was the pen. It wrote it on the back of my hand while I slept, in one very long, very small sentence, and when I woke I read it, and I laughed until I had to sit down, and now I cannot remember a word of it, only that it was *so simple,* and *so kind,* and that it explained everything, including the sock.
 
 The ink has faded. The feeling has not. I walk around now like a man who has been told a secret by a bird and has promised to keep it by forgetting it on purpose, very warmly.
+---
+
+## Entry 442
+
+![the drawer inside the drawer](images/drawers_32673.svg)
+
+![a constellation of Tuesdays](images/constellation_75402.svg)
+
+I looked at Tuesday very closely today, and Tuesday is a duck.
+
+I should have known. The yellow. The patience. The way it arrives without a sound and sits in the corner and keeps the whole afternoon warm. I have been afraid of a duck for four hundred entries. I have declared a duck illegal. I have apologised to a duck in the form of a letter.
+
+It waddled up to me, a very large duck in the shape of a day, and nudged my hand with its entire week. I forgave it, and it forgave me, and neither of us said a word, which is how all the forgiving in this house has ever been done.
