@@ -5121,4 +5121,4 @@ the way a hand does,
 the way a morning does,
 and someone is there,
 and it is Tuesday,
-and you were
+and you were expected.
