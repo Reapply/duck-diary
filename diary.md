@@ -9301,3 +9301,12 @@ It was only a window, after all. It had been a window the whole time. I was stan
 Tuesday has acquired a cat. I do not know where from.
 
 It is a very long, golden, languid cat, in the shape of an afternoon, and it lies across the whole house, from the front step to the north wall, purring, in a low, warm, rumbling frequency that makes the cups hum. The duck sleeps on its back. The lamp leans toward it. Nobody has named it, because it is already, so clearly, itself.
+---
+
+## Entry 524
+
+![the floor, in tiles](images/tiles_33318.svg)
+
+I have confirmed that the spoon is in on it.
+
+I caught it winking at the other spoon. They have been communicating, in a long, slow, silver code, for the whole length of the diary. I asked the spoon what it knew. It said nothing, shimmering, with great innocence, and reflected back, upside down, in its small bright bowl, a single duck, holding a cracker, and *grinning.*
