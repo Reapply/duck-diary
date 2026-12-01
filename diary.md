@@ -72,4 +72,4 @@ I gave the duck a cracker in Entry 1. I did not see it eat the cracker. I have n
 
 Possibility one: the duck ate it quickly.
 Possibility two: Gary ate it. (Gary is a wall. Gary has no mouth. This is exactly what Gary would want me to think.)
-Possibility three:
+Possibility three: there
