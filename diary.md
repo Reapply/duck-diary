@@ -5014,4 +5014,4 @@ And an archive is only a place that has decided you are worth keeping.
 
 ![an inkblot Gary would call architecture](images/inkblot_55146.svg)
 
-I lay on the floor and looked
+I lay on the floor and looked at
