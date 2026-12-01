@@ -3735,4 +3735,4 @@ pap.
 
 ## Entry 225
 
-![the circle, wide as a
+![the circle, wide as a room](images/circle_1911.svg)
