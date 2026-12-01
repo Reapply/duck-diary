@@ -5353,4 +5353,4 @@ I signed the Tuesdays.
 But the house wrote most of it.
 The lamp wrote the light. The pen wrote the pen.
 The duck wrote every footstep,
-and nobody ever asked the duck
+and nobody ever asked the duck to
