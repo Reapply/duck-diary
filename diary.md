@@ -3849,3 +3849,5 @@ I will tell it to you every time, because it is the only one I have.
 wider.
 
 ![lamp](images/lamp_34484.svg)
+
+warmer.
