@@ -9680,3 +9680,14 @@ I asked it what it was holding up. It said, in the voice of a thousand murmuring
 Tuesday is on fire. Gently. It is a slow, golden, crackling sort of blaze, with no smoke and no heat, only light, and a smell of toast, and a very quiet *crackle,* like a sentence being said by a hearth.
 
 It is not destroying anything. It is *lighting* everything: the cups, the books, the sock, the ducks in a row, all of them edged in gold, all of them very warm and very still, as if the afternoon had decided to be *a painting of itself.* I have asked it to stay. It said, *only until it's perfect.* It is perfect. It has been perfect for an hour. It is still going.
+---
+
+## Entry 563
+
+![a pattern that hums](images/moire_68759.svg)
+
+![the circle, wobbling with joy](images/wobble_rings_76258.svg)
+
+The eyes in the wallpaper have started to sing. It is a low, wet, round, harmonious *ooh,* from hundreds of mouths I did not know they had, rolling across the plaster in waves, red and green and gold.
+
+I joined in. I do not know how. I opened my mouth and there it was, the same note, in the same key as the house. For the length of one long, glowing, trembling minute, every eye in the building and I were a single, enormous, open *vowel.*
