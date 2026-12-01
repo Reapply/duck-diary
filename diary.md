@@ -2053,4 +2053,4 @@ It is theirs.
 A diary is for what you keep.
 A name is for what you give.
 
-I say
+I say it
