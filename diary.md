@@ -1908,4 +1908,4 @@ Ceiling?
 *...*
 
 The Ceiling does not answer.
-The Ceiling
+The Ceiling is
