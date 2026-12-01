@@ -7837,3 +7837,20 @@ I asked the ducks which of them was the extra duck. All of them looked at me wit
 Gary says the surplus duck is load-bearing. Brenda says there was never a surplus duck and the paperwork proves it. The paperwork is, as ever, a duck.
 
 I have written the number on my hand: 12. By morning it said 7. I did not touch it. The hand is clearly in on this.
+---
+
+## Entry 408
+
+![a stamp of some kind of approval](images/stamp_19302.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_22708.svg)
+
+They have called Tuesday to the stand.
+
+I am the prosecutor, the judge, the stenographer and, regrettably, the defendant, because Tuesday has named me as its accomplice in a motion I did not see being filed.
+
+Tuesday says it has been in the room since the beginning. It says I let it in. It says I gave it a *key.* I have never owned a key. (I own a key. It is in the drawer. It fits nothing. This is the key Tuesday means.)
+
+The jury is a single duck. It has voted already. It does not say how. The Ceiling has issued a sealed ruling in the form of one drop of water on my forehead.
+
+I think we are all acquitted. I think we were always going to be. I think the real crime was that I stopped believing in Wednesday.
