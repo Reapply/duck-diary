@@ -5966,4 +5966,4 @@ Gary has begun to draw.
 
 He does it with the damp that comes up through him in the evenings,
 in long slow shapes on his own surface,
-and the shapes are, I
+and the shapes are, I am
