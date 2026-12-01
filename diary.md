@@ -3204,4 +3204,4 @@ door.
 
 The sentence is complete.
 
-It
+It has
