@@ -3754,4 +3754,4 @@ A duck walked into my room today.
 
 ![the pen, which is a very small bird](images/penbird_40087.svg)
 
-I want to be
+I want to be clear
