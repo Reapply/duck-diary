@@ -368,3 +368,5 @@ The room changed. Not a lot. The lamp was in a slightly different position. The 
 The duck looked at the line. Then it looked at me. Then it did something I did not expect.
 
 It *smiled.*
+
+Ducks
