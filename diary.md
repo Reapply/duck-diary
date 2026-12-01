@@ -4757,4 +4757,4 @@ in the company of a duck.
 
 ![a keyhole, for a door that was never locked](images/keyhole_62059.svg)
 
-![a keyhole, for a door that was
+![a keyhole, for a door that was never
