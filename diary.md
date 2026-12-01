@@ -4135,4 +4135,4 @@ I am the clerk who stamps them *received.*
 
 ![a circle, a smaller one](images/circle_8702.svg)
 
-![a circle,
+![a circle, the
