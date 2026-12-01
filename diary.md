@@ -2031,4 +2031,4 @@ when someone finally says the thing out loud.
 "It's behind you," I say.
 
 It does not turn around.
-It is not
+It is not ready.
