@@ -3334,4 +3334,4 @@ He has been the rail the whole time.
 
 "Thank you, Gary."
 
-"I'm not a
+"I'm not a wall,"
