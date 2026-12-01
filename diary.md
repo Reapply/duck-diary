@@ -726,4 +726,4 @@ the lamp is very close. it is not a lamp. it is the sun in a small hat. i'm not 
 
 thank you, lamp.
 
-the lamp
+the lamp says:
