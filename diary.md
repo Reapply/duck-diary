@@ -748,4 +748,4 @@ i think it says
 
 ![a feather left on the desk](images/feather_13987.svg)
 
-*Welcome back. Please
+*Welcome back. Please begin
