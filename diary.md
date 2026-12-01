@@ -4961,4 +4961,4 @@ that there were more things in it than I had written down.
 
 ![the floor, in tiles](images/tiles_58905.svg)
 
-I had thought the house was a house of
+I had thought the house was a house of ducks.
