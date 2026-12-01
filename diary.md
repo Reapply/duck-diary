@@ -3297,4 +3297,4 @@ is only a very long way home.
 
 ## Entry 193
 
-![the
+![the circle,
