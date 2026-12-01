@@ -581,4 +581,4 @@ I think the diary has started writing me. I think that's allowed. I think it's p
 
 ![a stamp of some kind of approval](images/stamp_67585.svg)
 
-Gary has broken character.
+Gary has broken character. I
