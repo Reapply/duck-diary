@@ -4804,3 +4804,5 @@ It is here.
 ---
 
 ## Entry 285
+
+![footsteps](images/footsteps_95662.svg)
