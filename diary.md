@@ -5909,4 +5909,4 @@ in the same worn red ink:
 
 ![the hallway, which is also you](images/maze_69310.svg)
 
-![the lamp,
+![the lamp, or
