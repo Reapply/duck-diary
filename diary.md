@@ -2306,4 +2306,4 @@ in the voice of an office that has been waiting:
 He is going to write the first entry.
 
 I can feel it coming the way you feel weather.
-He has the
+He has the pen.
