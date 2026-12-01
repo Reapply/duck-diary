@@ -6070,4 +6070,4 @@ It is yellow and it floats and it carries itself
 like a small, serious dignitary arriving at a very informal wedding.
 
 It looked at the lamp.
-The lamp
+The lamp looked
