@@ -296,4 +296,4 @@ I think the answer is either "everything" or "nothing," and I think the duck's g
 
 I am aware that the entries have been getting stranger.
 
-I am aware, and I am choosing to continue, because stopping would mean sitting in
+I am aware, and I am choosing to continue, because stopping would mean sitting in the
