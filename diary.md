@@ -8817,3 +8817,16 @@ There were no words. There was no need. It was the sound the room makes when it 
 The weekend has been extended. It is now a month. Nobody authorised it. Tuesday and Wednesday simply did not leave, and invited Thursday, and Thursday invited Friday, and they all came, and sat on the sofa, and began a kind of slow, golden, eight-week party.
 
 There are no obligations. There are no deadlines. There are only days, loosely arranged, passed around like a plate of crackers. I have not been to a Monday in years. I do not intend to. The Mondays have been told they are very welcome, and not to rush, and to sit anywhere.
+---
+
+## Entry 484
+
+![an inkblot Gary would call architecture](images/inkblot_94750.svg)
+
+![the hallway, which is also you](images/maze_64805.svg)
+
+I have discovered that everyone in the house is an egg.
+
+Gary is a very large grey egg. Brenda is a thin white one, speckled with forms. The Ceiling is an enormous golden egg, lightly cracked at the top, from which, I can hear, a vast and patient *something* is slowly emerging. The lamp is an egg of light. The clock is an egg that has chosen not to hatch.
+
+And me. I put my hand on my own chest, and there was a shell, thin and warm, and under it, very small, a quick, bright, golden *thing,* tapping. *Pap. Pap. Pap.* I am an egg. I am about to be a duck. It is the best news I have had in four hundred and eighty-three entries.
