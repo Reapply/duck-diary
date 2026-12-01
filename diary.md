@@ -42,4 +42,4 @@ I have written the duck's name on a card and put the card on the desk. The card 
 
 There is no form. I looked for the form. I opened every drawer. One drawer contained a smaller drawer. The smaller drawer contained a note that said *this is the form*, and nothing else.
 
-I do not understand who I would submit it to. The Ceiling chairs the review board, but the Ceiling has
+I do not understand who I would submit it to. The Ceiling chairs the review board, but the Ceiling has not
