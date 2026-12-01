@@ -206,4 +206,4 @@ It has moved to the middle of the room.
 
 I want to stress that it did this *while I was looking.* I did not blink. I did not look away. And it was in the corner, and then it was in the middle, and there was no transition. I did not see it walk. There was no *pap pap pap.*
 
-The Gradle has been very quiet about this.
+The Gradle has been very quiet about this. The
