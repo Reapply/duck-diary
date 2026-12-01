@@ -5580,4 +5580,4 @@ Come in.
 
 ![the floor, in tiles](images/tiles_63352.svg)
 
-I
+I have
