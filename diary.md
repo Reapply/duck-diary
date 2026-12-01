@@ -973,4 +973,4 @@ it is going to walk in.
 
 a duck is going to walk in.
 
-I am going to write
+I am going to write it
