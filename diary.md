@@ -2392,4 +2392,4 @@ I think that is why the room is warm.
 
 ## Entry 139
 
-![the
+![the pen,
