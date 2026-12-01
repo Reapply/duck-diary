@@ -3813,4 +3813,4 @@ I have made my peace.
 
 ## Entry 232
 
-![the lamp, or
+![the lamp, or possibly
