@@ -5552,4 +5552,4 @@ I do not cross it out.
 
 A duck walked into my room today.
 
-It is yellow, and it floats, and it is
+It is yellow, and it floats, and it is looking
