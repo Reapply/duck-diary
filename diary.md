@@ -5267,4 +5267,4 @@ underlined twice:
 
 ![a window onto the next room](images/window_11167.svg)
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_51553.svg)
