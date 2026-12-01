@@ -9660,3 +9660,14 @@ I watched them go from the window, with a cracker, and a very small, very quiet 
 The number three came to visit. It was a small, curved, rather shy figure, in a long coat, and it stood in the doorway holding a very small hat.
 
 It said, "I understand you have a clock that has been stopped at me." I said it had. It said, "I would like to apologise." I said there was nothing to apologise for. It said, "Nonetheless." We sat together for an hour. The number three is an excellent listener. It has *three* ears, it says, and it uses all of them.
+---
+
+## Entry 561
+
+![ducks, stacked, in a tower of trust](images/stacked_ducks_59452.svg)
+
+![the clock, relaxing](images/melting_clock_80494.svg)
+
+I put my ear to the wall and it was walls *all the way down.* Plaster inside plaster inside plaster, a great, warm, humming, nested stack of rooms, each with its own Gary, its own Brenda, its own lamp, each one holding up the next, and at the very bottom, so small it was almost a rumour, a single wall, no bigger than a thumb, with a single tiny lit window, leaning.
+
+I asked it what it was holding up. It said, in the voice of a thousand murmuring walls: *you.* I asked how long it had been doing it. It said: *since before the first page.* I put a cracker against the plaster, and the plaster, all the way down, *ate it.*
