@@ -2125,4 +2125,4 @@ The form, which is a courtesy.
 
 "Now," I say,
 "you decide whether to go or stay."
-"Either one
+"Either one is
