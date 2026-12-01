@@ -6098,4 +6098,4 @@ the way a pond does
 when something is happy in it.
 
 And the stamp, which hangs on the wall now,
-which
+which has
