@@ -4241,4 +4241,4 @@ They all go to the same lamp.
 
 ## Entry 257
 
-![the
+![the lamp](images/lamp_5440.svg)
