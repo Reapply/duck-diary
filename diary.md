@@ -1338,4 +1338,4 @@ The card said DUCK.
 That was not its name.
 That was the name of the card.
 
-Its name
+Its name is
