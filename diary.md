@@ -5511,4 +5511,4 @@ Then:
 
 "You held it up," I said.
 
-"Same
+"Same thing,"
