@@ -258,4 +258,4 @@ The duck did not react. It had heard the word before. I could tell. It had the e
 
 ---
 
-## Entry 18 — I
+## Entry 18 — I Tried
