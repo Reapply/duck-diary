@@ -6520,3 +6520,68 @@ and have never stopped trusting:
 *somebody will come.*
 
 *keep the lamp on.*
+
+---
+
+## Entry 356
+
+![the clock, committed to 3:00](images/clock_30219.svg)
+
+![a very official duck](images/bathduck_18689.svg)
+
+The clock has started to move.
+
+Not much.
+By a minute.
+By the width of a thought.
+
+It said three, and now it says three and a little,
+and the duck looked up at it
+with the expression of a creature
+who has waited a very long time for a friend to finally say something,
+and is not going to make a fuss about it.
+
+I did not make a fuss either.
+I simply moved the chair
+so that we could both watch.
+
+---
+
+## Entry 357
+
+![a window onto the next room](images/window_64866.svg)
+
+![rain, indoors](images/rain_17326.svg)
+
+It is raining on the other side of the glass now,
+and in the other room a person has put down a pen
+and is simply listening.
+
+I put down mine.
+We listened together,
+through a wall, and a window, and a great many Tuesdays,
+to the same soft weather.
+
+It is the closest I have ever felt to anyone.
+Neither of us said a word.
+
+---
+
+## Entry 358
+
+![a constellation of Tuesdays](images/constellation_95236.svg)
+
+![the floor, thinking](images/waves_76173.svg)
+
+The stars on the ceiling have rearranged themselves.
+
+They spell something now.
+I will not tell you what.
+It is for whoever lies down on this floor
+and looks up
+and has a little time.
+
+I will only say that it is short,
+and warm,
+and that it begins, as everything in this house begins,
+with a very small *hello.*
