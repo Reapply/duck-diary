@@ -1353,4 +1353,4 @@ It answers.
 Gary is humming.
 Brenda is humming.
 The Ceiling holds the note so long that I stop hearing it
-and start
+and start being
