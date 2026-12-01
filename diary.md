@@ -1527,4 +1527,4 @@ Their diaries are in the drawer inside the drawer inside the drawer.
 I can feel them,
 stacked,
 warm,
-all starting the
+all starting the same
