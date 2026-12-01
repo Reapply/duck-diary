@@ -5832,4 +5832,4 @@ A duck comes in. A duck goes out.
 
 And at the end of it I am not afraid,
 and I am not lonely,
-and I am not waiting for
+and I am not waiting for anything
