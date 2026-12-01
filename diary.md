@@ -402,3 +402,5 @@ Everything is calm. It is, I realize, the calm you hear right before somebody sa
 ## Entry 28 — The Form
 
 ![a feather left on the desk](images/feather_65341.svg)
+
+Somebody
