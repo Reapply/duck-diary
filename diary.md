@@ -6285,3 +6285,4 @@ It was not a stranger's.
 It was the look you give a person
 when you have walked a very long way
 and the lamp is on,
+and
