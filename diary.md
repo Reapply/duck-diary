@@ -6017,4 +6017,4 @@ where the light is best.
 I walked the hallway tonight.
 
 It was long.
-It was
+It was kind.
