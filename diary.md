@@ -4188,4 +4188,4 @@ I want to be clear that I did not hear a door.
 
 I would like to know how four ducks
 got into a room with six open doors
-and a man who was only trying to write
+and a man who was only trying to write a
