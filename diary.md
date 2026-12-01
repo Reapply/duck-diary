@@ -146,4 +146,4 @@ I would like to clarify that I talk to things *deliberately.* This is a professi
 
 Today I said good morning to the chair, and the chair did not respond, and I took that as a respectful silence.
 
-I said
+I said good
