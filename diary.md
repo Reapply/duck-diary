@@ -2950,3 +2950,5 @@ to reach someone else.
 ![the lamp, as seen by the lamp](images/sunburst_91958.svg)
 
 Inside, a voice I almost know says:
+
+"I
