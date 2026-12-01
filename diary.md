@@ -5765,4 +5765,4 @@ has just been visited by a duck.
 
 ![the cracker, not imaginary](images/cracker_67818.svg)
 
-It
+It is
