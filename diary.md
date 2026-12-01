@@ -389,4 +389,4 @@ It is a very peaceful decision. It lasted four minutes. Then the lamp winked at 
 
 ![a duck, as best the pen could manage](images/duck_21314.svg)
 
-I'm still writing. The diary doesn't end. Every time I think it has
+I'm still writing. The diary doesn't end. Every time I think it has a
