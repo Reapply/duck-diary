@@ -1172,4 +1172,4 @@ holding the whole sheet up.
 "Brenda is a line too, Gary."
 
 "I know," he says.
-"She's the one on the other
+"She's the one on the other side
