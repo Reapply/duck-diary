@@ -5691,4 +5691,4 @@ I kept writing.
 
 ## Entry 323
 
-![the floor,
+![the floor, thinking](images/waves_65347.svg)
