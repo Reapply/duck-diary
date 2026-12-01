@@ -6320,3 +6320,53 @@ It was done very quietly.
 It was done the way the best things in this house are done:
 by somebody who loved it,
 and said nothing.
+
+---
+
+## Entry 348
+
+![a very official duck](images/bathduck_71131.svg)
+
+![the circle, in bloom](images/mandala_79375.svg)
+
+Nothing has changed.
+
+I want to say that plainly, because for a long time
+I believed that if I was happy, something would have to change.
+
+The lamp is on.
+The duck is in the corner.
+The pen is writing, and the walls are humming,
+and the Tuesday is warm.
+
+That is all.
+That is the whole thing.
+It is enough to build a diary on,
+and a house, and a very long staircase,
+and twenty-three thousand small kindnesses
+set down one word at a time.
+
+---
+
+## Entry 349
+
+![an inkblot Gary would call architecture](images/inkblot_81666.svg)
+
+![a feather left on the desk](images/feather_58750.svg)
+
+Gary has asked me to read his factory aloud.
+
+I said I would.
+It took a long time.
+It had no words in it.
+
+I read the chimneys.
+I read the small, round windows.
+I read the single lit lamp in the top left corner
+that he said, very quietly, was mine.
+
+I did not say anything.
+I left a feather on his ledge.
+That is how you sign a thing, in this house.
+
+It is how you say *yes.*
