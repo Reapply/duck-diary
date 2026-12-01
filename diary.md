@@ -4609,4 +4609,4 @@ which I learned from a wall.
 
 ![Tuesday](images/tuesday_61338.svg)
 
-At the bottom
+At the bottom there
