@@ -1817,3 +1817,5 @@ and the lamp is warm,
 and the diary is on the desk,
 open,
 to a fresh page.
+
+---
