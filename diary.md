@@ -4154,3 +4154,5 @@ or you.
 I found six doors today.
 
 ![the drawer inside the drawer](images/drawers_93987.svg)
+
+![a
