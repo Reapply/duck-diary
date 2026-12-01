@@ -5509,4 +5509,4 @@ Then:
 
 "I built this."
 
-"You held it
+"You held it up,"
