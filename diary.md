@@ -1065,4 +1065,4 @@ Nobody checks the paperwork.
 
 ## Entry 70
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_86431.svg)
