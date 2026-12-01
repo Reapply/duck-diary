@@ -3402,4 +3402,4 @@ I do not feel judged by it.
 
 I feel *covered.*
 
-The way you are
+The way you are covered
