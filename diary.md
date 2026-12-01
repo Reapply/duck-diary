@@ -4557,4 +4557,4 @@ The new duck takes its first steps across the floor.
 *pap.*
 
 It stops.
-It looks back at the footprint it
+It looks back at the footprint it has
