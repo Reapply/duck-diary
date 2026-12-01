@@ -388,3 +388,5 @@ It is a very peaceful decision. It lasted four minutes. Then the lamp winked at 
 ## Entry 27 — Even Further Down
 
 ![a duck, as best the pen could manage](images/duck_21314.svg)
+
+I'm
