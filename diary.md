@@ -712,4 +712,4 @@ The handwriting is getting smaller.
 
 ## Entry 50 — and smaller
 
-![a
+![a very
