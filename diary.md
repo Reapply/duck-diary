@@ -1794,4 +1794,4 @@ They put the pen down.
 
 "I don't know."
 "But the door is right there."
-"It's the color of
+"It's the color of the
