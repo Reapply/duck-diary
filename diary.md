@@ -118,4 +118,4 @@ I have put the lamp on trial.
 
 It is the only way. The lamp has been in a suspicious position, and nobody else is going to hold it accountable. Gary has volunteered to be the judge. I have declined, because Gary once tried to convict a spreadsheet of arson.
 
-I am the judge.
+I am the judge. The
