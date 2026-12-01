@@ -1902,3 +1902,5 @@ Gary, are you there?
 Brenda?
 
 "Present," says Brenda, "and denying everything."
+
+Ceiling?
