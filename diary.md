@@ -5197,4 +5197,4 @@ in the voice of every committee that ever loved a person:
 ![the lamp, as seen by the lamp](images/sunburst_62628.svg)
 
 It is three o'clock.
-It is going to be three o'clock for as long as it
+It is going to be three o'clock for as long as it takes.
