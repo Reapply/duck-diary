@@ -4863,4 +4863,4 @@ Perhaps it is the way the house hums.
 Perhaps there is simply a kind of room
 that ducks find,
 the way water finds a low place,
-the way a story
+the way a story finds
