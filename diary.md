@@ -2661,4 +2661,4 @@ The first duck looks at me with something very close to a smile.
 
 I stand.
 
-The
+The chair,
