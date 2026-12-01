@@ -3928,4 +3928,4 @@ Three Tuesdays.
 They are all slightly different.
 They are all exactly the same.
 I used to find this upsetting.
-Now I think it is simply how a room
+Now I think it is simply how a room remembers
