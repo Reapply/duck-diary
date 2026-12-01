@@ -4387,3 +4387,5 @@ with nothing in it but welcome.
 ![a very far-off outside](images/mountains_43579.svg)
 
 ![the staircase](images/spiral_4358.svg)
+
+![the
