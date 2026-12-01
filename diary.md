@@ -919,4 +919,4 @@ and I want to be clear that I did not hear a door.
 
 ![the rooms, one of them lit](images/rooms_77027.svg)
 
-and I want to be clear that I did not hear a
+and I want to be clear that I did not hear a door
