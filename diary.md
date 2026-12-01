@@ -4725,4 +4725,4 @@ I want to describe what it is like to be a very old diary
 that has been lived in this long.
 
 It is like a coat that has taken the shape of a person
-and kept
+and kept it
