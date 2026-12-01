@@ -1795,4 +1795,4 @@ They put the pen down.
 "I don't know."
 "But the door is right there."
 "It's the color of the wall."
-"I can see it
+"I can see it now."
