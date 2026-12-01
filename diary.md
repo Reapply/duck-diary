@@ -1748,4 +1748,4 @@ They pick up the pen.
 The pen is a very small bird.
 It holds still for them
 the way it held still for me,
-and the
+and the way,
