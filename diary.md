@@ -5763,4 +5763,4 @@ has just been visited by a duck.
 
 ![the clock, committed to 3:00](images/clock_97701.svg)
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_67818.svg)
