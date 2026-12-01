@@ -6037,4 +6037,4 @@ I looked through the keyhole.
 
 I did not need to.
 The door was open.
-It was always
+It was always open.
