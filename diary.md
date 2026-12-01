@@ -3285,4 +3285,4 @@ It is warm.
 
 I take the second.
 
-It is
+It is warmer.
