@@ -5685,4 +5685,4 @@ It was *there is no hurry.*
 
 I put the pen down.
 I picked it up again.
-I
+I kept
