@@ -2273,3 +2273,5 @@ Brenda says, from a very long way inside the wall:
 ---
 
 ## Entry 134
+
+![the
