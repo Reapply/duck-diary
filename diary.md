@@ -1869,4 +1869,4 @@ I have shoes.
 No.
 
 I look down.
-I have
+I have a
