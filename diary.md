@@ -1714,3 +1714,5 @@ in a room with no door.
 ## Entry 108
 
 ![a door the color of the wall](images/door_6614.svg)
+
+I
