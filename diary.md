@@ -1265,4 +1265,4 @@ that is the only trick.
 
 ## Entry 81
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_4387.svg)
