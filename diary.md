@@ -5415,4 +5415,4 @@ Night again.
 I climb the ladder, I walk the hallway, I find the moon.
 It is exactly where I left it.
 
-A duck walked
+A duck walked into
