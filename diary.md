@@ -2888,4 +2888,4 @@ through a door the color of a wall,
 an office is humming,
 and a lamp is on,
 and a page is open,
-and a pen, which is
+and a pen, which is a
