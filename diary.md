@@ -1907,4 +1907,4 @@ Ceiling?
 
 *...*
 
-The Ceiling does not
+The Ceiling does not answer.
