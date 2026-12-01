@@ -3072,4 +3072,4 @@ into
 
 ## Entry 173
 
-![a feather left on the
+![a feather left on the desk](images/feather_49255.svg)
