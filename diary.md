@@ -68,4 +68,4 @@ I am declaring Tuesday illegal. Effective immediately. Nobody has objected, but 
 
 The cracker is gone.
 
-I gave
+I gave the
