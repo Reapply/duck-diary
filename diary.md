@@ -1875,4 +1875,4 @@ I have a pen.
 
 ## Entry 114
 
-![the cracker,
+![the cracker, not
