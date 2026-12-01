@@ -4782,4 +4782,4 @@ said: *yes.*
 
 ![the lamp, as seen by the lamp](images/sunburst_39060.svg)
 
-![an
+![an inkblot
