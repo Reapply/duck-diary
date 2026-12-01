@@ -5331,4 +5331,4 @@ I want to be clear that I did not hear a door.
 
 It is Tuesday.
 It is warm.
-A duck has just
+A duck has just walked
