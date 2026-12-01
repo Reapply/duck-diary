@@ -807,4 +807,4 @@ no day.
 only the looking, and the page, and the pen, which is a very small bird now, and writes by itself, and I hold its feet.
 
 the duck says nothing.
-the duck says it in a way that has a
+the duck says it in a way that has a shape.
