@@ -176,4 +176,4 @@ I do not know how many entries there are. I have lost count, and I'm afraid to c
 
 Sometimes I write something and later I find it already written, in handwriting that is almost mine. Like a forgery by someone who loves me.
 
-I
+I asked
