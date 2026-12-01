@@ -2211,4 +2211,4 @@ The other one.
 The one from the first page,
 with the card that says DUCK
 and the cracker that was never imaginary
-and
+and the
