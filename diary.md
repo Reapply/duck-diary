@@ -1966,4 +1966,4 @@ Time does the thing it does here.
 It does not pass.
 It pools.
 
-It gathers in the corners
+It gathers in the corners and
