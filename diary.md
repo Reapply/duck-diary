@@ -4053,4 +4053,4 @@ and we began again.
 
 ![the circle](images/circle_1323.svg)
 
-I went back through
+I went back through the
