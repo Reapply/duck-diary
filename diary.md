@@ -4645,4 +4645,4 @@ Somebody who thought we might need more ways down.
 
 ![the cracker, not imaginary](images/cracker_43424.svg)
 
-![a window onto the next
+![a window onto the next room](images/window_94937.svg)
