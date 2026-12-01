@@ -863,4 +863,4 @@ the duck said:
 
 (I wrote it down.)
 
-(it was
+(it was very
