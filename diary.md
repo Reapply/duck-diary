@@ -429,4 +429,4 @@ I filled it out. It asked for my name. I wrote it. It asked for my occupation. I
 
 *I would like to know when I'm allowed to go outside.*
 
-The duck read it. The duck
+The duck read it. The duck stamped
