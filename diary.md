@@ -2809,4 +2809,4 @@ On the back, very small:
 
 *(you may go outside whenever you like.)*
 *(the outside is also a room.)*
-*(but
+*(but it
