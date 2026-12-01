@@ -957,4 +957,4 @@ and I
 
 ![footsteps, pap pap pap](images/footsteps_8625.svg)
 
-the pages
+the pages are
