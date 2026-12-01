@@ -5772,4 +5772,4 @@ The cracker is real.
 I have wanted to say that, clearly,
 for three hundred and twenty-six entries.
 
-The cracker
+The cracker is
