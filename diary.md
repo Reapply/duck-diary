@@ -823,4 +823,4 @@ I don't think it is me.
 
 ## Entry 56
 
-![the
+![the pen,
