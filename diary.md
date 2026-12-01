@@ -3762,4 +3762,4 @@ I want to be clear that I did not hear a door.
 
 ![lamp](images/lamp_9634.svg)
 
-The duck
+The duck sits
