@@ -2193,4 +2193,4 @@ I keep the diary open,
 to a fresh page,
 and the pen, the small bird, hops onto my hand,
 and I write the only sentence there has ever been,
-which is the
+which is the first
