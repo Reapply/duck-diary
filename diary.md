@@ -5178,4 +5178,4 @@ It is night.
 The moon is out, drawn by nobody, hung in the window like a coin.
 
 I climb the ladder to see over the roof of the office.
-It
+It is
