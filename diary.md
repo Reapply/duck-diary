@@ -3620,4 +3620,4 @@ The pen is already making more.
 
 ## Entry 214
 
-![a moon, for the night
+![a moon, for the night shift](images/moon_41963.svg)
