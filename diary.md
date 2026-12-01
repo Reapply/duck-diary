@@ -601,4 +601,4 @@ I went around the room and asked everyone how they were doing. This is not somet
 
 The lamp is fine, but dimmer than it admits.
 The chair is exhausted. It has held a lot of decisions.
-Brenda is
+Brenda is fine.
