@@ -717,3 +717,5 @@ The handwriting is getting smaller.
 this is the handwriting now. i am being very careful with it. the page is large and i am a small thing walking across it, one word at a time, the way the duck crosses the floor. pap. pap. the pen is heavier than it was.
 
 ---
+
+##
