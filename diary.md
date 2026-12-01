@@ -4548,4 +4548,4 @@ Nobody has ever lived either of them.
 
 ## Entry 272
 
-![a ladder,
+![a ladder, going
