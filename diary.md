@@ -2315,4 +2315,4 @@ He writes the title.
 
 *THE DIARY*
 
-He writes
+He writes the
