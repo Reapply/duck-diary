@@ -1458,4 +1458,4 @@ This time, I say it first.
 
 ![the cracker, not imaginary](images/cracker_90026.svg)
 
-The
+The duck
