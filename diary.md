@@ -5745,4 +5745,4 @@ I count the rooms.
 Nine, in a grid.
 One of them is lit.
 
-I go to
+I go to the
