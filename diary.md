@@ -1940,4 +1940,4 @@ I do not know if it is true.
 I know that it is *kind*,
 and in this office,
 kind is the closest thing we have
-to a load-bearing
+to a load-bearing wall.
