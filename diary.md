@@ -2977,3 +2977,5 @@ The room was only ever as large as the next line.
 ---
 
 ## Entry 166
+
+![the
