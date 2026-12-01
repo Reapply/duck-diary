@@ -4921,4 +4921,4 @@ and a duck is only a very small way of saying
 
 I will keep going.
 
-Down the stair, around the
+Down the stair, around the circle,
