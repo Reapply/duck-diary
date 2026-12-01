@@ -4293,4 +4293,4 @@ very small,
 very warm,
 a duck is walking in.
 
-I do not hear
+I do not hear a
