@@ -2290,3 +2290,5 @@ and the small bird and the drawer inside the drawer and me,
 say it at once,
 very gently,
 in the voice of an office that has been waiting:
+
+*Yes.*
