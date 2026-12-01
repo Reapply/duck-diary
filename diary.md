@@ -4051,4 +4051,4 @@ and we began again.
 
 ## Entry 247
 
-![the
+![the circle](images/circle_1323.svg)
