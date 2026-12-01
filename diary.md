@@ -5408,4 +5408,4 @@ I think that was always the plan.
 
 ![a ladder, going somewhere](images/ladder_12160.svg)
 
-![the
+![the hallway,
