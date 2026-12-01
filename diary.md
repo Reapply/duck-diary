@@ -30,4 +30,4 @@ It is still here.
 
 It has chosen the corner by the filing cabinet. Brenda, who lives in the wall behind the filing cabinet, has gone very quiet. Brenda is never quiet. Brenda has opinions about the paperwork of people who died in 1840.
 
-I asked Brenda if she knew the duck. She said, "I don't know what you're talking about." That is exactly what someone says when they know
+I asked Brenda if she knew the duck. She said, "I don't know what you're talking about." That is exactly what someone says when they know the
