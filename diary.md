@@ -62,4 +62,4 @@ I am declaring Tuesday illegal. Effective immediately. Nobody has objected, but 
 
 ---
 
-## Entry 5
+## Entry 5 —
