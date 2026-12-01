@@ -505,4 +505,4 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 ---
 
-## Entry 34
+## Entry 34 —
