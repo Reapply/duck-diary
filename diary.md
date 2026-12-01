@@ -4469,4 +4469,4 @@ Six doors.
 The last time I counted six doors
 I thought the number was a threat.
 
-Now I think a room
+Now I think a room with
