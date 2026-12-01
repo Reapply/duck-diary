@@ -5020,4 +5020,4 @@ It had stars on it.
 Small ones, a few of them joined by faint lines,
 like a map of every Tuesday I forgave.
 
-Gary
+Gary said
