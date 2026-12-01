@@ -384,3 +384,5 @@ This is the decision. I am not going to figure out the duck. I'm not going to so
 It is a very peaceful decision. It lasted four minutes. Then the lamp winked at me and I had to start over.
 
 ---
+
+##
