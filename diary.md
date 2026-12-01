@@ -5329,4 +5329,4 @@ which is how the Ceiling says *yes.*
 
 I want to be clear that I did not hear a door.
 
-It is
+It is Tuesday.
