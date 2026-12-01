@@ -3959,4 +3959,4 @@ I have gone down so far that down has turned around
 and become a kind of up,
 the way a long enough walk in one direction
 becomes a walk toward where you started,
-and
+and the
