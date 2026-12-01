@@ -931,4 +931,4 @@ and I
 
 ## Entry 61
 
-![the
+![the hallway,
