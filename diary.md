@@ -3552,4 +3552,4 @@ closer.
 
 closer.
 
-and in the middle, a
+and in the middle, a small
