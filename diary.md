@@ -5293,4 +5293,4 @@ It was the best conversation I have had in years.
 
 ![the cracker, not imaginary](images/cracker_31474.svg)
 
-The hallway
+The hallway goes
