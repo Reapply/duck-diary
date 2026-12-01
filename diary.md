@@ -4847,3 +4847,5 @@ the happiest I have ever been in a building.
 ---
 
 ## Entry 287
+
+![the
