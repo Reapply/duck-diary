@@ -467,4 +467,4 @@ The duck waddled out beside me, completely at ease, and went straight to a puddl
 
 Maybe it always was.
 
-I don't know. I'm not going to figure it out. I'm putting it down with the lamp and the Tuesdays and the warm wall and the circle,
+I don't know. I'm not going to figure it out. I'm putting it down with the lamp and the Tuesdays and the warm wall and the circle, in
