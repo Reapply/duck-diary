@@ -4759,4 +4759,4 @@ in the company of a duck.
 
 ![a keyhole, for a door that was never locked](images/keyhole_57971.svg)
 
-![a ladder,
+![a ladder, going
