@@ -3645,4 +3645,4 @@ I would like it noted that that is the best part.
 
 ![a window onto the next room](images/window_69756.svg)
 
-I can see
+I can see it.
