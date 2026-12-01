@@ -282,4 +282,4 @@ I have decided to ask the duck directly.
 
 I said, "What do you know that I don't?"
 
-The duck looked
+The duck looked at
