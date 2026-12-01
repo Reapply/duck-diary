@@ -5716,4 +5716,4 @@ That is what a lamp is for.
 
 ![a window onto the next room](images/window_13402.svg)
 
-![the drawer inside
+![the drawer inside the
