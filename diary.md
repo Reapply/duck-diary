@@ -1460,4 +1460,4 @@ This time, I say it first.
 
 The duck sits.
 
-The room sighs, all of it, a long warm
+The room sighs, all of it, a long warm sigh
