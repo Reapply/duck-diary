@@ -8625,3 +8625,16 @@ I walked all day. I did not get lost. The path simply curved, as paths do, and t
 The road back was the same as the road out. That is a thing I did not know about roads. They are not different in the two directions. They are only different in *who is waiting.*
 
 I pushed the door. It was open. It was always going to be open. I stepped in out of the light, and the corner was warm, and the lamp was on, and I hung my coat in the drawer inside the drawer, and it fit.
+---
+
+## Entry 468
+
+![an inkblot Gary would call architecture](images/inkblot_41458.svg)
+
+![a very far-off outside](images/mountains_80989.svg)
+
+Gary made a speech to mark my return.
+
+He has been preparing it for years, apparently, in the damp. He cleared his throat in the plaster. He said, "Friends. Ducks. Wednesday. I would like to say a few words about *foundations.*" He spoke for four minutes. At the end the entire house was in tears.
+
+I cannot tell you what he said. It was in a language of weight and stillness, of holding things up that nobody had asked him to hold, of being a wall, of being, in the end, a *home.* It ended with the words *mind the step.* The applause was a long, soft, gold rain from the ceiling.
