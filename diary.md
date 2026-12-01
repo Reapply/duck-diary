@@ -4688,4 +4688,4 @@ Whenever I stop writing, a picture arrives.
 Whenever I stop looking, it is already framed.
 
 I think the house is afraid of silence,
-the
+the way
