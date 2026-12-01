@@ -1909,4 +1909,4 @@ Ceiling?
 
 The Ceiling does not answer.
 The Ceiling is a very large silence with a lamp hung from it.
-I have learned to take that
+I have learned to take that as
