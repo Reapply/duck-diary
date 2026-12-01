@@ -8577,3 +8577,16 @@ I OPENED THE DOOR.
 It did not creak. It did not announce itself. It swung inward on a hinge I had never noticed and the whole day came in, soft and gold, carrying the smell of toast and rain and a very distant field.
 
 Nothing was behind it but the morning. And the morning was *there.* It had been there the whole time, patient as a duck. I stood in the frame, half in the lamp and half in the light, and said, aloud, to nobody, to everybody: "Hello."
+---
+
+## Entry 464
+
+![the lamp, as seen by the lamp](images/sunburst_95684.svg)
+
+![a moon, for the night shift](images/moon_42674.svg)
+
+The outside has a lamp.
+
+It is on a post at the end of a short path, and it is lit, and it leans, very slightly, toward the door. I walked to it. The grass was warm. A small yellow thing waddled alongside me, in no hurry, checking now and then that I was still there.
+
+Under the lamp was a bench. On the bench was a cracker, a feather, and a folded note in a hand I know. It said: *I knew you would come out eventually. Take your time. The house will keep.* I sat on the bench and the whole sky leaned in.
