@@ -125,3 +125,5 @@ The lamp, to its credit, did not flicker once during the proceedings. That is ei
 Verdict: not guilty. Reason: I was tired. The lamp has been released with no apology, as is tradition.
 
 ---
+
+##
