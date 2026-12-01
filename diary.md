@@ -5492,4 +5492,4 @@ and I said,
 
 ![a feather left on the desk](images/feather_94883.svg)
 
-![the lamp,
+![the lamp, or
