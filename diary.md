@@ -957,4 +957,4 @@ and I
 
 ![footsteps, pap pap pap](images/footsteps_8625.svg)
 
-the pages are the same now. I have checked. every one has the same single
+the pages are the same now. I have checked. every one has the same single sound
