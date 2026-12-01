@@ -5119,4 +5119,4 @@ It simply opens,
 the way a diary opens,
 the way a hand does,
 the way a morning does,
-and someone is
+and someone is there,
