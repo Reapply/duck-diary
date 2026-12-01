@@ -2316,3 +2316,5 @@ He writes the title.
 *THE DIARY*
 
 He writes the dedication.
+
+*Property
