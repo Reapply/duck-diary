@@ -2066,4 +2066,4 @@ Nobody makes a speech.
 
 ## Entry 123
 
-![a ladder,
+![a ladder, going
