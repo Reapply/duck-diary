@@ -3160,4 +3160,4 @@ I
 
 ## Entry 184
 
-![the
+![the lamp,
