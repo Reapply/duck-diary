@@ -5265,4 +5265,4 @@ underlined twice:
 
 ## Entry 306
 
-![a window onto the next
+![a window onto the next room](images/window_11167.svg)
