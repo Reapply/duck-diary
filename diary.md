@@ -1626,4 +1626,4 @@ I am keeping it warm for them.
 "What is your name?" they ask.
 
 I think about it for a long time.
-The long time
+The long time is
