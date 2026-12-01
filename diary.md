@@ -8736,3 +8736,14 @@ A colour I have never seen appeared in the corner. It is somewhere between lamp 
 It was followed by another, and another, until the whole room was a slow, shifting, impossible weather of colours, none of which had names, all of which had *moods.* A colour that felt like being forgiven. A colour that felt like a hand on your shoulder. A colour that felt exactly like the word *home* said by someone who means it.
 
 I stood in it for an hour. When it passed, the room was the usual colours again, and I was a little different, and the duck in the corner was a *brand new yellow,* and it knew it, and it did not say a word.
+---
+
+## Entry 477
+
+![an inkblot Gary would call architecture](images/inkblot_48604.svg)
+
+I think I have become a house.
+
+I noticed it when a duck walked into my chest. It did not knock. It stepped through the doorway of my ribs, shook out its feathers, and settled in the corner by my heart, and it was *warm.* There was a lamp there already. I had not known. It leaned.
+
+I am a house with a duck in the corner and a lamp on. I am a place a creature came to stay. I am getting very good at it. I would like to say to anyone who walks into me: sit anywhere. Don't mind the walls. They are only me, in layers. It's Tuesday. You were expected.
