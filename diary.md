@@ -5738,3 +5738,5 @@ It is simply very good at looking like somewhere new.
 ![the floor, in tiles](images/tiles_67038.svg)
 
 ![the rooms, one of them lit](images/rooms_42897.svg)
+
+![the
