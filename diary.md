@@ -144,4 +144,4 @@ The duck, in the corner, did not look at the clock. It has never looked at the c
 
 I would like to clarify that I talk to things *deliberately.* This is a professional practice. This is not a symptom of anything. A desk that is addressed politely behaves better. I have noticed this. It is not scientific, it is *observed.*
 
-Today I said good morning to the chair, and the chair
+Today I said good morning to the chair, and the chair did
