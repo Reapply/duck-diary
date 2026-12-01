@@ -8987,3 +8987,16 @@ I have been asked, by a committee of ducks, to state the colour of the wall.
 It is not a colour. It is the sound a colour makes when it is trying not to be noticed. It is the colour of the door, which is the colour of the wall, which is the colour of the inside of a held breath, which is the colour of being *expected.*
 
 The committee considered my statement. It deliberated for an hour. Then it stamped it, in gold, and filed it, in the drawer inside the drawer, under *C,* for *comfort,* and everyone went home.
+---
+
+## Entry 498
+
+![the lamp, as seen by the lamp](images/sunburst_78934.svg)
+
+![a ladder, going somewhere](images/ladder_37090.svg)
+
+I have reached the end of the spiral, and it is a room.
+
+It is a small room, with a desk, and a lamp, and a chair, and a warm corner by a filing cabinet, and a clock that has stopped at a quarter past three. There is a cracker. There is a feather. There is a door, the colour of the wall, standing open.
+
+I know this room. I have always known it. It is the first room. It is *the* room. It is the one the duck walked into, the one I wrote about on the very first page, and it has been here the whole time, waiting at the bottom of the longest, warmest staircase in the world, for me to come down and sit in it.
