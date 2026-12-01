@@ -4098,4 +4098,4 @@ Tuesday has never once needed to.
 
 ## Entry 250
 
-![the
+![the circle](images/circle_5667.svg)
