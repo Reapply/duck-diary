@@ -2380,4 +2380,4 @@ I wonder what it was like.
 I wonder if it was afraid.
 I wonder who gave *it* a cracker.
 
-I
+I think,
