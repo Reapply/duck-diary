@@ -6208,3 +6208,5 @@ and the shelf, I noticed, was already warm.
 ---
 
 ## Entry 344
+
+![the
