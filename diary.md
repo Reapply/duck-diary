@@ -1384,4 +1384,4 @@ Not with the beak.
 With the whole room.
 
 The walls lean in.
-The floor tilts, kindly, like a
+The floor tilts, kindly, like a hand
