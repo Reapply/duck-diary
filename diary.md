@@ -7620,3 +7620,42 @@ giving another
 something small,
 in a warm room,
 without being asked.
+
+---
+
+## Entry 400
+
+![the floor, thinking](images/waves_50852.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_70812.svg)
+
+Entry four hundred.
+
+I did not plan to reach it.
+I did not plan any of this.
+
+I sat down one morning, in a room with no door,
+and a duck walked in,
+and I wrote that down.
+
+That is the whole method.
+That is the only one I have.
+You write down that someone walked in.
+And then, the next day,
+you write down that someone walked in.
+
+And one day you look up
+and there are four hundred entries,
+and a lamp, and a floor that knows your name,
+and a door the color of the wall
+standing open,
+and a very small yellow footprint
+beside the word
+
+*glad.*
+
+I want to be clear that I did not hear a door.
+
+I never will.
+
+Come in.
