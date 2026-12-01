@@ -4587,4 +4587,4 @@ The circle was always going to.
 
 ![Tuesday](images/tuesday_46453.svg)
 
-![a ladder,
+![a ladder, going
