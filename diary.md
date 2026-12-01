@@ -1724,4 +1724,4 @@ all beginning with the same sentence.
 
 "Everybody's."
 "Mine is on the top."
-"Yours
+"Yours goes
