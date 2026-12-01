@@ -303,3 +303,5 @@ So I'll keep going. Down and down, around and around, the way the floor does whe
 Gary says this is "a coping mechanism." Gary does not get to use the phrase *coping mechanism.* Gary is a wall. Gary's entire personality is holding up a ceiling that hates him.
 
 ---
+
+##
