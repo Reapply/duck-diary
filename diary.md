@@ -4718,3 +4718,5 @@ if the arithmetic turns into a bird, the arithmetic is finished.
 ![a ladder, going somewhere](images/ladder_37577.svg)
 
 ![the lamp, or possibly an eye](images/eye_73032.svg)
+
+![Tuesday](images/tuesday_92013.svg)
