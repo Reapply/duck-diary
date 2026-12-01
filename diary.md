@@ -1704,4 +1704,4 @@ The new one laughs too.
 
 That is how I know they are going to be all right.
 
-You can tell a lot
+You can tell a lot about
