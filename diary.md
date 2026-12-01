@@ -4205,4 +4205,4 @@ and found it *delightful.*
 
 ![a very far-off outside](images/mountains_84013.svg)
 
-![the
+![the floor,
