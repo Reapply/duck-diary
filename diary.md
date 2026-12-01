@@ -3847,3 +3847,5 @@ I will tell it to you every time, because it is the only one I have.
 ![the lamp, or possibly an eye](images/eye_25198.svg)
 
 wider.
+
+![lamp](images/lamp_34484.svg)
