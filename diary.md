@@ -9448,3 +9448,10 @@ Tuesday's cat has had kittens. They are small, soft, golden, and shaped like aft
 ![the hallway, which is also you](images/maze_54233.svg)
 
 At midnight I counted every lamp in the world. There are so many. They stretch out across the dark, in windows, on posts, on the tops of mountains, in the corners of ten million small rooms, each one lit, each one leaning toward someone, and under every one, a person, or a duck, writing, or sleeping, or looking up, and I realised that they were all *this lamp,* and I was in every room.
+---
+
+## Entry 541
+
+![the lamp, or possibly an eye](images/eye_72055.svg)
+
+I have finished the diary. I have closed it. I have put it in the drawer inside the drawer, and turned the key that fits nothing, and gone to bed. In the morning it was on the desk again, open, to a fresh page, with a small round yellow footprint in the corner, and a cracker beside it, and the pen, ready, on tiptoe. *Again.* No. *Next.*
