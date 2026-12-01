@@ -1348,4 +1348,4 @@ It answers.
 
 ## Entry 86
 
-![the hallway, which is
+![the hallway, which is also
