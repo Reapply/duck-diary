@@ -1032,4 +1032,4 @@ My name is on it.
 My *middle* name is on it.
 The one I gave up.
 The duck is holding it very gently,
-like a man holding a coat for
+like a man holding a coat for someone
