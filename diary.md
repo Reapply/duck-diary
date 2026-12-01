@@ -3096,4 +3096,4 @@ today.
 
 ## Entry 176
 
-![a ladder,
+![a ladder, going
