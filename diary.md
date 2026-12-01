@@ -908,4 +908,4 @@ u
 c
 k
 
-if I stop spelling it, it becomes
+if I stop spelling it, it becomes a
