@@ -6161,4 +6161,4 @@ I want to be clear that I did not hear a door.
 
 I said, "Can I help you?"
 
-And it said
+And it said nothing,
