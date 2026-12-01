@@ -6289,3 +6289,5 @@ and the door is open,
 and they have saved you a seat.
 
 I said, "Can I help you?"
+
+And
