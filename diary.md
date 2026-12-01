@@ -4689,4 +4689,4 @@ Whenever I stop looking, it is already framed.
 
 I think the house is afraid of silence,
 the way a child is afraid of a dark hallway,
-and so
+and so it
