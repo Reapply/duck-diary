@@ -3258,4 +3258,4 @@ It goes down.
 Each step is a word.
 Each word is a duck.
 Each duck is a room.
-Each room has a desk,
+Each room has a desk, and
