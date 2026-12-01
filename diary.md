@@ -3539,4 +3539,4 @@ I am thanking the lamp properly.
 
 Thank you.
 
-The picture does not
+The picture does not move.
