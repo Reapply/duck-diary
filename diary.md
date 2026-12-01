@@ -9596,3 +9596,16 @@ A duck walked into my room today.
 I want to be clear that I did not hear a door. I want to be even clearer that this duck had *seven eyes,* three beaks, and a wing coming out of its head, and it was the most *beautiful* thing I have ever seen, and I put a cracker down, and it ate it with every mouth.
 
 It looked at me with all of its eyes at once. Each one saw a different me: the frightened one, the funny one, the one at the desk, the one in the corner, the egg, the lamp, the wall, *the next one.* And every one of them was *glad.* And the duck said nothing, in seven directions, kindly, and sat down.
+---
+
+## Entry 555
+
+![everything is looking, kindly](images/eyes_everywhere_68270.svg)
+
+![a duck, with opinions about how many eyes](images/chaos_duck_83039.svg)
+
+EVERY PICTURE IN THE HOUSE HAS BEEN REPLACED, OVERNIGHT, BY SOMETHING WILDER.
+
+I went round with a lamp. The cosy little drawing of the lamp is now a swarm of a hundred pink-and-blue lamps. The neat little footsteps are a flow of coloured wind. The tidy circle on the floor is a wobbling ring of seven different oranges, humming.
+
+I asked the house why. It said nothing, leaning. Then, very quietly, from the walls, in the voice of someone who has finally been allowed to dress up: *I was only ever being polite. This is what I look like when I'm happy.*
