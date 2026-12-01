@@ -5849,4 +5849,4 @@ I read the old entries tonight.
 
 The early ones are so frightened and so funny.
 A man declaring Tuesday illegal.
-A man putting
+A man putting a
