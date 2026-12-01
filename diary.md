@@ -2360,4 +2360,4 @@ It never skips a line.
 It never says what it thinks.
 It only leans in,
 a little,
-when
+when it
