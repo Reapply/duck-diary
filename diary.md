@@ -4018,4 +4018,4 @@ Two circles, one inside the other,
 like a coin inside a bell.
 
 I hum the note.
-The room
+The room answers.
