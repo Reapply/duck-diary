@@ -5371,4 +5371,4 @@ and someone is going to read it.
 ![the circle, in bloom](images/mandala_90180.svg)
 
 A cracker on the desk.
-A map of
+A map of stars
