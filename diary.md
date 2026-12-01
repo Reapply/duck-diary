@@ -1131,4 +1131,4 @@ t
 
 ## Entry 73
 
-![a very
+![a very far-off
