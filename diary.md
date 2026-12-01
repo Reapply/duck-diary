@@ -1568,4 +1568,4 @@ I know the sound.
 
 ## Entry 101
 
-![a duck, as
+![a duck, as best
