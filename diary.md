@@ -5869,4 +5869,4 @@ I would like to say it quietly, so as not to startle him.
 
 *It is going to be all right.*
 
-*The duck is
+*The duck is not
