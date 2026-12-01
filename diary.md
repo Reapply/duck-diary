@@ -5985,4 +5985,4 @@ and say it for me.
 
 ![the form, already filled in](images/form_75542.svg)
 
-![the clock,
+![the clock, committed
