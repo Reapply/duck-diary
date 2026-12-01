@@ -5942,4 +5942,4 @@ it stayed.
 
 The duck has left a feather on the desk.
 
-I have been
+I have been told
