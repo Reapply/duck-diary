@@ -4840,4 +4840,4 @@ I follow.
 
 There is no one in front of us.
 There is no one behind.
-There is only the pap, and
+There is only the pap, and the
