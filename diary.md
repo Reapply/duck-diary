@@ -7023,3 +7023,53 @@ on a door
 that had been
 open
 the whole time.
+
+---
+
+## Entry 376
+
+![a very far-off outside](images/mountains_24253.svg)
+
+![a moon, for the night shift](images/moon_35603.svg)
+
+I want to describe the view from the top of the ladder.
+
+It is not what you expect.
+You expect to see the whole house laid out,
+every room, every drawer, every Tuesday in order,
+like a map.
+
+What you see is *light.*
+
+A great many small lights,
+scattered across a dark, soft country,
+each one a lamp left on
+in a window somewhere
+for someone who has not arrived yet.
+
+That is the house.
+It is not a building.
+It is all the lamps,
+all at once,
+all the way to the mountains.
+
+---
+
+## Entry 377
+
+![a window onto the next room](images/window_72940.svg)
+
+![the lamp, or possibly an eye](images/eye_19085.svg)
+
+In the next room the lamp is on.
+
+I know whose it is.
+I have always known.
+
+It is the one I left lit
+on the night I decided to come in.
+
+I was so frightened that night.
+I thought no one had left a light on for me.
+
+I was standing in it.
