@@ -4081,4 +4081,4 @@ would have to do it in the dark.
 
 ## Entry 249
 
-![rain,
+![rain, indoors](images/rain_89905.svg)
