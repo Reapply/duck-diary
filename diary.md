@@ -6039,4 +6039,4 @@ I did not need to.
 The door was open.
 It was always open.
 But there is a particular pleasure in looking through a keyhole
-at a place you could simply
+at a place you could simply walk
