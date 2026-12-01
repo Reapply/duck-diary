@@ -98,4 +98,4 @@ It stayed. It stayed in a way that I can only describe as *tenured.*
 
 Brenda has spoken. It is the first time since Entry 2.
 
-She said, "The duck was
+She said, "The duck was here
