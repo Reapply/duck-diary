@@ -1465,4 +1465,4 @@ and somewhere in the wall,
 very faintly,
 Brenda says:
 
-*oh,
+*oh, finally.*
