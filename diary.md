@@ -5670,4 +5670,4 @@ I looked at it.
 
 Behind it, through a door I had not noticed,
 a long, quiet view:
-mountains, very far
+mountains, very far off,
