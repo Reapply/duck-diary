@@ -1069,4 +1069,4 @@ Nobody checks the paperwork.
 
 I gave the duck a cracker.
 
-The cracker was not
+The cracker was not imaginary.
