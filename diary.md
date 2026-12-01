@@ -3738,4 +3738,4 @@ pap.
 ![the circle, wide as a room](images/circle_1911.svg)
 
 The circle is the room.
-The room is
+The room is the
