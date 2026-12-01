@@ -6095,4 +6095,4 @@ They do not speak.
 They do not need to.
 The floor beneath them ripples very slightly,
 the way a pond does
-when something
+when something is
