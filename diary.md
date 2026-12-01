@@ -1145,4 +1145,4 @@ pap.
 I am not afraid.
 I am a page.
 pages are not afraid.
-pages
+pages are
