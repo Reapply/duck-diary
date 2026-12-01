@@ -1404,4 +1404,4 @@ I am very small and very warm and it is fine.
 
 ![the hallway, which is also you](images/maze_23339.svg)
 
-it is
+it is fine.
