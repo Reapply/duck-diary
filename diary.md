@@ -1005,4 +1005,4 @@ It says nothing a little closer this time.
 
 ## Entry 67
 
-![a feather left on
+![a feather left on the
