@@ -5452,4 +5452,4 @@ with a hat on, and underneath it:
 
 *this made my Tuesday better.*
 
-I did not know a Tuesday could be made
+I did not know a Tuesday could be made better.
