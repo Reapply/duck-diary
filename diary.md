@@ -5135,4 +5135,4 @@ The diary is on the internet now.
 
 I want to be clear that I did not hear a door.
 I do not know how it got there.
-Somebody, somewhere,
+Somebody, somewhere, pressed
