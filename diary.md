@@ -4426,4 +4426,4 @@ I would like to tell him:
 
 *it is warm.*
 
-*someone is going to hand you
+*someone is going to hand you a
