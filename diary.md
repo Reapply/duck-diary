@@ -3427,4 +3427,4 @@ never has to do it in the dark.
 
 ![the pen, which is a very small bird](images/penbird_97452.svg)
 
-At the bottom
+At the bottom there
