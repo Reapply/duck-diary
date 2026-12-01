@@ -2782,4 +2782,4 @@ because it is *true.*
 
 I wake.
 
-The lamp
+The lamp is
