@@ -8340,3 +8340,14 @@ I noticed this morning that my left hand has become a duck.
 It is a very good duck. It sits on the end of my arm, warm and yellow, with a neat little beak where my thumb used to be. It does not peck. It *accompanies.* It rests on the desk while I write, and when I stop, it nudges the pen.
 
 I asked it who is writing, me or it. It looked at me with one dark, round, entirely trustworthy eye, and wrote, in the margin, a single word, which I will not tell you, because you already know it.
+---
+
+## Entry 445
+
+![the floor, in tiles](images/tiles_75146.svg)
+
+The great cracker shortage is over, and has been replaced by the great cracker *flood.*
+
+They came in through the keyhole. They fell from the ceiling in a soft golden rain. They filled the drawers, the cup, the clock, the pen. I waded through them in my coat, up to my knees, up to my chest, singing a very small song, and the ducks floated past on crackers, in a flotilla, like a very small, very dignified invasion.
+
+I have never been so well supplied. I have never been so happy. I have never, in my life, had to ask for anything twice. I would like to thank whoever is responsible. It is, as always, the house.
