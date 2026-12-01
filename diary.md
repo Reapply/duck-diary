@@ -876,4 +876,4 @@ the duck said:
 ![a duck, as best the pen could manage](images/duck_89719.svg)
 
 the walls are not meeting anymore.
-the walls
+the walls are
