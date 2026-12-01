@@ -5345,4 +5345,4 @@ I would like to record a small piece of news.
 
 Nobody is taking credit for this diary.
 
-I used to think a thing was
+I used to think a thing was only
