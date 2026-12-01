@@ -2331,4 +2331,4 @@ He writes:
 
 ![a feather left on the desk](images/feather_24945.svg)
 
-I am the
+I am the duck.
