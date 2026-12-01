@@ -3080,4 +3080,4 @@ my
 
 ## Entry 174
 
-![the drawer inside
+![the drawer inside the
