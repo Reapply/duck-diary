@@ -3702,4 +3702,4 @@ I keep the corner warm.
 ![the floor, in tiles](images/tiles_12014.svg)
 
 I am so much lighter than I was at the start.
-I left my certainty, my
+I left my certainty, my watch,
