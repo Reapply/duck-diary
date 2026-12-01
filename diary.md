@@ -5228,4 +5228,4 @@ Now I let it go where it likes.
 It goes toward the window.
 It goes toward whoever has just arrived.
 It leaves a small dark shape on the page
-that
+that Gary
