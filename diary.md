@@ -1054,4 +1054,4 @@ in a handwriting I mistook for weather.
 It is Tuesday.
 
 I will not say it is illegal.
-I have stopped
+I have stopped enforcing
