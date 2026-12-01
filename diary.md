@@ -3283,4 +3283,4 @@ I take the first step down.
 
 It is warm.
 
-I
+I take
