@@ -2865,4 +2865,4 @@ a duck-shaped duck,
 a duck with no file on me at all,
 who looks up,
 and tilts its head,
-and says, in the way
+and says, in the way ducks
