@@ -443,4 +443,4 @@ Oh.
 
 ## Entry 31 — The Door
 
-![a duck, as
+![a duck, as best
