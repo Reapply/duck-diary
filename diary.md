@@ -280,4 +280,4 @@ I went back to the desk. The duck had moved the chair out for me. I sat down. We
 
 I have decided to ask the duck directly.
 
-I said, "What do you know that I
+I said, "What do you know that I don't?"
