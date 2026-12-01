@@ -2447,4 +2447,4 @@ We have evenings now.
 Gary hums.
 Brenda hums.
 The Ceiling holds the low note,
-and the drawer inside the drawer opens a
+and the drawer inside the drawer opens a little,
