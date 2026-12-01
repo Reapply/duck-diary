@@ -4399,4 +4399,4 @@ Down.
 Down.
 
 The staircase is warm and it is mine and it is yours
-and
+and there
