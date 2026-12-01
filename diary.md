@@ -4462,4 +4462,4 @@ They have never once needed to.
 
 ![a door](images/door_8127.svg)
 
-![a keyhole, for a door that was
+![a keyhole, for a door that was never
