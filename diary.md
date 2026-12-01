@@ -6133,4 +6133,4 @@ and it comes to this:
 
 That is all.
 That is the whole diary.
-The rest is only the sound of someone setting out
+The rest is only the sound of someone setting out a
