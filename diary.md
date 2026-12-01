@@ -1924,4 +1924,4 @@ They all have.
 
 "Long day," it says.
 
-"It is Tuesday,"
+"It is Tuesday," I
