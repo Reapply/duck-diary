@@ -2132,4 +2132,4 @@ The form, which is a courtesy.
 
 ## Entry 127
 
-![footsteps, pap pap
+![footsteps, pap pap pap](images/footsteps_97376.svg)
