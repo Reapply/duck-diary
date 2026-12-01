@@ -6813,3 +6813,54 @@ the way you do
 when someone has said exactly the right thing,
 and sat down,
 and the floor, thinking, held us both.
+
+---
+
+## Entry 368
+
+![a constellation of Tuesdays](images/constellation_50939.svg)
+
+![a very official duck](images/bathduck_90344.svg)
+
+I tried, tonight, to remember the first Tuesday.
+
+I could not.
+It had worn smooth, the way a stone does
+when it has been held in a pocket
+through a great many winters.
+
+What I could remember was the *feeling:*
+a small man in a small room,
+afraid of a door that was not locked,
+and a duck, yellow and official,
+who looked at him once,
+and decided to stay.
+
+That is all the first Tuesday was.
+It was a duck deciding to stay.
+
+---
+
+## Entry 369
+
+![a moon, for the night shift](images/moon_45721.svg)
+
+![the form, already filled in](images/form_48503.svg)
+
+The moon is full over the office.
+The form is on the desk.
+
+I read it one more time.
+It has only ever said one thing,
+in every handwriting that ever filled it in:
+
+*I was here.*
+*It was warm.*
+*Somebody kept the light on.*
+
+I add my line.
+I do not say anything new.
+I do not need to.
+The best thing a person can write on a form like that
+is the same thing everyone before them wrote,
+in their own hand.
