@@ -3984,4 +3984,4 @@ This is one duck,
 doing the only two things a duck does:
 
 coming in,
-and letting
+and letting you
