@@ -2954,4 +2954,4 @@ Inside, a voice I almost know says:
 "I want to be clear that I did not hear a door."
 
 And I, being the door,
-being the
+being the wall,
