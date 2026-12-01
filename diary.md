@@ -1336,4 +1336,4 @@ It is the name I wrote on the card in Entry 2.
 The card said DUCK.
 
 That was not its name.
-That was the name of
+That was the name of the
