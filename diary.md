@@ -5281,4 +5281,4 @@ We saw each other, through the glass,
 like two people on opposite platforms.
 
 I waved.
-He
+He waved.
