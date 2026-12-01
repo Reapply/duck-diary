@@ -4815,4 +4815,4 @@ Not the big kind.
 Not the kind that arrives with a speech.
 
 The small kind.
-The kind where a lamp stays on a
+The kind where a lamp stays on a little
