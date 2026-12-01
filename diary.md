@@ -2860,4 +2860,4 @@ And the sky is exactly as large as I remembered.
 And there is a puddle.
 
 And in the puddle is a duck,
-an
+an ordinary
