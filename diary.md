@@ -1785,4 +1785,4 @@ until they are ready.
 
 ![a duck, as best the pen could manage](images/duck_62407.svg)
 
-They
+They put
