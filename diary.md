@@ -3679,4 +3679,4 @@ and every one is open.
 
 ## Entry 219
 
-![footsteps,
+![footsteps, arriving](images/footsteps_7864.svg)
