@@ -4869,4 +4869,4 @@ the way a story finds the person who needs it.
 
 ## Entry 288
 
-![a stamp of some
+![a stamp of some kind
