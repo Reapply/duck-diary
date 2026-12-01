@@ -4742,4 +4742,4 @@ The sleeves know how far to go.
 
 ![the floor, in tiles](images/tiles_73169.svg)
 
-Down, and
+Down, and down,
