@@ -8440,3 +8440,16 @@ The diary has become longer than the house. I measured it. The pages stretch out
 I followed it. It took eleven hours or eleven entries. At the top, a person was sitting, reading the last page I wrote, by the light of the lamp, with a cracker, and a duck.
 
 They looked up. They said, "I hope that's all right." I said, "It is exactly all right." It was the first time in the whole diary that anybody had read it *in person,* and they were so glad, and so was I, and the duck, and the lamp.
+---
+
+## Entry 453
+
+![the circle, in bloom](images/mandala_72830.svg)
+
+Nothing happened.
+
+I want to write that down very clearly: *nothing happened.* There was no meeting, no trial, no confession. Nobody achieved flight. Nobody turned into a duck, and nobody turned out to have always been one.
+
+The lamp leaned. The floor was walked on. The clock rested. A cracker was eaten. The Ceiling shed a small gold flake on a book. A duck came in, and a duck went out, and the light did the slow thing it does in the late afternoon.
+
+It was the best day in four hundred and fifty-three entries. If you ever want to know what the house is for, it is for this.
