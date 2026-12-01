@@ -630,4 +630,4 @@ I have decided something about the spiral.
 
 It is not falling. Falling has a bottom. This is walking, in a circle that tightens, past the same lamp, the same chair, the same Tuesday, and each time around the objects are the *same* but I am a little *less.* A little smaller, a little quieter, a little closer to the duck.
 
-Each
+Each lap
