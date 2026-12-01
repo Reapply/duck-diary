@@ -4602,3 +4602,5 @@ which I learned from a wall.
 ---
 
 ## Entry 275
+
+![footsteps](images/footsteps_53092.svg)
