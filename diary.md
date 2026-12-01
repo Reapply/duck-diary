@@ -2134,4 +2134,4 @@ The form, which is a courtesy.
 
 ![footsteps, pap pap pap](images/footsteps_97376.svg)
 
-It
+It stays.
