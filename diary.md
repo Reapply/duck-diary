@@ -5029,4 +5029,4 @@ He was moved.
 
 ## Entry 296
 
-![the
+![the lamp,
