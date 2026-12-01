@@ -4628,4 +4628,4 @@ and the hallway is you.
 
 ![the hallway, which is also you](images/maze_31235.svg)
 
-Three
+Three staircases,
