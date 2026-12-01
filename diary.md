@@ -146,4 +146,4 @@ I would like to clarify that I talk to things *deliberately.* This is a professi
 
 Today I said good morning to the chair, and the chair did not respond, and I took that as a respectful silence.
 
-I said good morning to the floor. I said good morning to the ceiling, who ignored me, as a matter of policy. I said good morning to the corner, which
+I said good morning to the floor. I said good morning to the ceiling, who ignored me, as a matter of policy. I said good morning to the corner, which contained
