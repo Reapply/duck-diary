@@ -3817,4 +3817,4 @@ I have made my peace.
 
 There are so many lamps.
 
-![a moon, for
+![a moon, for the
