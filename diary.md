@@ -8649,3 +8649,18 @@ Nothing is wrong. I would like to put that down, very carefully, at the start of
 Nothing is wrong. The lamp is on. The duck is in the corner. The Ceiling is a hat and is wearing the house with great dignity. Tuesday and Wednesday are a weekend. The clock rests. The floor remembers. The cracker is real.
 
 I have looked everywhere for the thing that was wrong. I have looked in the drawers and under the weekend and inside the sock. It is not there. It was only ever the *fear* of it, folded very small, and filed, and left for me to find, with a little yellow footprint on the label that read: *you can put this down now.*
+---
+
+## Entry 470
+
+![the rooms, one of them lit](images/rooms_97669.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_10475.svg)
+
+The diary says goodnight. It does it itself, in my voice, which is now also its voice, softly, at the bottom of the page.
+
+*It is late. The lamp is low. The duck is in the corner with its head tucked under its wing. The walls are humming, very low, a lullaby with no words. The ceiling is a hat on a sleeping head.*
+
+*Whoever you are, reading this, in whatever room: put the lamp on. Put out a cracker. Leave the door the colour of the wall. Somebody is coming, and they are tired, and they are going to be so glad.*
+
+*Goodnight.*
