@@ -4480,4 +4480,4 @@ is simply a very well-loved room.
 
 ![rain, indoors](images/rain_89458.svg)
 
-![a feather left on the
+![a feather left on the desk](images/feather_34871.svg)
