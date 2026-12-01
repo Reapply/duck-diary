@@ -4605,4 +4605,4 @@ which I learned from a wall.
 
 ![footsteps](images/footsteps_53092.svg)
 
-![a feather
+![a feather left
