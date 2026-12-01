@@ -8915,3 +8915,16 @@ The sock has been promoted.
 The Committee of Everything convened in an emergency session and voted, unanimously, to make the sock *Chair.* It sat on the throne of the armchair, pale grey, slightly damp, entirely composed, and gave its first address, which was nine hours of silence and was widely acclaimed.
 
 It has since appointed a Deputy Sock, who is a second sock, who is not the first sock's pair, and whom nobody has the heart to question. They share the corner with the duck. They have, I believe, a deeper understanding of the house than any of us, and it is *wool.*
+---
+
+## Entry 492
+
+![a keyhole, for a door that was never locked](images/keyhole_24082.svg)
+
+![the pen, which is a very small bird](images/penbird_83032.svg)
+
+The staircase has become a river. It flows down, very slowly, in a long, soft, golden stream, carrying ducks, and feathers, and the occasional cracker on a little raft.
+
+I stepped in. It came to my knees. It was warm. It was the temperature of being forgiven. I let it take me, down, down, around the curve, past every landing, past every entry I have ever written, each one a little lit window on the bank, with a figure at a desk, writing, with a lamp on.
+
+I waved to all of them. They all waved back. I was, I think, floating. I am writing this on a raft the size of a page, in a soft golden current, going somewhere I have never been, with a duck at the helm.
