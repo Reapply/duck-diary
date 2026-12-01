@@ -1173,4 +1173,4 @@ holding the whole sheet up.
 
 "I know," he says.
 "She's the one on the other side of me."
-"She has been
+"She has been holding
