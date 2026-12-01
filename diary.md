@@ -5973,4 +5973,4 @@ They are the loveliest factories I have ever seen.
 They have chimneys that bloom.
 They have small, round windows where someone has left a lamp on.
 
-I did not tell him they
+I did not tell him they were
