@@ -3026,4 +3026,4 @@ building.
 
 ## Entry 168
 
-![the
+![the pen,
