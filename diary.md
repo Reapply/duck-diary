@@ -9328,3 +9328,14 @@ It was easy. I simply put the rain in the drawer inside the drawer, and the sun 
 ![the clock, committed to 3:00](images/clock_27960.svg)
 
 Brenda got a haircut. It is a very small fringe of paper, trimmed neatly across her forehead, and she looks, I regret to say, *wonderful.* She denied it. She denied it so fiercely that three forms fell out of her cardigan. I helped her pick them up. She said, "This does not count." It counted. It counts. It is entered, in gold, in the book.
+---
+
+## Entry 527
+
+![a window onto the next room](images/window_57688.svg)
+
+![the circle, in bloom](images/mandala_42862.svg)
+
+There has been an emergency. Nothing has happened.
+
+The alarm went off at noon: a long, low, gold chime from the Ceiling. Every duck stood to attention. Gary braced. I ran to the window, the door, the drawer, the lamp. And nothing was wrong. The light fell. The floor held. The cracker was a cracker. The chime, I realised, was only the house, clearing its throat, to say: *I just wanted you to know I'm here.*
