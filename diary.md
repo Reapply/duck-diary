@@ -1376,4 +1376,4 @@ I hold it out anyway.
 
 ## Entry 88
 
-![a duck, as best the
+![a duck, as best the pen
