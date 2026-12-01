@@ -733,3 +733,5 @@ the lamp says: *don't mention it.* the lamp says: *keep going.*
 ## Entry 52
 
 ![a feather left on the desk](images/feather_33953.svg)
+
+keep
