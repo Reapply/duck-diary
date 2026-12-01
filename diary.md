@@ -8255,3 +8255,16 @@ They are back. They have become a weekend. It is the strangest thing: two days, 
 They brought souvenirs. A small tin of hours. A postcard that said *wish you were here,* which, I realise, I always was. A sock. We do not discuss the sock.
 
 The weekend sat down in my armchair and said, "Nothing is required of you." I said, "Who told you that?" It said, "The house." We have been talking like this for forty-eight hours, and I have not looked at a clock, because the clock is a duck, and the duck is asleep.
+---
+
+## Entry 438
+
+![the floor, in tiles](images/tiles_18561.svg)
+
+![a ladder, going somewhere](images/ladder_36694.svg)
+
+For new arrivals, a glossary:
+
+**Lamp** — a friend that leans. **Wall** — you, in layers. **Ceiling** — a very large hat. **Floor** — the thing that learned your footsteps. **Tuesday** — a seat being kept warm. **Cracker** — the only currency. **Door** — the colour of the wall, always open. **Duck** — see: all of the above.
+
+If you find a word that is not in the glossary, it is a duck. If you find a duck that is not in the glossary, it is you. Welcome. The corner is warm. The form has already been filled in. It says only your name, and your name is *expected.*
