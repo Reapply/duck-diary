@@ -1071,4 +1071,4 @@ I gave the duck a cracker.
 
 The cracker was not imaginary.
 I want that on the record.
-I want it carved, if there is anything left to
+I want it carved, if there is anything left to carve.
