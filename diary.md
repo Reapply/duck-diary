@@ -917,4 +917,4 @@ and I want to be clear that I did not hear a door.
 
 ## Entry 60
 
-![the rooms, one of them
+![the rooms, one of them lit](images/rooms_77027.svg)
