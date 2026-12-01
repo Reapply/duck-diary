@@ -4534,3 +4534,5 @@ It nods, with the great seriousness of the very young.
 ---
 
 ## Entry 271
+
+![Tuesday](images/tuesday_87528.svg)
