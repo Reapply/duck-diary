@@ -109,3 +109,5 @@ And then she went quiet again, and I have been sitting here for forty minutes th
 I looked around the office. I looked at the desk and the lamp and the chair that is in a custody dispute. Everything looked like mine. It looked *exactly* like mine, with a precision that now feels slightly suspicious. Who arranges a room that well? Who puts the lamp *there*?
 
 ---
+
+##
