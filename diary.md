@@ -4389,3 +4389,5 @@ with nothing in it but welcome.
 ![the staircase](images/spiral_4358.svg)
 
 ![the hallway, which is also you](images/maze_64128.svg)
+
+![the
