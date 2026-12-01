@@ -5768,4 +5768,4 @@ has just been visited by a duck.
 It is three o'clock.
 I put a cracker out.
 
-The cracker is
+The cracker is real.
