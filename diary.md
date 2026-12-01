@@ -1473,4 +1473,4 @@ Brenda says:
 
 ![a very official duck](images/bathduck_44167.svg)
 
-The duck
+The duck opens
