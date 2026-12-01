@@ -6011,3 +6011,5 @@ where the light is best.
 ## Entry 336
 
 ![the hallway, which is also you](images/maze_30266.svg)
+
+![the
