@@ -4682,4 +4682,4 @@ It was only waiting for a duck.
 
 ![a ladder, going somewhere](images/ladder_24128.svg)
 
-I have started to notice
+I have started to notice a
