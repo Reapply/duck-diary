@@ -4996,3 +4996,4 @@ I think it has been waiting for someone to draw it.
 ![the drawer inside the drawer](images/drawers_44596.svg)
 
 Rooms in a grid.
+A
