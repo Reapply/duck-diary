@@ -1098,4 +1098,4 @@ In the duck there is a smaller room.
 In the smaller room there is a man at a desk,
 writing in a diary,
 and he looks up,
-and he
+and he has
