@@ -5692,3 +5692,5 @@ I kept writing.
 ## Entry 323
 
 ![the floor, thinking](images/waves_65347.svg)
+
+![the
