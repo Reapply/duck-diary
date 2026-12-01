@@ -3225,4 +3225,4 @@ and
 
 out
 
-and the lamp breathes with
+and the lamp breathes with me.
