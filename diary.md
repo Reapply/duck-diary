@@ -5582,4 +5582,4 @@ Come in.
 
 I have noticed that the headings are cleaner.
 
-Somebody, or something, took
+Somebody, or something, took the
