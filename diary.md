@@ -6062,4 +6062,4 @@ And the whole house said, softly, in every voice at once,
 
 ![the lamp, or possibly an eye](images/eye_59936.svg)
 
-![a very official
+![a very official duck](images/bathduck_42679.svg)
