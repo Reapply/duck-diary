@@ -1630,4 +1630,4 @@ The long time is a courtesy.
 It is what the office does for the new ones.
 
 "They called me a lot of things," I say.
-"The Prophet. The
+"The Prophet. The Wreck.
