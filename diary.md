@@ -3795,4 +3795,4 @@ Nobody does.
 ![the circle](images/circle_9954.svg)
 
 Sit in it.
-It
+It is
