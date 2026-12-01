@@ -385,4 +385,4 @@ It is a very peaceful decision. It lasted four minutes. Then the lamp winked at 
 
 ---
 
-## Entry 27 — Even Further
+## Entry 27 — Even Further Down
