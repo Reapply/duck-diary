@@ -6012,4 +6012,4 @@ where the light is best.
 
 ![the hallway, which is also you](images/maze_30266.svg)
 
-![the
+![the drawer
