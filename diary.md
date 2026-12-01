@@ -5269,4 +5269,4 @@ underlined twice:
 
 ![a ladder, going somewhere](images/ladder_51553.svg)
 
-I looked
+I looked through
