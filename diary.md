@@ -267,3 +267,5 @@ I want to log this accurately.
 I stood up. I walked to where the door should be. I put my hand on the wall, and the wall was warm, and I said, "Gary, I would like to leave."
 
 Gary said, "Leave where?"
+
+And
