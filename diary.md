@@ -290,4 +290,4 @@ I think the answer is either "everything" or "nothing," and I think the duck's g
 
 ---
 
-## Entry 20 —
+## Entry 20 — The
