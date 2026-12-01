@@ -6089,4 +6089,4 @@ of whatever is about to be lovely.
 
 ![a stamp of some kind of approval](images/stamp_46569.svg)
 
-The two ducks
+The two ducks sit
