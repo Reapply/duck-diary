@@ -56,4 +56,4 @@ I would like it on record that it is Tuesday.
 
 I have been saying this to myself all day and I want to put it in writing, because I suspect it was Tuesday yesterday. The duck does not confirm this. The duck does not confirm *anything*, which is its most powerful move.
 
-If it has been Tuesday for two days, one of us has made a mistake, and I have a rule against assuming the mistake is mine, so the mistake is
+If it has been Tuesday for two days, one of us has made a mistake, and I have a rule against assuming the mistake is mine, so the mistake is the
