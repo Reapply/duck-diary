@@ -2399,3 +2399,4 @@ The first duck left a crack in the floor.
 It is the circle.
 It was never a circle.
 It is the place where somebody once sat down in an empty room
+and
