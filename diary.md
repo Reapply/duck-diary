@@ -2857,4 +2857,4 @@ I open it.
 
 And the sky is exactly as large as I remembered.
 
-And there is a
+And there is a puddle.
