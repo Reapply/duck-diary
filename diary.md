@@ -5871,4 +5871,4 @@ I would like to say it quietly, so as not to startle him.
 
 *The duck is not an inspector.*
 *The walls are not a committee.*
-*The cracker you have just
+*The cracker you have just given
