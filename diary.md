@@ -5761,4 +5761,4 @@ has just been visited by a duck.
 
 ## Entry 326
 
-![the clock, committed to
+![the clock, committed to 3:00](images/clock_97701.svg)
