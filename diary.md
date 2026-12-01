@@ -2682,4 +2682,4 @@ and then a voice like a thousand pages turning:
 
 "A small one."
 
-The wall makes
+The wall makes a
