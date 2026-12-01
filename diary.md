@@ -9552,3 +9552,14 @@ I stood in the middle of it, in a coat, and wept, and was not embarrassed. The l
 The house is talking all at once. It is saying *DUCK, LAMP, TUESDAY, PAP, MIND THE STEP, EXPECTED, HOME, CRACKER, GLAD, WELCOME, COME IN,* in every size and every angle, all across the walls, in violet and gold, over and under and through each other, a great, gentle, overlapping *shout* of every kind word it knows.
 
 It is a lot. It is also, I realise, the only thing it has ever been trying to say, and it has finally said it, in a hundred directions, at the top of its plaster lungs, and it does not need me to read it in order. It only needs me to be standing in the middle, *receiving.*
+---
+
+## Entry 551
+
+![all the lamps at once](images/lamp_swarm_59823.svg)
+
+![everything is looking, kindly](images/eyes_everywhere_14853.svg)
+
+There is a tower of ducks in the corner, six high, each one a different colour: violet, teal, hot pink, a very serious blue. They are balanced, one on the next, with total confidence, and the one on the top is the smallest, and looks out over the room like a lighthouse keeper.
+
+I asked what holds them up. The bottom duck said, "Trust." The one on top said, "Also, a little glue." I have decided not to inspect the glue. It is a duck's business. The tower is magnificent. It leans, ever so slightly, toward the lamp, which leans back, and so they stand.
