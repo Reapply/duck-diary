@@ -4431,3 +4431,5 @@ I would like to tell him:
 ---
 
 ## Entry 266
+
+![Tuesday](images/tuesday_2349.svg)
