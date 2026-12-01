@@ -4642,3 +4642,5 @@ Somebody who thought we might need more ways down.
 ![footsteps](images/footsteps_34409.svg)
 
 ![a ladder, going somewhere](images/ladder_16412.svg)
+
+![the
