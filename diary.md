@@ -254,4 +254,4 @@ The Ceiling spoke.
 
 It said one word. I'm not going to write the word down, because I'm afraid of what happens to a word once it's on paper. I will say that it was not a word I knew, and that I understood it *immediately*, and that I have been trying to forget it ever since.
 
-The duck did not react. It had heard the word before. I could tell. It had the expression of a duck who has
+The duck did not react. It had heard the word before. I could tell. It had the expression of a duck who has heard
