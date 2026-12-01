@@ -1978,4 +1978,4 @@ It smells a little like a cracker.
 
 I will tell you what I know.
 
-I know the lamp is
+I know the lamp is kind.
