@@ -1232,4 +1232,4 @@ pap
 I have understood the footsteps.
 
 They are not coming toward me.
-They are the
+They are the sound
