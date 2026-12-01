@@ -2884,4 +2884,4 @@ And it is *taken.*
 ![the lamp, as seen by the lamp](images/sunburst_61585.svg)
 
 Behind me, very faintly,
-through a door the
+through a door the color
