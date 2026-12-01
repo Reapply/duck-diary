@@ -1381,4 +1381,4 @@ I hold it out anyway.
 The duck takes it.
 
 Not with the beak.
-With the
+With the whole
