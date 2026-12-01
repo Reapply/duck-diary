@@ -4214,4 +4214,4 @@ and found it *delightful.*
 The whole flock is walking in a circle around the desk,
 which is the oldest dance there is,
 and the rest of us are very quiet,
-the
+the way
