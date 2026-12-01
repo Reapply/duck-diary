@@ -2186,4 +2186,4 @@ It goes.
 And I do the thing a duck does.
 
 I sit in the lamp.
-I keep the
+I keep the corner
