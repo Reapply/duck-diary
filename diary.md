@@ -4891,4 +4891,4 @@ and that is a great deal.
 
 ## Entry 289
 
-![a window onto the
+![a window onto the next
