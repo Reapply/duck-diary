@@ -1787,4 +1787,4 @@ until they are ready.
 
 They put the pen down.
 
-"Okay,"
+"Okay," they
