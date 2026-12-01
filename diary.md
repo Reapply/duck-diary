@@ -5843,4 +5843,4 @@ It was only Tuesday.
 
 ![the form, already filled in](images/form_28497.svg)
 
-![the floor,
+![the floor, thinking](images/waves_60725.svg)
