@@ -9011,3 +9011,16 @@ ENTRY FIVE HUNDRED IS A DUCK.
 I do not mean it is *about* a duck. I mean it *is* one. The entry stood up out of the page, small and yellow and round, with the words ENTRY 500 stamped across its back in gold, and it waddled across the desk, looked at the lamp, and sat down in the corner, and went to sleep.
 
 I have not disturbed it. I do not know how you move an entry that has decided to be a duck. I have put a very small cracker beside it. I have put a very small lamp. And I have written, around it, in a ring, in the margin, all of the other entries, so that it can be warm.
+---
+
+## Entry 500
+
+![an inkblot Gary would call architecture](images/inkblot_39207.svg)
+
+![the floor, thinking](images/waves_81778.svg)
+
+Gary has retired to a lake.
+
+There is a lake on the north wall now, a pool of grey damp spreading in a soft circle, with a small jetty and one reed. Gary is in the middle of it, floating, serene, no longer holding up anything at all, with a duck on his head and a cracker in his hand.
+
+He sends postcards. They arrive through the plaster. They say: *Wish you were here. I am here. Mind the step.* They are the best postcards I have ever received. I have stuck them to the wall, which is, I suppose, himself, so every postcard is a letter from Gary to Gary, which is, I think, the correct level of love.
