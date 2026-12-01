@@ -3279,4 +3279,4 @@ in the voice of someone holding a door:
 
 ![the floor, thinking](images/waves_94190.svg)
 
-I take the
+I take the first
