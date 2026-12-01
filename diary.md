@@ -630,4 +630,4 @@ I have decided something about the spiral.
 
 It is not falling. Falling has a bottom. This is walking, in a circle that tightens, past the same lamp, the same chair, the same Tuesday, and each time around the objects are the *same* but I am a little *less.* A little smaller, a little quieter, a little closer to the duck.
 
-Each lap I leave something behind. Lap one I left my certainty. Lap two I left my watch. Lap three I left the word for the thing you sit on. I know it's there. I'm *looking at it.* It has four legs.
+Each lap I leave something behind. Lap one I left my certainty. Lap two I left my watch. Lap three I left the word for the thing you sit on. I know it's there. I'm *looking at it.* It has four legs. It
