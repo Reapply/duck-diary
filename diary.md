@@ -6004,4 +6004,4 @@ It says, in her very upright hand:
 
 I pin it to the wall.
 I pin it very carefully, in the middle,
-where the light
+where the light is
