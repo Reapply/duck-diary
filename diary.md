@@ -9346,3 +9346,12 @@ The alarm went off at noon: a long, low, gold chime from the Ceiling. Every duck
 ![the pen, which is a very small bird](images/penbird_72467.svg)
 
 The diary has reached orbit. I can see it from the window: a small, bright, round thing, circling the house, trailing a long gold ribbon of pages, with a very faint lamp on the inside. It is going around and around, at a perfectly steady pace, in the great soft dark, and every time it passes the window it waves, and I wave back, and the duck, at my feet, tilts its head, and says nothing, with *pride.*
+---
+
+## Entry 529
+
+![a feather left on the desk](images/feather_97614.svg)
+
+![rain, indoors](images/rain_62991.svg)
+
+Warm: the lamp. The corner. The chair. The cracker. The floor, in socks. The cup. The wall, who is Gary. The Ceiling, who is a hat. The weekend. The sock. The duck. The hands in the corners. The word *home.* The pen. The page. The sentence you are reading, which has been held in a great many hands, and is still, very slightly, warm.
