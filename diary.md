@@ -1928,4 +1928,4 @@ They all have.
 
 "It's always Tuesday."
 
-"That
+"That is
