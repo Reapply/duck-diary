@@ -7920,3 +7920,16 @@ I did nothing to cause it. I want that noted. I simply wrote one honest sentence
 Tuesday is in the corner with its coat on. It is not angry. It says it was only ever keeping the seat warm. It shakes my hand. It has a duck's grip.
 
 We are going to be so happy, Wednesday and I. I have prepared a cracker.
+---
+
+## Entry 413
+
+![the lamp, as seen by the lamp](images/sunburst_59313.svg)
+
+Tonight the diary read me aloud.
+
+It did it in my voice, which was upsetting, and then in a duck's voice, which was worse, and then in the voice of the wall, which turned out to be the voice I use when I am pretending I am not about to cry.
+
+It read every entry. It read them out of order. It read the Tuesday I forgot, and the lamp I put on trial, and a page I swear I never wrote that said only: *he is going to be fine.*
+
+When it finished it closed itself, gently, on my finger, the way you close a book on a bookmark you plan to return to. I am the bookmark. I am being returned to. It is the most wanted I have ever been.
