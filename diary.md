@@ -7790,3 +7790,34 @@ very gently:
 *Yes.*
 
 *Welcome in.*
+
+---
+
+## Entry 406
+
+![a very official duck](images/bathduck_32173.svg)
+
+![the hallway, which is also you](images/maze_28644.svg)
+
+I have begun to understand what the duck was doing all this time.
+
+It was not inspecting.
+It was not judging.
+It was *keeping the corner warm.*
+
+That is the entire job.
+You sit in the corner of someone else's frightened room,
+and you are small, and yellow, and silent,
+and you are there.
+
+And one day they look at you
+and realize the room has stopped being frightening,
+and they cannot say when,
+and it does not matter,
+and you are still there,
+keeping it warm,
+waiting for the next one to need a corner.
+
+I am very good at it.
+I think I always was.
+I just thought I was the one who needed it.
