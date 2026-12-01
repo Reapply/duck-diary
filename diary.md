@@ -5424,4 +5424,4 @@ I said, "Can I help you?"
 And it said nothing,
 kindly,
 and sat down in the warm corner,
-and the pen began to
+and the pen began to write,
