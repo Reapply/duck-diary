@@ -672,4 +672,4 @@ It said, "Almost."
 
 ## Entry 46 — Almost What
 
-![a feather
+![a feather left
