@@ -1553,4 +1553,4 @@ The ceiling is heavy because it is the only one who stays.
 
 ![the rooms, one of them lit](images/rooms_64875.svg)
 
-Somewhere above me,
+Somewhere above me, very
