@@ -5206,4 +5206,4 @@ In the eye, something is very, very kind.
 I am not afraid.
 I put down the pen, which is a very small bird,
 and the bird looks at me,
-and I look at the
+and I look at the bird,
