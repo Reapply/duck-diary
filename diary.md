@@ -2116,4 +2116,4 @@ It stops.
 
 It looks at me.
 
-"What happens
+"What happens now?"
