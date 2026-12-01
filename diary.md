@@ -2112,4 +2112,4 @@ I do not read over its shoulder.
 
 ![a duck, as best the pen could manage](images/duck_40847.svg)
 
-It
+It stops.
