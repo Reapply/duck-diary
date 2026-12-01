@@ -6,4 +6,4 @@
 
 ## Entry 1 — The Duck
 
-![a duck, as
+![a duck, as best
