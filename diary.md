@@ -4168,3 +4168,4 @@ They are all the color of the wall.
 
 I stood in the middle of them for a long time,
 and what I felt was not fear.
+It
