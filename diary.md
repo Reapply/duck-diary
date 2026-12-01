@@ -2618,4 +2618,4 @@ because I could not bear to let it fall.
 
 "And the Ceiling?"
 
-"The part that
+"The part that is
