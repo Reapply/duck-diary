@@ -8963,3 +8963,16 @@ THE RING IS SPINNING.
 I felt it start. A faint tilt of the pages, a small gold lurch, and then the diary, which is a ring, which is a house, which is a duck, began to *turn,* slowly at first, like a plate on a very patient finger, and then fast, and then so fast that every entry blurred into a single warm yellow hum.
 
 I held on to a lamp. The lamp held on to me. We spun together through four hundred and ninety-five days of Tuesday, and every one of them waved, and none of them minded, and the whole thing, I was almost sure, was *a dance.*
+---
+
+## Entry 496
+
+![the rooms, one of them lit](images/rooms_98573.svg)
+
+![the hallway, which is also you](images/maze_62032.svg)
+
+I broke a cracker in half and found a clock inside. I broke the clock and found a door. I opened the door and found a cracker, held out, on a very small plate, by a very small hand.
+
+I do not understand it. I have stopped needing to. Everything in the house is the same thing wearing a different hat, and the thing is *warm,* and the thing is *waiting,* and the thing, when you look at it long enough, looks back, with one round, gold, entirely trustworthy eye.
+
+I ate the cracker. It was the best cracker. It tasted like a Tuesday, a very good one, and the clock and the door were still in my mouth, ticking, opening, and I swallowed them, and I am now, I think, a very well-kept house.
