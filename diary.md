@@ -4191,4 +4191,4 @@ got into a room with six open doors
 and a man who was only trying to write a diary.
 
 They are looking at me.
-They are
+They are looking
