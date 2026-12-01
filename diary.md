@@ -3206,4 +3206,4 @@ The sentence is complete.
 
 It has been complete before.
 It will be complete again.
-Completion, I have
+Completion, I have learned,
