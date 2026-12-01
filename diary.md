@@ -2698,4 +2698,4 @@ I put my hand on Brenda.
 
 "I know about the 1840 paperwork," I say.
 
-"I don't
+"I don't know
