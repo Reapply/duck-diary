@@ -3928,4 +3928,4 @@ Three Tuesdays.
 They are all slightly different.
 They are all exactly the same.
 I used to find this upsetting.
-Now I think
+Now I think it
