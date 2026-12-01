@@ -1666,3 +1666,5 @@ They look at the form.
 ## Entry 106
 
 ![the staircase, seen from above](images/spiral_3232.svg)
+
+Gary
