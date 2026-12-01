@@ -4072,4 +4072,4 @@ by somebody who meant to come back.
 
 I think it was the pen.
 
-I think the pen went back, while I
+I think the pen went back, while I slept,
