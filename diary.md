@@ -101,3 +101,5 @@ Brenda has spoken. It is the first time since Entry 2.
 She said, "The duck was here before you."
 
 I said, "That is impossible. This is my office."
+
+She
