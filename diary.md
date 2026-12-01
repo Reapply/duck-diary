@@ -4306,4 +4306,4 @@ begins to write the next one.
 
 ## Entry 260
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_82916.svg)
