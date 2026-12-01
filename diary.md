@@ -1268,3 +1268,5 @@ that is the only trick.
 ![the lamp, leaning in](images/lamp_4387.svg)
 
 the lamp goes out.
+
+not
