@@ -5739,4 +5739,4 @@ It is simply very good at looking like somewhere new.
 
 ![the rooms, one of them lit](images/rooms_42897.svg)
 
-![the hallway, which is also
+![the hallway, which is also you](images/maze_15935.svg)
