@@ -640,4 +640,4 @@ Each lap I leave something behind. Lap one I left my certainty. Lap two I left m
 
 The word is *chair.* I got it back. It cost me my middle name.
 
-I do
+I do not
