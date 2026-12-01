@@ -4106,4 +4106,4 @@ I used to think the diary was the thing.
 I used to think the words were the room.
 
 But a room is also the light in it,
-and the shape
+and the shape on
