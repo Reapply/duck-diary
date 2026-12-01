@@ -318,4 +318,4 @@ The duck sat through it perfectly still, and when the Ceiling finished, the duck
 
 ## Entry 22 — Mathematics
 
-![a very official
+![a very official duck](images/bathduck_62927.svg)
