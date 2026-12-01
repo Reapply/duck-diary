@@ -4826,4 +4826,4 @@ so that nobody has to feel watched while they are hungry.
 
 ![a ladder, going somewhere](images/ladder_51182.svg)
 
-![a very
+![a very official
