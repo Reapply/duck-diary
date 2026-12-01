@@ -5438,4 +5438,4 @@ and began again.
 
 ## Entry 313
 
-![a moon, for
+![a moon, for the
