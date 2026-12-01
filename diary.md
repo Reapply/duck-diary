@@ -5584,3 +5584,4 @@ I have noticed that the headings are cleaner.
 
 Somebody, or something, took the little word out of the corners,
 the one that said *again,*
+and
