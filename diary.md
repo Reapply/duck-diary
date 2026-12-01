@@ -4977,4 +4977,4 @@ and the next room has a window.
 
 The clock is back.
 
-It
+It is
