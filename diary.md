@@ -5475,4 +5475,4 @@ He said, "I would like to apologize for the factory."
 
 I said, "It was a *small* factory."
 
-He said,
+He said, "It
