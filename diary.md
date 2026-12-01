@@ -857,4 +857,4 @@ the duck said:
 
 ## Entry 57
 
-![a duck,
+![a duck, as
