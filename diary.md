@@ -1289,4 +1289,4 @@ on a very large table.
 
 ## Entry 83
 
-![a duck, as best the
+![a duck, as best the pen
