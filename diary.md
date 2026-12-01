@@ -2488,4 +2488,4 @@ pap.
 
 ## Entry 144
 
-![a ladder,
+![a ladder, going
