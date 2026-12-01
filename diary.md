@@ -1192,4 +1192,4 @@ It says, in a voice like a very large envelope:
 *Nobody tells the office.*
 *The office is only ever the room around the person.*
 
-*You thought
+*You thought you
