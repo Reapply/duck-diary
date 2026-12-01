@@ -2817,4 +2817,4 @@ I laugh.
 I laugh in the real way,
 the way I did in Entry 1
 before I knew any of this,
-before the
+before the lamp
