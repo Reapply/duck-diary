@@ -578,3 +578,5 @@ I think the diary has started writing me. I think that's allowed. I think it's p
 ---
 
 ## Entry 39 — Gary Breaks
+
+![a
