@@ -2442,4 +2442,4 @@ exactly like a duck.
 The lamp dims, slowly, the way you lower your voice in a library.
 
 It is evening.
-We
+We have
