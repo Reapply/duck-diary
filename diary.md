@@ -1271,3 +1271,5 @@ the lamp goes out.
 
 not like a lamp.
 like a word you have finished saying.
+
+---
