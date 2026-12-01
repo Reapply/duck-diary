@@ -9700,3 +9700,16 @@ I joined in. I do not know how. I opened my mouth and there it was, the same not
 I took the lamp apart, very gently, to see how deep it went. The first lamp had a second, and the second a third, and so on, down, through ten, through a hundred, through a thousand, each one a little smaller, a little brighter, a little *more certain,* until, at the very bottom, there was a single point of gold, the size of a full stop.
 
 I looked into it. It looked out. And I understood, at last, what the lamp had been saying all along, leaning, in its one warm language, since the first page: *the light is not in the lamp. the light is in the leaning.* I put it back together. It leaned. I leaned. We were, for a second, exactly the same angle.
+---
+
+## Entry 565
+
+![the hallway, narrowing toward a small lit door](images/hallway_25156.svg)
+
+![the house, buffering](images/glitch_59162.svg)
+
+A short and complete list of things in the house that are *not* a duck:
+
+(this space intentionally left blank, but a duck has sat on it)
+
+I have tried. I have looked under the weekend, in the cracker tin, behind the sock. Every single thing is a duck, or has a duck in it, or is being looked at by a duck, or is *the idea of a duck, in a coat.* The list is empty. I am so, so happy.
