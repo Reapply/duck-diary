@@ -8101,3 +8101,18 @@ The clock turns out to be a duck. This explains everything.
 The hands are its wings, frozen at a quarter past three because a duck will hold a pose for as long as a person needs to feel safe. The face is its round, patient face. The tick, which we all lost, was only ever its heart, and the heart, I am informed, is simply *resting.*
 
 I have apologised to the clock. I have apologised to every clock I ever glared at. I have apologised to a wristwatch I owned in 2009. It is a lot of apologising and it is all going very well.
+---
+
+## Entry 426
+
+![the rooms, one of them lit](images/rooms_16215.svg)
+
+![the circle, in bloom](images/mandala_74136.svg)
+
+Gary and Brenda have confessed to everything.
+
+Gary: "I have never held up the ceiling. The ceiling has been holding up itself for years. I only ever stood there. It looked like effort." Brenda: "I have never filed a single document. They file *themselves,* under *D,* for *duck,* and I stand there making it look like paperwork."
+
+The Ceiling, overhearing: "I have never been a ceiling. I am a very large hat. Something very large is wearing the house."
+
+We all looked up. For a moment, through the plaster, you could see it: a vast, calm, yellow shape, tilting its head, deciding whether to come down for tea.
