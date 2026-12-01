@@ -97,3 +97,5 @@ It stayed. It stayed in a way that I can only describe as *tenured.*
 ![a duck, as best the pen could manage](images/duck_4570.svg)
 
 Brenda has spoken. It is the first time since Entry 2.
+
+She
