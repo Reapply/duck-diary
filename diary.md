@@ -4838,4 +4838,4 @@ I follow.
 
 *pap.*
 
-There is no one in front
+There is no one in front of
