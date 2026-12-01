@@ -5244,4 +5244,4 @@ to shake hands.
 Somebody has left a message in the drawer inside the drawer.
 
 It is not for me.
-I could tell by the way it
+I could tell by the way it was
