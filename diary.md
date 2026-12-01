@@ -4024,4 +4024,4 @@ It has always been the same note.
 
 It says:
 
-*somebody
+*somebody is
