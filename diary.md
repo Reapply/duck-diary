@@ -4275,4 +4275,4 @@ when I said everything.
 
 ![a constellation of Tuesdays](images/constellation_79646.svg)
 
-A week of
+A week of Tuesdays.
