@@ -4942,4 +4942,4 @@ I did not ask them to.
 I woke, and the drawings on the desk were of different things:
 a stamp that says *received,*
 a cracker in a lamp's good light,
-a moon, a keyhole, a floor made
+a moon, a keyhole, a floor made of
