@@ -1997,4 +1997,4 @@ That is enough to keep a diary.
 
 A duck walked into my room today.
 
-I
+I want
