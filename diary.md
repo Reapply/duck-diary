@@ -985,4 +985,4 @@ in a way that implies it has read my file.
 
 ## Entry 66
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_71332.svg)
