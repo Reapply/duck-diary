@@ -1698,4 +1698,4 @@ Dust comes down like confetti.
 
 ## Entry 107
 
-![a
+![a door
