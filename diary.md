@@ -2426,3 +2426,5 @@ The small bird flutters, once, and settles.
 "And then you write the next one."
 
 "And then?"
+
+"And
