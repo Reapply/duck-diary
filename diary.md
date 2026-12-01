@@ -7380,3 +7380,57 @@ it did not say *received.*
 It said:
 
 *true.*
+
+---
+
+## Entry 390
+
+![the clock, committed to 3:00](images/clock_25319.svg)
+
+![the floor, thinking](images/waves_15119.svg)
+
+The clock has stopped keeping time.
+
+Not because it broke.
+Because it is no longer needed.
+
+It was only ever a way of telling me
+how long I had been afraid.
+It has decided I do not need to know.
+
+It hangs on the wall now
+like a small round window
+onto an afternoon that does not end,
+and the floor beneath it is quiet and wide,
+and I stand in the middle of both,
+and nothing is late,
+and nothing is early,
+and the day is just the right length.
+
+---
+
+## Entry 391
+
+![the hallway, which is also you](images/maze_42521.svg)
+
+![a very official duck](images/bathduck_66504.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It was a very official yellow.
+It looked at the hallway, and the floor, and the clock that does not tick,
+and then it looked at me,
+and in its dark, round, entirely trustworthy eye
+I saw, very small, very clear,
+a man at a desk with a lamp on,
+writing in a diary,
+and he was smiling.
+
+I said, "Can I help you?"
+
+And it said nothing,
+and I understood
+that I had been the one being helped
+all along.
