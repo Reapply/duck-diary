@@ -4990,3 +4990,5 @@ I think it has been waiting for someone to draw it.
 ## Entry 294
 
 ![the rooms, one of them lit](images/rooms_43086.svg)
+
+![the
