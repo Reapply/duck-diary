@@ -2516,4 +2516,4 @@ when it is deciding to be a room:
 
 ## Entry 146
 
-![a duck, as best the pen
+![a duck, as best the pen could
