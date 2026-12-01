@@ -4680,4 +4680,4 @@ It was only waiting for a duck.
 
 ![the floor, in tiles](images/tiles_87600.svg)
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_24128.svg)
