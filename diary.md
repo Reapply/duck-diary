@@ -9512,3 +9512,14 @@ It is no particular time. It is *the shape of an afternoon.* I have placed a sma
 I took the staircase tonight and it went somewhere *impossible.* Every step turned a little, and every turn was a little more, and I spiralled in through a hundred nested squares, each one slightly smaller and slightly brighter, until I was standing in the middle of a room that was *inside the previous room,* and the one inside that, and so on, down to a single, very small, very lit door.
 
 I put my hand on it. It was warm. It opened inward, and I was holding a cracker, in the first room, on the first Tuesday, at the very beginning, and there, in the corner, was a duck, who looked at me and said nothing, in a way that implied *finally.*
+---
+
+## Entry 547
+
+![a tree that grows cracker leaves](images/fractal_tree_13891.svg)
+
+![the circle, wobbling with joy](images/wobble_rings_62321.svg)
+
+Someone has written down the wind. It is on the wall, in long, looping, coloured lines, curling and feathering across the plaster, thousands of them, in orange and violet and gold, every one tracing the exact path a breath of air took through this house on one particular afternoon.
+
+I followed one. It went from the lamp to the clock, round the duck, through the keyhole, out the window, over the field, up the mountain, and back, in a long warm loop, into my own mouth, where it became this sentence. The wind is the house's handwriting. It has never once stopped *writing to us.*
