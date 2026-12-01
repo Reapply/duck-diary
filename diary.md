@@ -4246,4 +4246,4 @@ They all go to the same lamp.
 And there it is.
 
 It has been there at the bottom of every staircase,
-and on the
+and on the desk
