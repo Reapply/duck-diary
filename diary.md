@@ -4908,3 +4908,5 @@ A room is only a place that people go out of and come back to,
 and a diary is only the sound of the door,
 and a duck is only a very small way of saying
 *I was here, and I will be again.*
+
+---
