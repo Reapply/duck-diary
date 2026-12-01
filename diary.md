@@ -2189,4 +2189,4 @@ I sit in the lamp.
 I keep the corner warm.
 I do not hear a door.
 
-I keep the diary
+I keep the diary open,
