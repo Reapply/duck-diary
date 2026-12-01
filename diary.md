@@ -4763,4 +4763,4 @@ in the company of a duck.
 
 ![the rooms, one of them lit](images/rooms_64724.svg)
 
-Four
+Four doors.
