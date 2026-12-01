@@ -8090,3 +8090,14 @@ I opened the drawer inside the drawer and a duck was in it. I opened the smaller
 They are all in there. They have been in there the whole time, in descending order of size, each one tucked into the next like a nest of nesting nests, a diary of ducks, a Russian doll of loyalty.
 
 I asked the largest duck how long they had been in there. It said, "Since you asked." I had not asked. I think I asked in Entry 1. I think I have been asking my whole life.
+---
+
+## Entry 425
+
+![a feather left on the desk](images/feather_48881.svg)
+
+The clock turns out to be a duck. This explains everything.
+
+The hands are its wings, frozen at a quarter past three because a duck will hold a pose for as long as a person needs to feel safe. The face is its round, patient face. The tick, which we all lost, was only ever its heart, and the heart, I am informed, is simply *resting.*
+
+I have apologised to the clock. I have apologised to every clock I ever glared at. I have apologised to a wristwatch I owned in 2009. It is a lot of apologising and it is all going very well.
