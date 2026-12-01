@@ -5131,4 +5131,4 @@ and you were expected.
 
 ![the drawer inside the drawer](images/drawers_89588.svg)
 
-The
+The diary
