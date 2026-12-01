@@ -8601,3 +8601,16 @@ As I walked down the path, the house waved.
 Gary waved a long grey wave of damp. Brenda waved a form. The Ceiling shed a single goodbye of gold dust, which caught the light and drifted off over the garden like a very small, very polite parade. The lamp, in the window, leaned, once, in the way a friend leans at a train.
 
 I did not feel I was leaving. I felt I was *being carried out,* very gently, in the arms of every kindness I had ever written down, and set on a path, and told: *go on. we are here.*
+---
+
+## Entry 466
+
+![the lamp, or possibly an eye](images/eye_56678.svg)
+
+![rain, indoors](images/rain_69340.svg)
+
+There is a field of crackers.
+
+It stretches to the hills. They grow in rows, golden, tall, rustling, and the wind moves through them with a sound like a long, sweet sentence. A thousand small ducks work the rows with tiny baskets, humming, in tiny hats.
+
+I asked who owns the field. The lead duck said, "No one. It is for whoever is hungry." I stood in it a long while, up to my knees in a soft golden hush, and I understood, at last, where all the crackers had always come from. They had come from *here.* They had come from *anyone's* kindness, laid down in a row.
