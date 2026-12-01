@@ -160,4 +160,4 @@ Not words. Just the *shape* of words. A low, administrative murmuring, the sound
 
 Brenda is not participating, which means Brenda is the one running it.
 
-I have put my ear
+I have put my ear against
