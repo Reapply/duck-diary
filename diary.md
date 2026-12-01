@@ -3971,4 +3971,4 @@ and the page is warm.
 
 It is open.
 
-![a
+![a very
