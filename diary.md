@@ -116,4 +116,4 @@ I looked around the office. I looked at the desk and the lamp and the chair that
 
 I have put the lamp on trial.
 
-It is the only way. The lamp has been in a suspicious position, and nobody else is going to hold it accountable. Gary has volunteered to be the judge. I have declined, because Gary once tried to
+It is the only way. The lamp has been in a suspicious position, and nobody else is going to hold it accountable. Gary has volunteered to be the judge. I have declined, because Gary once tried to convict
