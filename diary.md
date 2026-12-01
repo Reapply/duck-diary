@@ -5514,4 +5514,4 @@ Then:
 "Same thing," said Gary.
 
 I did not argue.
-It is the
+It is the first
