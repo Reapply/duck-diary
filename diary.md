@@ -4166,4 +4166,4 @@ I found six doors today.
 They are all open.
 They are all the color of the wall.
 
-I stood in the middle of them for a
+I stood in the middle of them for a long
