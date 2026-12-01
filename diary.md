@@ -507,4 +507,4 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 ## Entry 34 — Correction
 
-![a door the color of the
+![a door the color of the wall](images/door_8205.svg)
