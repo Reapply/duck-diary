@@ -8976,3 +8976,14 @@ I broke a cracker in half and found a clock inside. I broke the clock and found 
 I do not understand it. I have stopped needing to. Everything in the house is the same thing wearing a different hat, and the thing is *warm,* and the thing is *waiting,* and the thing, when you look at it long enough, looks back, with one round, gold, entirely trustworthy eye.
 
 I ate the cracker. It was the best cracker. It tasted like a Tuesday, a very good one, and the clock and the door were still in my mouth, ticking, opening, and I swallowed them, and I am now, I think, a very well-kept house.
+---
+
+## Entry 497
+
+![a keyhole, for a door that was never locked](images/keyhole_73631.svg)
+
+I have been asked, by a committee of ducks, to state the colour of the wall.
+
+It is not a colour. It is the sound a colour makes when it is trying not to be noticed. It is the colour of the door, which is the colour of the wall, which is the colour of the inside of a held breath, which is the colour of being *expected.*
+
+The committee considered my statement. It deliberated for an hour. Then it stamped it, in gold, and filed it, in the drawer inside the drawer, under *C,* for *comfort,* and everyone went home.
