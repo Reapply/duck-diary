@@ -339,4 +339,4 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 *Sincerely,*
 *Me*
 
-*P.S. The duck says hello. The
+*P.S. The duck says hello. The duck
