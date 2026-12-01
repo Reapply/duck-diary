@@ -8116,3 +8116,16 @@ Gary: "I have never held up the ceiling. The ceiling has been holding up itself 
 The Ceiling, overhearing: "I have never been a ceiling. I am a very large hat. Something very large is wearing the house."
 
 We all looked up. For a moment, through the plaster, you could see it: a vast, calm, yellow shape, tilting its head, deciding whether to come down for tea.
+---
+
+## Entry 427
+
+![a ladder, going somewhere](images/ladder_95211.svg)
+
+For the record, here is what I said to a spoon today:
+
+"Good morning." "You look well." "I am sorry about the soup." "Do you also hear the walls?" "No, you may keep your answer." "Thank you." "I forgive you for being a spoon." "I forgive myself for forgiving you."
+
+The spoon said nothing. It reflected my face upside down, and the upside-down face was, very clearly, a duck.
+
+I put the spoon back in the drawer with great ceremony. I have since been informed that this was a *fork.* The fork has not complained either.
