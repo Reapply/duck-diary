@@ -967,4 +967,4 @@ the pages are the same now. I have checked. every one has the same single sound 
 
 it is at the cover.
 
-it
+it is
