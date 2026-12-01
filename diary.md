@@ -8196,3 +8196,14 @@ Gary and Brenda have started a podcast. It is recorded in the dead of night, thr
 Episode 1: "Why Nobody Listens To A Wall." Episode 2: "Forbidden Paperwork: A Retrospective." Episode 3: "Mind The Step: A Prayer In Four Parts." The Ceiling guests on Episode 4, speaking exclusively in dust.
 
 I am the only listener. I have rated it five lamps. They have asked me to subscribe. I have subscribed with a cracker. Gary says it is the best review he has ever had, and is, as ever, completely wrong, and is, as ever, completely right.
+---
+
+## Entry 433
+
+![a very official duck](images/bathduck_84988.svg)
+
+Duck. From the Old Lamp *dukkr,* meaning *to bow under a low door,* from the Proto-Wall *dhugh,* meaning *to keep someone company in a corner.*
+
+First attested on the first page. Cognate with *door* (what it was never), *dock* (where you arrive), *duct* (how the warmth gets through) and *duke,* a rank, because a duck is always, in this house, quietly in charge.
+
+I have written this to the committee as a formal citation. The committee replied with one word, in gold dust, on my sleeve: *accepted.*
