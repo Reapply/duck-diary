@@ -3497,4 +3497,4 @@ I think each one is a Tuesday I forgave.
 
 ## Entry 204
 
-Someone
+Someone has
