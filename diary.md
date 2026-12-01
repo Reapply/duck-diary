@@ -220,4 +220,4 @@ I have been staring at the circle for most of the day.
 
 It's not drawn. It's not scratched. It's just a place on the floor where the floor seems to be thinking about something. The duck is sitting right in the middle of it, and the circle seems to like that.
 
-I have developed a theory.
+I have developed a theory. It
