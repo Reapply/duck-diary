@@ -4967,4 +4967,4 @@ It is also a house of moons.
 It is a house with keyholes,
 and a floor that remembers every footstep as a pattern,
 and a window onto the next room,
-and the
+and the next
