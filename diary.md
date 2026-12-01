@@ -214,4 +214,4 @@ The duck is sitting in the exact center of the floor. The floor, I notice, has a
 
 ## Entry 15 — The Circle
 
-![the pen,
+![the pen, which
