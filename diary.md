@@ -6109,4 +6109,4 @@ like it is smiling.
 
 ![the circle, in bloom](images/mandala_96632.svg)
 
-![the clock, committed
+![the clock, committed to
