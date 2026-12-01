@@ -746,4 +746,4 @@ i think it says
 
 ## Entry 53
 
-![a feather left on the
+![a feather left on the desk](images/feather_13987.svg)
