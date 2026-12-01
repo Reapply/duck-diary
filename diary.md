@@ -2530,4 +2530,4 @@ I said, "There is a form."
 
 It said nothing.
 
-I said, "It is
+I said, "It is Tuesday."
