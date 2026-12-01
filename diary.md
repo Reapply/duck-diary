@@ -2793,4 +2793,4 @@ It says:
 *DUCK.*
 
 It is in my handwriting.
-It is also,
+It is also, somehow,
