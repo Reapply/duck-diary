@@ -1892,4 +1892,4 @@ for as long as there have been Tuesdays.
 
 ## Entry 115
 
-![the lamp,
+![the lamp, leaning
