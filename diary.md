@@ -3064,4 +3064,4 @@ walked
 
 ## Entry 172
 
-![a moon, for the
+![a moon, for the night
