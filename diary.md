@@ -5907,4 +5907,4 @@ in the same worn red ink:
 
 ![a window onto the next room](images/window_24187.svg)
 
-![the
+![the hallway,
