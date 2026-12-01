@@ -1880,4 +1880,4 @@ I have a pen.
 I have been both.
 
 I understand now that nobody is only one.
-The
+The man
