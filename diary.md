@@ -425,4 +425,4 @@ The duck has handed me the form.
 
 It's the same form from Entry 3, the one that was a note that said *this is the form.* The duck had apparently *eaten it for safekeeping.* It produced the form from somewhere I'm not going to examine, and it was only slightly damp.
 
-I filled it out. It asked for my name. I wrote it. It asked for my occupation. I wrote *prophet,* and then crossed it out, and wrote *clerk,* and then crossed that out, and wrote *a person in a room.* It asked for a reason for the request. I
+I filled it out. It asked for my name. I wrote it. It asked for my occupation. I wrote *prophet,* and then crossed it out, and wrote *clerk,* and then crossed that out, and wrote *a person in a room.* It asked for a reason for the request. I wrote:
