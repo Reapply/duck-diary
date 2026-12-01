@@ -5265,4 +5265,4 @@ underlined twice:
 
 ## Entry 306
 
-![a window
+![a window onto
