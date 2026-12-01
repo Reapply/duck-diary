@@ -5056,3 +5056,4 @@ The hallway is a maze now.
 
 It was always a maze.
 I just walked it with my eyes closed
+and
