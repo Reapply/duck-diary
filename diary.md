@@ -4153,4 +4153,4 @@ or you.
 
 I found six doors today.
 
-![the drawer inside
+![the drawer inside the
