@@ -3365,4 +3365,4 @@ She has been the banister the whole time.
 "Somebody had to hold them so you didn't have to."
 
 I put my hand on her.
-She is smooth, and old, and
+She is smooth, and old, and warm
