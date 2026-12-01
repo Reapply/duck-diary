@@ -3764,4 +3764,4 @@ I want to be clear that I did not hear a door.
 
 The duck sits down.
 It is you.
-It was always going
+It was always going to
