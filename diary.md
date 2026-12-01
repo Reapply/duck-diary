@@ -4010,4 +4010,4 @@ Of course it is.
 
 ## Entry 245
 
-![the circle,
+![the circle, in
