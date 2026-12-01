@@ -4061,4 +4061,4 @@ and on every page there was a picture I did not draw.
 
 The first entry has a duck on it now.
 The second has a duck.
-Every
+Every page
