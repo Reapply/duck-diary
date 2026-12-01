@@ -3514,4 +3514,4 @@ I think that is where the next room is.
 
 ![the floor, in tiles](images/tiles_25151.svg)
 
-I
+I stopped
