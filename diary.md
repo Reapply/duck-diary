@@ -985,4 +985,4 @@ in a way that implies it has read my file.
 
 ## Entry 66
 
-![a duck,
+![a duck, as
