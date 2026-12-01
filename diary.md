@@ -2319,4 +2319,4 @@ He writes the dedication.
 
 *Property of the office.*
 
-He
+He pauses.
