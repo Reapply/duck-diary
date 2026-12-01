@@ -2118,4 +2118,4 @@ It looks at me.
 
 "What happens now?" it asks.
 
-I think about
+I think about everything.
