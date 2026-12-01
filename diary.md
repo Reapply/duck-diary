@@ -1841,4 +1841,4 @@ I said, "Can I help you?"
 
 It said nothing.
 It said nothing in a way that implied
-it was the one who had read *my*
+it was the one who had read *my* file.
