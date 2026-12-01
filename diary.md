@@ -4703,4 +4703,4 @@ will know somebody was thinking of them.
 
 ![the lamp, or possibly an eye](images/eye_78770.svg)
 
-I tried to count
+I tried to count the
