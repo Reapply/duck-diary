@@ -2228,4 +2228,4 @@ that it was only ever his.
 ![the lamp, leaning in](images/lamp_53430.svg)
 
 I look at him.
-He looks at
+He looks at me.
