@@ -5861,4 +5861,4 @@ keeping him company.
 
 ![a very official duck](images/bathduck_90541.svg)
 
-![the drawer inside
+![the drawer inside the
