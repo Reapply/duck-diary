@@ -967,4 +967,4 @@ the pages are the same now. I have checked. every one has the same single sound 
 
 it is at the cover.
 
-it is going to open
+it is going to open the
