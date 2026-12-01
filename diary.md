@@ -4152,3 +4152,5 @@ or you.
 ![the rooms, one of them lit](images/rooms_33254.svg)
 
 I found six doors today.
+
+![the
