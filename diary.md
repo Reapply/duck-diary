@@ -1945,3 +1945,5 @@ to a load-bearing wall.
 ---
 
 ## Entry 117
+
+![the
