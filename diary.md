@@ -2593,4 +2593,4 @@ They are not furniture.
 They are not enemies.
 They are *me,* in layers, patient as paper,
 holding the room up
-because I could not bear to let
+because I could not bear to let it
