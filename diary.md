@@ -3382,3 +3382,5 @@ She is smooth, and old, and warm from many hands.
 ## Entry 198
 
 ![the staircase, seen from above](images/spiral_2922.svg)
+
+The
