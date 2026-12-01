@@ -5640,4 +5640,4 @@ I did not need to.
 
 ![the floor, thinking](images/waves_62407.svg)
 
-![the
+![the lamp,
