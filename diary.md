@@ -515,4 +515,4 @@ I did not leave. I want to be precise about this. I stepped through the door and
 
 Not drawn. Not scratched. Just a place where the sky seemed to be thinking.
 
-I went back inside to ask Gary about it. Gary said, "Back so soon?" I said, "I was gone for an hour." Gary said, "You were gone for eleven minutes." Brenda said, "Nine." The Ceiling said nothing, which is the Ceiling's way of
+I went back inside to ask Gary about it. Gary said, "Back so soon?" I said, "I was gone for an hour." Gary said, "You were gone for eleven minutes." Brenda said, "Nine." The Ceiling said nothing, which is the Ceiling's way of agreeing
