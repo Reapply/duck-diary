@@ -4351,4 +4351,4 @@ The room, all of it, every layer, lets out a breath it has been holding since th
 
 ![a moon, for the night shift](images/moon_41121.svg)
 
-![the lamp,
+![the lamp, or
