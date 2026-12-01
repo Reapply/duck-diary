@@ -349,4 +349,4 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 The room has gotten smaller.
 
-I measured it. It's the same size. But it *feels* smaller, in the way that
+I measured it. It's the same size. But it *feels* smaller, in the way that a
