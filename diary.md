@@ -4286,4 +4286,4 @@ I have made a little room for each.
 
 ![the lamp, or possibly an eye](images/eye_58328.svg)
 
-![the circle,
+![the circle, in
