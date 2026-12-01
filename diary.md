@@ -3360,4 +3360,4 @@ She has been the banister the whole time.
 
 "I know, Brenda."
 
-"I *kept* every
+"I *kept* every mistake."
