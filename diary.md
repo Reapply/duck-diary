@@ -3693,4 +3693,4 @@ I keep the corner warm.
 
 ![lamp](images/lamp_1351.svg)
 
-*lean
+*lean in.*
