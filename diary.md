@@ -3255,4 +3255,4 @@ In the dream there is a staircase.
 
 It goes down.
 
-Each step is
+Each step is a
