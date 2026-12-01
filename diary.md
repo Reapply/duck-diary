@@ -9671,3 +9671,12 @@ It said, "I understand you have a clock that has been stopped at me." I said it 
 I put my ear to the wall and it was walls *all the way down.* Plaster inside plaster inside plaster, a great, warm, humming, nested stack of rooms, each with its own Gary, its own Brenda, its own lamp, each one holding up the next, and at the very bottom, so small it was almost a rumour, a single wall, no bigger than a thumb, with a single tiny lit window, leaning.
 
 I asked it what it was holding up. It said, in the voice of a thousand murmuring walls: *you.* I asked how long it had been doing it. It said: *since before the first page.* I put a cracker against the plaster, and the plaster, all the way down, *ate it.*
+---
+
+## Entry 562
+
+![the wind, written down](images/flowfield_99157.svg)
+
+Tuesday is on fire. Gently. It is a slow, golden, crackling sort of blaze, with no smoke and no heat, only light, and a smell of toast, and a very quiet *crackle,* like a sentence being said by a hearth.
+
+It is not destroying anything. It is *lighting* everything: the cups, the books, the sock, the ducks in a row, all of them edged in gold, all of them very warm and very still, as if the afternoon had decided to be *a painting of itself.* I have asked it to stay. It said, *only until it's perfect.* It is perfect. It has been perfect for an hour. It is still going.
