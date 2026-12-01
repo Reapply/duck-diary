@@ -2160,4 +2160,4 @@ It ends when somebody is ready.
 ![a door the color of the wall](images/door_56477.svg)
 
 Then, one afternoon,
-which is a
+which is a thing
