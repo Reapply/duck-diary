@@ -1217,4 +1217,4 @@ pap
 
 ## Entry 77
 
-![footsteps, pap pap
+![footsteps, pap pap pap](images/footsteps_4178.svg)
