@@ -2474,4 +2474,4 @@ after a very long, very strange, very kind day.
 
 I close my eyes.
 
-I do not
+I do not hear
