@@ -3435,4 +3435,4 @@ It has a chair that is in no dispute at all.
 It has a corner, warm, by a filing cabinet,
 and in the corner, a duck,
 and the duck is looking at me
-the way an inspector looks
+the way an inspector looks at
