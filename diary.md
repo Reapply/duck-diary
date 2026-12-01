@@ -5751,4 +5751,4 @@ It is the one I am standing in.
 I check the others.
 They are not empty.
 In each of them, very faintly,
-a person
+a person is
