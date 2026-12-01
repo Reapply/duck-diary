@@ -560,3 +560,5 @@ I tried the entries again. The number is **37.** I wrote it down. I looked away.
 I have not written entry 38. I'm going to leave it blank and see what happens. I'm going to watch the page and not blink, like the duck.
 
 ...
+
+It's
