@@ -1280,4 +1280,4 @@ like a word you have finished saying.
 
 dark.
 
-and in the dark, a
+and in the dark, a small
