@@ -2761,3 +2761,5 @@ It is exactly the size of the room.
 ## Entry 156
 
 ![a feather left on the desk](images/feather_74449.svg)
+
+I
