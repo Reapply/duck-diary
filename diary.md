@@ -5548,4 +5548,4 @@ I do not cross it out.
 
 ![a very official duck](images/bathduck_34482.svg)
 
-![the clock, committed
+![the clock, committed to
