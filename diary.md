@@ -2440,3 +2440,5 @@ exactly like a duck.
 ![the lamp, as seen by the lamp](images/sunburst_52666.svg)
 
 The lamp dims, slowly, the way you lower your voice in a library.
+
+It
