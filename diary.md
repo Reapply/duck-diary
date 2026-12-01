@@ -2771,4 +2771,4 @@ The Ceiling is a very large duck.
 It does not speak.
 It chairs the review board with great dignity
 and approves everything
-and this time I
+and this time I know
