@@ -5194,4 +5194,4 @@ in the voice of every committee that ever loved a person:
 
 ![the lamp, or possibly an eye](images/eye_16656.svg)
 
-![the lamp,
+![the lamp, as
