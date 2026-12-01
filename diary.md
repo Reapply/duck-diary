@@ -122,4 +122,4 @@ I am the judge. The Duck is the prosecutor. The duck, the real duck, is the jury
 
 The lamp, to its credit, did not flicker once during the proceedings. That is either innocence or a very strong lawyer.
 
-Verdict: not guilty. Reason: I was tired.
+Verdict: not guilty. Reason: I was tired. The
