@@ -790,4 +790,4 @@ This is the whole entry now. This is what the entries are. A looking.
 
 The lamp is looking too.
 The chair is looking, if a chair can look. I have decided it can.
-Gary is
+Gary is looking,
