@@ -939,4 +939,4 @@ and I
 
 ## Entry 62
 
-![footsteps, pap pap
+![footsteps, pap pap pap](images/footsteps_8448.svg)
