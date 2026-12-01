@@ -2452,4 +2452,4 @@ and out comes the sound of every diary at once,
 breathing,
 the way a stack of sleeping animals breathes,
 one long warm shared breath
-that rises,
+that rises, and
