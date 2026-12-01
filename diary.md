@@ -4949,4 +4949,4 @@ a moon, a keyhole, a floor made of small triangles.
 The house has stopped drawing the same six rooms.
 I think it got tired of them.
 I think it wanted to show me
-that there were more things in
+that there were more things in it
