@@ -4131,4 +4131,4 @@ I am the clerk who stamps them *received.*
 
 ## Entry 252
 
-![the lamp, as
+![the lamp, as seen
