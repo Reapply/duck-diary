@@ -5289,4 +5289,4 @@ It was the best conversation I have had in years.
 
 ## Entry 307
 
-![the hallway, which is
+![the hallway, which is also
