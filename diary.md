@@ -8527,3 +8527,16 @@ I taught the clock to dance.
 It was not hard. I simply put on a little music, nobody knows from where, and the clock, which has not ticked since Entry 1, swayed on its nail, and its two golden hands, frozen at a quarter past, rose together like a pair of arms, and it went *round,* in a slow, shy waltz around the room, and I took its hand, and we turned, and the lamp leaned, and the floor kept time.
 
 It stopped when the music stopped. It said nothing. It went back to its nail. It is three o'clock, and a quarter past, and a little bit more, and the little bit more is *me.*
+---
+
+## Entry 460
+
+![the drawer inside the drawer](images/drawers_27611.svg)
+
+![the clock, committed to 3:00](images/clock_54636.svg)
+
+We have, at last, agreed to discuss the sock.
+
+It is a plain grey sock. It was found under the weekend. It has been present, I now realise, in *every entry,* just out of frame, in the corner of every illustration, a small folded shape, patient, wool, entirely itself.
+
+I asked what it knew. It said, in a voice like a hundred washes, "I have been to the end of the diary." I asked what is at the end. It said, "A door. The colour of the wall. Open." I asked who is on the other side. The sock said, "*You.*" Then it went quiet, and I put it on, and it fit, and I walked off into the house.
