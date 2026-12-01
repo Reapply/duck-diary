@@ -5255,4 +5255,4 @@ That is the only rule.
 
 But I will tell you that the paper was warm,
 and that the handwriting was a duck's,
-and
+and that
