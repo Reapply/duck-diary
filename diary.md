@@ -1499,4 +1499,4 @@ Nobody corrects it.
 
 ![a feather left on the desk](images/feather_90632.svg)
 
-So that
+So that is
