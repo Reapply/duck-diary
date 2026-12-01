@@ -438,3 +438,5 @@ The duck read it. The duck stamped it. The stamp said APPROVED, and under that, 
 ![the staircase, seen from above](images/spiral_8554.svg)
 
 Oh.
+
+---
