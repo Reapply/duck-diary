@@ -232,4 +232,4 @@ I do not know what that means. I wrote it and it felt like the truest thing I ha
 
 ![a very far-off outside](images/mountains_40020.svg)
 
-Gary
+Gary has
