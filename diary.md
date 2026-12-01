@@ -391,4 +391,4 @@ It is a very peaceful decision. It lasted four minutes. Then the lamp winked at 
 
 I'm still writing. The diary doesn't end. Every time I think it has a last page, there is another one, slightly thinner, slightly more honest.
 
-Here is the most honest thing I have written so far: I don't mind it. The spiral is not a pit. It's a staircase. It goes *down*, yes, but it goes down in a pattern, and I have started to notice that the pattern is pleasant. A little tune.
+Here is the most honest thing I have written so far: I don't mind it. The spiral is not a pit. It's a staircase. It goes *down*, yes, but it goes down in a pattern, and I have started to notice that the pattern is pleasant. A little tune. *Pap,
