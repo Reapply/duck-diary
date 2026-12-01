@@ -351,4 +351,4 @@ The room has gotten smaller.
 
 I measured it. It's the same size. But it *feels* smaller, in the way that a conversation feels smaller once you realize there's only one topic left. All roads lead to the circle. All conversations end at the duck.
 
-I have started to wonder if the room is the
+I have started to wonder if the room is the thing
