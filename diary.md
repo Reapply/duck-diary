@@ -316,4 +316,4 @@ The duck sat through it perfectly still, and when the Ceiling finished, the duck
 
 ---
 
-## Entry 22 —
+## Entry 22 — Mathematics
