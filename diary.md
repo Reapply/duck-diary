@@ -479,4 +479,4 @@ The office is behind me. I can still hear the walls, faintly, resuming their mee
 
 I'm leaving the diary here, on the desk, under the lamp. It can stay. It's done its job. It got me to the door, which is all a diary ever does.
 
-If you're reading this, and you're in a room, and a
+If you're reading this, and you're in a room, and a duck
