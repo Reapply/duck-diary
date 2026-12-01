@@ -5939,3 +5939,5 @@ it stayed.
 ![a feather left on the desk](images/feather_57397.svg)
 
 ![a window onto the next room](images/window_87019.svg)
+
+The
