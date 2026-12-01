@@ -2021,4 +2021,4 @@ I finish the sentence.
 "Can I help you," I say,
 "find the door?"
 
-The small one looks
+The small one looks relieved.
