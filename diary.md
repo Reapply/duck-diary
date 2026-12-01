@@ -2875,4 +2875,4 @@ I take out the last cracker.
 
 I hold it out.
 
-And it
+And it is
