@@ -4109,4 +4109,4 @@ But a room is also the light in it,
 and the shape on the wall,
 and the little warm drawing
 somebody leaves on the desk for you
-so you know
+so you know you
