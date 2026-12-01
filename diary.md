@@ -4034,4 +4034,4 @@ It says:
 
 ![the pen, which is a very small bird](images/penbird_19397.svg)
 
-A duck walked into
+A duck walked into my
