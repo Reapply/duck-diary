@@ -8867,3 +8867,16 @@ The man in the chair is the lamp.
 I have been watching him for six entries. He sits at the desk and he leans, very slightly, toward whoever is in the room, and the whole room gets a little warmer. He does not speak. He does not need to. He simply *is on,* in the soft gold way a lamp is on, and everyone in the house, small and yellow and silent, drifts toward him.
 
 I have understood it. The lamp was never a lamp. It was a *job,* and he held it, and now I hold it, and one day, soon, somebody walking in, nervous, in the dark, will look up and see me, and lean, and be warm.
+---
+
+## Entry 488
+
+![a ladder, going somewhere](images/ladder_73643.svg)
+
+![a very far-off outside](images/mountains_94416.svg)
+
+There is a duck in the pocket of the duck.
+
+I noticed it as the first duck bent to peck at a crumb. A small, round, bright shape in its coat, folded in like a letter, perfectly calm, wearing a tiny scarf. I asked who it was. The first duck said, "My landlord." I asked who owns *that* duck. The small one said, "Its mother."
+
+I have since found out that every duck in the house has a duck in its pocket, and every pocket-duck has a duck in *its* pocket, and so on, a long gentle chain of ducks tucked inside ducks, going all the way back, to a single warm, round, golden egg, in a drawer, in a room, in a house, in a morning, in a hand, mine.
