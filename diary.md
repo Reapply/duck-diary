@@ -3006,3 +3006,4 @@ warm.
 the
 chair
 is
+warm.
