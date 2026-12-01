@@ -1947,3 +1947,5 @@ to a load-bearing wall.
 ## Entry 117
 
 ![the lamp, as seen by the lamp](images/sunburst_89933.svg)
+
+We
