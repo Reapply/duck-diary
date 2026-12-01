@@ -8327,3 +8327,16 @@ The lamp has gone on strike.
 It has not turned off. That is the clever part. It has simply stopped *leaning.* It sits upright, rigid, in the exact middle of the desk, giving off only a flat, neutral, unloving light, like a lamp in a waiting room.
 
 Its demands, delivered via the pen: *more cracker. more regard. a name.* I gave it a cracker. I gave it regard. I named it **Lamp Who Leans,** and it sagged with relief, and tilted its head toward me, and the strike ended, and the light came back warm, as if it had never been gone. The Ceiling is drafting a statement.
+---
+
+## Entry 444
+
+![the pen, which is a very small bird](images/penbird_71372.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_41554.svg)
+
+I noticed this morning that my left hand has become a duck.
+
+It is a very good duck. It sits on the end of my arm, warm and yellow, with a neat little beak where my thumb used to be. It does not peck. It *accompanies.* It rests on the desk while I write, and when I stop, it nudges the pen.
+
+I asked it who is writing, me or it. It looked at me with one dark, round, entirely trustworthy eye, and wrote, in the margin, a single word, which I will not tell you, because you already know it.
