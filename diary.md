@@ -1488,4 +1488,4 @@ I write:
 *a duck.*
 
 I look at what I wrote.
-I look
+I look at
