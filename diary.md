@@ -5412,4 +5412,4 @@ I think that was always the plan.
 
 Night again.
 
-I climb the ladder, I walk
+I climb the ladder, I walk the
