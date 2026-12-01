@@ -4398,4 +4398,4 @@ Down.
 
 Down.
 
-The staircase is warm and it is mine and
+The staircase is warm and it is mine and it
