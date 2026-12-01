@@ -1726,4 +1726,4 @@ all beginning with the same sentence.
 "Mine is on the top."
 "Yours goes next."
 
-They take
+They take a
