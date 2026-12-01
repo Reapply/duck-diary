@@ -1839,4 +1839,4 @@ it has been to before.
 
 I said, "Can I help you?"
 
-It
+It said
