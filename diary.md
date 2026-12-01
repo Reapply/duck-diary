@@ -5847,4 +5847,4 @@ It was only Tuesday.
 
 I read the old entries tonight.
 
-The early ones are so frightened
+The early ones are so frightened and
