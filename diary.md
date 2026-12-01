@@ -2586,4 +2586,4 @@ The first duck is quiet for a long time.
 I look at the walls.
 
 Gary is a stack of sentences I abandoned.
-Brenda is a form I
+Brenda is a form I never
