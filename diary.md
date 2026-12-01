@@ -6000,4 +6000,4 @@ It says, in her very upright hand:
 *Nobody is in trouble.*
 
 *(Please disregard the earlier paperwork.)*
-*(It was only ever
+*(It was only ever fear,
