@@ -1504,4 +1504,4 @@ So that is how it works.
 Whoever is in the room is the duck.
 Whoever walks in is the one who is in the room.
 The door is the color of the wall
-because it is the
+because it is the wall
