@@ -156,4 +156,4 @@ I said good morning to the floor. I said good morning to the ceiling, who ignore
 
 I can hear them.
 
-Not words. Just the *shape* of words.
+Not words. Just the *shape* of words. A
