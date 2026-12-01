@@ -5800,4 +5800,4 @@ It is where you get found.
 
 It is where the lamp can reach you from every side,
 where the walls can hold you up evenly,
-where
+where a
