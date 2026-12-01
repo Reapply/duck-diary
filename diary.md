@@ -1658,4 +1658,4 @@ They look at the form.
 
 "That's not very reassuring."
 
-"It is the most reassuring thing the office
+"It is the most reassuring thing the office has."
