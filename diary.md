@@ -4550,4 +4550,4 @@ Nobody has ever lived either of them.
 
 ![a ladder, going somewhere](images/ladder_15222.svg)
 
-![a very official
+![a very official duck](images/bathduck_69351.svg)
