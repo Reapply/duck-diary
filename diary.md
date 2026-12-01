@@ -4107,4 +4107,4 @@ I used to think the words were the room.
 
 But a room is also the light in it,
 and the shape on the wall,
-and the
+and the little
