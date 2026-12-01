@@ -2713,4 +2713,4 @@ It involves a ledger, a rainstorm, and a clerk
 who was very, very sorry.
 
 I write none of it down.
-Some things you
+Some things you only
