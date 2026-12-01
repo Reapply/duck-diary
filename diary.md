@@ -1233,4 +1233,4 @@ I have understood the footsteps.
 
 They are not coming toward me.
 They are the sound of me
-walking toward the front of the
+walking toward the front of the book,
