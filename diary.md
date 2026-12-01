@@ -4708,4 +4708,4 @@ I got to a number.
 The number was a duck.
 
 I put it down.
-I have a
+I have a rule
