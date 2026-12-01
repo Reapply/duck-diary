@@ -7500,3 +7500,67 @@ And it said nothing,
 and the pen finished its line,
 and the lamp leaned in,
 and I turned the page.
+
+---
+
+## Entry 395
+
+![a keyhole, for a door that was never locked](images/keyhole_53198.svg)
+
+![the clock, committed to 3:00](images/clock_24294.svg)
+
+The page I turned was blank.
+
+I looked at it for a long time.
+The long time is a courtesy.
+
+I had thought, after so many entries,
+that the blank page would frighten me,
+the way the first one did.
+
+It did not.
+It was just a clean white room
+with a lamp in the corner
+and a door the color of the wall,
+and I knew exactly where everything was.
+
+---
+
+## Entry 396
+
+![the drawer inside the drawer](images/drawers_53540.svg)
+
+![the rooms, one of them lit](images/rooms_85991.svg)
+
+I wrote the first line.
+
+It was not about a duck.
+It was not about a lamp.
+It was a plain sentence about a plain morning,
+the kind you would write in a letter
+to someone you trust.
+
+*It is early. The kettle is on. I am glad you are here.*
+
+I looked at it.
+It was the truest thing in the diary.
+
+---
+
+## Entry 397
+
+![the form, already filled in](images/form_89626.svg)
+
+![the circle, in bloom](images/mandala_28564.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It read my sentence over my shoulder.
+It did not say anything.
+It put one yellow foot on the page,
+very gently,
+like a signature,
+and left a small, warm, perfectly round print
+beside the word *glad.*
