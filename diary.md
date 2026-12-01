@@ -569,4 +569,4 @@ It's blinking back.
 
 ![the form, already filled in](images/form_55694.svg)
 
-*It says: "We are glad you came back. We
+*It says: "We are glad you came back. We were
