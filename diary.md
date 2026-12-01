@@ -4252,4 +4252,4 @@ and I have never once thanked it correctly.
 
 Thank you.
 
-Thank you
+Thank you for
