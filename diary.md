@@ -2834,4 +2834,4 @@ I have a pocket.
 
 I walk to the door.
 It is the color of the wall.
-I can see
+I can see it
