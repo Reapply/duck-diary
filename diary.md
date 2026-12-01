@@ -1282,4 +1282,4 @@ dark.
 
 and in the dark, a small sound,
 a sound like a cracker being set down
-very
+very gently
