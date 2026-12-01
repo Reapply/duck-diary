@@ -3773,4 +3773,4 @@ It was always going to be you.
 ![the staircase](images/spiral_8702.svg)
 
 I show you the staircase.
-I do not say
+I do not say it
