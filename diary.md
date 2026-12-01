@@ -2679,3 +2679,5 @@ and then a voice like a thousand pages turning:
 "Put a factory in the corner if you want," I say.
 
 "A *small* one?" says Gary.
+
+"A
