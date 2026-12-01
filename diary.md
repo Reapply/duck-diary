@@ -8220,3 +8220,14 @@ I counted the ducks again. I got every number. I got twelve, and seven, and one,
 From the corner there is one duck. From the lamp, there are none, only a warm yellow absence shaped like company. From the Ceiling, there are millions, a flock stretching out over every roof where a lamp is lit.
 
 So I have stopped counting. I will simply say: *there is exactly the right number of ducks,* and the room will agree, and the number will be a duck.
+---
+
+## Entry 435
+
+![a feather left on the desk](images/feather_84258.svg)
+
+I spent the night reorganising the drawers.
+
+I sorted by size. Then by warmth. Then by what the object would say if it could talk (the key: *I fit nothing and I am fine*; the feather: *I was given*; the stamp: *received*). Then I gave up and put everything in a pile in the middle of the floor, and the pile was, immediately and obviously, more correct.
+
+Brenda said it was the best filing system she had ever seen. She has never said anything like that. She then denied it, but the filing is still there, and it is a pile, and it is warm.
