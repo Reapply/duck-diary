@@ -489,4 +489,4 @@ Goodbye, office.
 
 Goodbye, Gary. (Get a hobby. Hold up a different ceiling.)
 
-Goodbye, Brenda. (I know
+Goodbye, Brenda. (I know about
