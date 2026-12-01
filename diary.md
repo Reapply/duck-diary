@@ -5282,4 +5282,4 @@ like two people on opposite platforms.
 
 I waved.
 He waved.
-Neither of us said
+Neither of us said a
