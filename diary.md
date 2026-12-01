@@ -6,7 +6,7 @@
 
 ## Entry 1 — The Duck
 
-![a duck, as best the pen could manage](images/duck_8464.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_73697.svg)
 
 A duck walked into my room today.
 
@@ -24,7 +24,7 @@ I have given it a cracker. I do not know what the policy is.
 
 ## Entry 2 — Still the Duck
 
-![the cracker, not imaginary](images/cracker_43243.svg)
+![the clock, relaxing](images/melting_clock_51258.svg)
 
 It is still here.
 
@@ -38,7 +38,7 @@ I have written the duck's name on a card and put the card on the desk. The card 
 
 ## Entry 3 — The Form
 
-![a duck, as best the pen could manage](images/duck_1731.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_23498.svg)
 
 There is no form. I looked for the form. I opened every drawer. One drawer contained a smaller drawer. The smaller drawer contained a note that said *this is the form*, and nothing else.
 
@@ -50,7 +50,7 @@ Anyway the duck ate the note. So that's that. The form has been processed.
 
 ## Entry 4 — On Tuesdays
 
-![the pen, which is a very small bird](images/penbird_16298.svg)
+![crackers, raining](images/falling_crackers_38551.svg)
 
 I would like it on record that it is Tuesday.
 
@@ -64,7 +64,7 @@ I am declaring Tuesday illegal. Effective immediately. Nobody has objected, but 
 
 ## Entry 5 — The Cracker Situation
 
-![a duck, as best the pen could manage](images/duck_9778.svg)
+![a tree that grows cracker leaves](images/fractal_tree_57347.svg)
 
 The cracker is gone.
 
@@ -80,7 +80,7 @@ I am leaning toward three. I feel like an idiot, and the duck feels sorry for me
 
 ## Entry 6 — A Dream
 
-![the cracker, not imaginary](images/cracker_67732.svg)
+![a spirograph the house made in its sleep](images/spirograph_14027.svg)
 
 I slept, I think. I'm not certain. In the dream I was in this exact office, but the walls were all duck. Not *covered* in duck. *Made* of duck. The Ceiling was a very large duck. It did not speak. It chaired the review board with great dignity and approved all of my previous decisions, which is how I knew it was a dream.
 
@@ -94,7 +94,7 @@ It stayed. It stayed in a way that I can only describe as *tenured.*
 
 ## Entry 7 — Brenda Speaks
 
-![a duck, as best the pen could manage](images/duck_4570.svg)
+![the afternoon, in pieces](images/shards_29839.svg)
 
 Brenda has spoken. It is the first time since Entry 2.
 
@@ -112,7 +112,7 @@ I looked around the office. I looked at the desk and the lamp and the chair that
 
 ## Entry 8 — The Lamp
 
-![the cracker, not imaginary](images/cracker_38490.svg)
+![a pattern that hums](images/moire_21049.svg)
 
 I have put the lamp on trial.
 
@@ -128,7 +128,7 @@ Verdict: not guilty. Reason: I was tired. The lamp has been released with no apo
 
 ## Entry 9 — Where Did the Day Go
 
-![the pen, which is a very small bird](images/penbird_42899.svg)
+![the house, buffering](images/glitch_50735.svg)
 
 I looked at the clock. It said 3:00. I looked away. I looked back. It said 3:00.
 
@@ -140,7 +140,7 @@ The duck, in the corner, did not look at the clock. It has never looked at the c
 
 ## Entry 10 — I Have Begun Talking to Things
 
-![a duck, as best the pen could manage](images/duck_7838.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_30128.svg)
 
 I would like to clarify that I talk to things *deliberately.* This is a professional practice. This is not a symptom of anything. A desk that is addressed politely behaves better. I have noticed this. It is not scientific, it is *observed.*
 
@@ -152,7 +152,7 @@ I said good morning to the floor. I said good morning to the ceiling, who ignore
 
 ## Entry 11 — The Walls Are Having a Meeting
 
-![the cracker, not imaginary](images/cracker_64876.svg)
+![everything is looking, kindly](images/eyes_everywhere_22636.svg)
 
 I can hear them.
 
@@ -168,7 +168,7 @@ The duck stood next to me, with its head tilted, and listened to the wall too. I
 
 ## Entry 12 — Further Down
 
-![a duck, as best the pen could manage](images/duck_5478.svg)
+![the circle, wobbling with joy](images/wobble_rings_88211.svg)
 
 I have noticed that I am writing a lot.
 
@@ -184,7 +184,7 @@ The duck looked at the pen. The duck looked at me. The duck did not say no.
 
 ## Entry 13 — A Brief Lucid Moment
 
-![a duck, as best the pen could manage](images/duck_4888.svg)
+![the house, talking all at once](images/word_storm_80549.svg)
 
 I want to write down a normal thought, while I still can.
 
@@ -200,7 +200,7 @@ There. That's out of my system. Anyway, the lamp is staring at me.
 
 ## Entry 14 — The Duck Has Moved
 
-![a very official duck](images/bathduck_47528.svg)
+![the floor, in a mood](images/mosaic_20033.svg)
 
 It has moved to the middle of the room.
 
@@ -214,7 +214,7 @@ The duck is sitting in the exact center of the floor. The floor, I notice, has a
 
 ## Entry 15 — The Circle
 
-![the pen, which is a very small bird](images/penbird_12844.svg)
+![all the lamps at once](images/lamp_swarm_16860.svg)
 
 I have been staring at the circle for most of the day.
 
@@ -230,7 +230,7 @@ I do not know what that means. I wrote it and it felt like the truest thing I ha
 
 ## Entry 16 — Gary's Testimony
 
-![a very far-off outside](images/mountains_40020.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_71035.svg)
 
 Gary has asked to make a statement.
 
@@ -248,7 +248,7 @@ This is the most compelling thing Gary has ever said, and I have decided not to 
 
 ## Entry 17 — The Ceiling Breaks Its Silence
 
-![the pen, which is a very small bird](images/penbird_91914.svg)
+![the wind, written down](images/flowfield_79256.svg)
 
 The Ceiling spoke.
 
@@ -260,7 +260,7 @@ The duck did not react. It had heard the word before. I could tell. It had the e
 
 ## Entry 18 — I Tried to Leave
 
-![a duck, as best the pen could manage](images/duck_39933.svg)
+![a pattern that hums](images/moire_10188.svg)
 
 I want to log this accurately.
 
@@ -276,7 +276,7 @@ I went back to the desk. The duck had moved the chair out for me. I sat down. We
 
 ## Entry 19 — What the Duck Knows
 
-![a very official duck](images/bathduck_39267.svg)
+![the house, talking all at once](images/word_storm_22649.svg)
 
 I have decided to ask the duck directly.
 
@@ -292,7 +292,7 @@ I think the answer is either "everything" or "nothing," and I think the duck's g
 
 ## Entry 20 — The Spiral
 
-![the circle on the floor](images/circle_1670.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_91250.svg)
 
 I am aware that the entries have been getting stranger.
 
@@ -306,7 +306,7 @@ Gary says this is "a coping mechanism." Gary does not get to use the phrase *cop
 
 ## Entry 21 — The Ceiling Has Opinions
 
-![the pen, which is a very small bird](images/penbird_15538.svg)
+![everything is looking, kindly](images/eyes_everywhere_51712.svg)
 
 Now that it has spoken once, the Ceiling will not stop.
 
@@ -318,7 +318,7 @@ The duck sat through it perfectly still, and when the Ceiling finished, the duck
 
 ## Entry 22 — Mathematics
 
-![a very official duck](images/bathduck_62927.svg)
+![the afternoon, in pieces](images/shards_95280.svg)
 
 I tried to count the entries again, and I got to a number, and then the number changed.
 
@@ -330,7 +330,7 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 ## Entry 23 — A Letter to the Concept of Tuesday
 
-![the pen, which is a very small bird](images/penbird_87190.svg)
+![the house, buffering](images/glitch_68924.svg)
 
 *Dear Tuesday,*
 
@@ -345,7 +345,7 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 ## Entry 24 — Smaller
 
-![the cracker, not imaginary](images/cracker_10402.svg)
+![the clock, relaxing](images/melting_clock_96869.svg)
 
 The room has gotten smaller.
 
@@ -357,7 +357,7 @@ I have started to wonder if the room is the thing getting smaller, or if *I* am 
 
 ## Entry 25 — The Duck Blinked
 
-![a duck, as best the pen could manage](images/duck_74499.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_73030.svg)
 
 I want it noted that the duck blinked.
 
@@ -375,7 +375,7 @@ Ducks cannot smile. It has a beak. It's physically not possible. And yet.
 
 ## Entry 26 — I Have Made a Decision
 
-![the cracker, not imaginary](images/cracker_60259.svg)
+![crackers, raining](images/falling_crackers_82181.svg)
 
 I am going to stop trying to understand it.
 
@@ -387,7 +387,7 @@ It is a very peaceful decision. It lasted four minutes. Then the lamp winked at 
 
 ## Entry 27 — Even Further Down
 
-![a duck, as best the pen could manage](images/duck_21314.svg)
+![a tree that grows cracker leaves](images/fractal_tree_64424.svg)
 
 I'm still writing. The diary doesn't end. Every time I think it has a last page, there is another one, slightly thinner, slightly more honest.
 
@@ -401,7 +401,7 @@ Everything is calm. It is, I realize, the calm you hear right before somebody sa
 
 ## Entry 28 — The Form
 
-![a feather left on the desk](images/feather_65341.svg)
+![the wind, written down](images/flowfield_80372.svg)
 
 Somebody said "so, about the form."
 
@@ -419,7 +419,7 @@ I have no response to that. I have been staring at the page for an hour. The ink
 
 ## Entry 29 — The Filing
 
-![a very official duck](images/bathduck_16022.svg)
+![the circle, wobbling with joy](images/wobble_rings_15055.svg)
 
 The duck has handed me the form.
 
@@ -435,7 +435,7 @@ The duck read it. The duck stamped it. The stamp said APPROVED, and under that, 
 
 ## Entry 30 — Oh
 
-![the staircase, seen from above](images/spiral_8554.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_60886.svg)
 
 Oh.
 
@@ -443,7 +443,7 @@ Oh.
 
 ## Entry 31 — The Door
 
-![a duck, as best the pen could manage](images/duck_58656.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_89404.svg)
 
 There is a door.
 
@@ -457,7 +457,7 @@ I put my hand on the handle. It was warm, the way a hand is warm. The duck stood
 
 ## Entry 32 — Outside
 
-![a very official duck](images/bathduck_59095.svg)
+![the floor, in a mood](images/mosaic_36872.svg)
 
 It's very bright.
 
@@ -473,7 +473,7 @@ I don't know. I'm not going to figure it out. I'm putting it down with the lamp 
 
 ## Entry 33 — Last Entry (Probably)
 
-![a duck, as best the pen could manage](images/duck_40816.svg)
+![all the lamps at once](images/lamp_swarm_22671.svg)
 
 The office is behind me. I can still hear the walls, faintly, resuming their meeting. Gary is making a point. Brenda is denying something. The Ceiling is sighing at the next person, whoever that is, I hope they have a duck.
 
@@ -507,7 +507,7 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 ## Entry 34 — Correction
 
-![a door the color of the wall](images/door_8205.svg)
+![a spirograph the house made in its sleep](images/spirograph_53289.svg)
 
 I would like to retract Entry 33.
 
@@ -523,7 +523,7 @@ The diary was on the desk where I left it. It had more pages. I did not write th
 
 ## Entry 35 — The Outside Is Also a Room
 
-![the rooms, one of them lit](images/rooms_48076.svg)
+![crackers, raining](images/falling_crackers_63690.svg)
 
 I have worked it out and I wish I hadn't.
 
@@ -539,7 +539,7 @@ I don't know what that means and I understood it completely.
 
 ## Entry 36 — The Duck Is Not Surprised
 
-![the cracker, not imaginary](images/cracker_50439.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_51768.svg)
 
 I asked the duck, "Did you know?"
 
@@ -553,7 +553,7 @@ I looked at the footnotes. There are footnotes on the footnotes. I got four leve
 
 ## Entry 37 — Counting Again
 
-![the cracker, not imaginary](images/cracker_12809.svg)
+![the house, buffering](images/glitch_39321.svg)
 
 I tried the entries again. The number is **37.** I wrote it down. I looked away. I looked back. It said **38.**
 
@@ -567,7 +567,7 @@ It's blinking back.
 
 ## Entry 38 — [the page was already written]
 
-![the form, already filled in](images/form_55694.svg)
+![all the lamps at once](images/lamp_swarm_37055.svg)
 
 *It says: "We are glad you came back. We were running out of Tuesdays."*
 
@@ -579,7 +579,7 @@ I think the diary has started writing me. I think that's allowed. I think it's p
 
 ## Entry 39 — Gary Breaks
 
-![a stamp of some kind of approval](images/stamp_67585.svg)
+![the wind, written down](images/flowfield_90574.svg)
 
 Gary has broken character. I did not know he had one.
 
@@ -595,7 +595,7 @@ Brenda said, "I'm not listening." She was.
 
 ## Entry 40 — Everyone Is Tired
 
-![the pen, which is a very small bird](images/penbird_67289.svg)
+![the floor, in a mood](images/mosaic_24209.svg)
 
 I went around the room and asked everyone how they were doing. This is not something I have done before and I do not recommend it.
 
@@ -610,7 +610,7 @@ The real duck is fine. The real duck has never once been anything but fine. I am
 
 ## Entry 41 — The Circle Widens
 
-![a duck, as best the pen could manage](images/duck_62554.svg)
+![the clock, relaxing](images/melting_clock_89049.svg)
 
 The circle on the floor is bigger.
 
@@ -624,7 +624,7 @@ I did not step in. I wrote down that I did not step in. I am going to keep writi
 
 ## Entry 42 — Spiraling Is Just Very Patient Walking
 
-![a duck, as best the pen could manage](images/duck_39434.svg)
+![a tree that grows cracker leaves](images/fractal_tree_94378.svg)
 
 I have decided something about the spiral.
 
@@ -636,7 +636,7 @@ Each lap I leave something behind. Lap one I left my certainty. Lap two I left m
 
 ## Entry 43 — The Word
 
-![the cracker, not imaginary](images/cracker_69630.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_12969.svg)
 
 The word is *chair.* I got it back. It cost me my middle name.
 
@@ -646,7 +646,7 @@ I do not remember my middle name. It was on the form. The duck has it. The duck 
 
 ## Entry 44 — I Hear the Meeting Again
 
-![a door the color of the wall](images/door_5228.svg)
+![everything is looking, kindly](images/eyes_everywhere_91752.svg)
 
 The walls are meeting. But now I can make out what they're saying.
 
@@ -658,7 +658,7 @@ It is the most beautiful sound I've ever heard and I am putting my fingers in my
 
 ## Entry 45 — Smaller Still
 
-![the pen, which is a very small bird](images/penbird_60397.svg)
+![the afternoon, in pieces](images/shards_62634.svg)
 
 I fit in the drawer now.
 
@@ -672,7 +672,7 @@ It said, "Almost."
 
 ## Entry 46 — Almost What
 
-![a feather left on the desk](images/feather_54512.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_59395.svg)
 
 I asked, "Almost what?"
 
@@ -688,7 +688,7 @@ I have started to cry laughing, or laugh crying, and I cannot tell which is whic
 
 ## Entry 47 — A Short One
 
-![the circle on the floor](images/circle_8338.svg)
+![a spirograph the house made in its sleep](images/spirograph_54728.svg)
 
 I'm still here.
 
@@ -696,7 +696,7 @@ I'm still here.
 
 ## Entry 48 — Another
 
-![the lamp, as seen by the lamp](images/sunburst_11371.svg)
+![the circle, wobbling with joy](images/wobble_rings_90068.svg)
 
 I'm still here.
 
@@ -704,7 +704,7 @@ I'm still here.
 
 ## Entry 49 — The Handwriting
 
-![the lamp, leaning in](images/lamp_7399.svg)
+![the house, talking all at once](images/word_storm_15777.svg)
 
 The handwriting is getting smaller.
 
@@ -712,7 +712,7 @@ The handwriting is getting smaller.
 
 ## Entry 50 — and smaller
 
-![a very official duck](images/bathduck_74027.svg)
+![a pattern that hums](images/moire_79655.svg)
 
 this is the handwriting now. i am being very careful with it. the page is large and i am a small thing walking across it, one word at a time, the way the duck crosses the floor. pap. pap. the pen is heavier than it was.
 
@@ -6298,7 +6298,8 @@ is how everything true has always been said.
 
 ## Entry 347
 
-![the lamp, as seen by the lamp](images/waves_85111.svg)
+![the lamp, as seen by the lamp](images/waves_85111.svg
+)
 
 ![the cracker, not imaginary](images/maze_64083.svg)
 
