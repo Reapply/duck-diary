@@ -6040,4 +6040,4 @@ The door was open.
 It was always open.
 But there is a particular pleasure in looking through a keyhole
 at a place you could simply walk into,
-the way there is
+the way there is pleasure
