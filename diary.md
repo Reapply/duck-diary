@@ -5049,3 +5049,5 @@ the way you do when you have finally been understood.
 ![the hallway, which is also you](images/maze_98961.svg)
 
 ![a very far-off outside](images/mountains_32105.svg)
+
+![the
