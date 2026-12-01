@@ -4578,3 +4578,5 @@ that a room is only a thing a creature has been kind to for long enough.
 The circle receives it.
 
 The circle was always going to.
+
+---
