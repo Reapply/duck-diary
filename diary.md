@@ -7933,3 +7933,26 @@ It did it in my voice, which was upsetting, and then in a duck's voice, which wa
 It read every entry. It read them out of order. It read the Tuesday I forgot, and the lamp I put on trial, and a page I swear I never wrote that said only: *he is going to be fine.*
 
 When it finished it closed itself, gently, on my finger, the way you close a book on a bookmark you plan to return to. I am the bookmark. I am being returned to. It is the most wanted I have ever been.
+---
+
+## Entry 414
+
+![the floor, thinking](images/waves_74253.svg)
+
+![a stamp of some kind of approval](images/stamp_57559.svg)
+
+The Committee of Everything has concluded its inquiry. Its findings, in full:
+
+1. The duck is fine.
+
+2. The lamp is fine.
+
+3. The walls are fine and are, in fact, you.
+
+4. Tuesday is fine and was only ever a seat.
+
+5. The door was always the colour of the wall because it was never hiding.
+
+6. Somebody is going to walk in. Put out a cracker.
+
+The Committee thanks you for your patience, adjourns without a vote, and dissolves into eleven ducks, one of whom is extra, and none of whom, I now realise, was ever counting.
