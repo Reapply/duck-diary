@@ -3602,4 +3602,4 @@ He has turned around.
 
 I do not know what that means.
 I think it means someone has walked in.
-I think it means it is my turn to be the
+I think it means it is my turn to be the one
