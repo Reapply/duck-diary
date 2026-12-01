@@ -5448,4 +5448,4 @@ Not mine. Not the walls'.
 The ones left by people who walked in.
 They are very small.
 A word. A line. Once, a single drawn duck
-with
+with a
