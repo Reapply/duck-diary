@@ -8723,3 +8723,16 @@ BRENDA HAS UNFILED HERSELF.
 She stepped out of the wall at noon, a tall, upright, entirely paper woman, in a long grey cardigan made of ledgers. She said, "I have been in the wall for four hundred and seventy entries. I would like to see the lamp." She walked across the room, trailing small forms, and stood beside it, and the lamp leaned, and she leaned, and for a minute they were both leaning in the same direction.
 
 She said, "It is lovely." She has never said anything was lovely. She went back into the wall. She denied it. There is a paper footprint on the carpet, and it is lovely, and nobody has the heart to file it.
+---
+
+## Entry 476
+
+![the floor, in tiles](images/tiles_43966.svg)
+
+![rain, indoors](images/rain_86492.svg)
+
+A colour I have never seen appeared in the corner. It is somewhere between lamp and duck and Tuesday. It is not on any chart. It hums.
+
+It was followed by another, and another, until the whole room was a slow, shifting, impossible weather of colours, none of which had names, all of which had *moods.* A colour that felt like being forgiven. A colour that felt like a hand on your shoulder. A colour that felt exactly like the word *home* said by someone who means it.
+
+I stood in it for an hour. When it passed, the room was the usual colours again, and I was a little different, and the duck in the corner was a *brand new yellow,* and it knew it, and it did not say a word.
