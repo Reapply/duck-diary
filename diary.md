@@ -1773,4 +1773,4 @@ when it has finished its work:
 
 nothing.
 
-The most important thing a duck
+The most important thing a duck can
