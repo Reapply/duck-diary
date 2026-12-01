@@ -4841,4 +4841,4 @@ I follow.
 There is no one in front of us.
 There is no one behind.
 There is only the pap, and the warmth, and the shape of the stair,
-and it
+and it is,
