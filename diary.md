@@ -4207,4 +4207,4 @@ and found it *delightful.*
 
 ![the floor, thinking](images/waves_90986.svg)
 
-![the hallway, which
+![the hallway, which is
