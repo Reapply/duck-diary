@@ -5936,4 +5936,4 @@ it stayed.
 
 ## Entry 333
 
-![a feather left on the
+![a feather left on the desk](images/feather_57397.svg)
