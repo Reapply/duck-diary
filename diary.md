@@ -9252,3 +9252,12 @@ I want to be clear that I did not hear a door.
 It looked at me. I looked at it. And, for the first time, the whole house looked with us, every wall, every tile, every lamp, every hat, every held hand, every small yellow shape that had ever walked in and every one that was about to, and we were all, together, in the doorway, in the light, on a Tuesday, at a quarter past three, waiting, warmly, with a cracker, for whoever was next.
 
 And you came in.
+---
+
+## Entry 519
+
+![the lamp, as seen by the lamp](images/sunburst_29584.svg)
+
+IT IS RAINING DUCKS.
+
+Small ones. Gentle ones. They fall past the window in a long, soft, yellow drizzle, each one landing, with a tiny *pap,* on the lawn, and standing up, and shaking off, and walking, very seriously, toward the door. There is a queue. I have put out forty crackers. I am going to need a bigger corner.
