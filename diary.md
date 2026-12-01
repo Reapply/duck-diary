@@ -28,4 +28,4 @@ I have given it a cracker. I do not know what the policy is.
 
 It is still here.
 
-It has chosen the corner by the filing cabinet. Brenda, who lives in the wall behind the filing cabinet, has gone very quiet. Brenda is never
+It has chosen the corner by the filing cabinet. Brenda, who lives in the wall behind the filing cabinet, has gone very quiet. Brenda is never quiet.
