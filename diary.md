@@ -4475,3 +4475,5 @@ is simply a very well-loved room.
 ---
 
 ## Entry 268
+
+![rain,
