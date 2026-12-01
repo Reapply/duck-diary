@@ -6107,4 +6107,4 @@ like it is smiling.
 
 ## Entry 340
 
-![the circle,
+![the circle, in
