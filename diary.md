@@ -5657,4 +5657,4 @@ since long before the first page.
 
 ## Entry 322
 
-![an inkblot Gary would
+![an inkblot Gary would call
