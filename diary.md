@@ -4870,3 +4870,5 @@ the way a story finds the person who needs it.
 ## Entry 288
 
 ![a stamp of some kind of approval](images/stamp_83751.svg)
+
+![the
