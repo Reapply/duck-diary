@@ -445,4 +445,4 @@ Oh.
 
 ![a duck, as best the pen could manage](images/duck_58656.svg)
 
-There is
+There is a
