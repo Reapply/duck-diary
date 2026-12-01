@@ -3414,4 +3414,4 @@ while you were pretending to be asleep.
 
 The lamp is waiting at the bottom.
 
-Of
+Of course
