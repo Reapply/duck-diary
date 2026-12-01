@@ -539,4 +539,4 @@ I don't know what that means and I understood it completely.
 
 ## Entry 36 — The Duck Is Not Surprised
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_50439.svg)
