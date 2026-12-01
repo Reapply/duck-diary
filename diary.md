@@ -3056,4 +3056,4 @@ duck
 
 ## Entry 171
 
-![a very
+![a very far-off
