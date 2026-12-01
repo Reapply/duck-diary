@@ -7073,3 +7073,53 @@ I was so frightened that night.
 I thought no one had left a light on for me.
 
 I was standing in it.
+
+---
+
+## Entry 378
+
+![a feather left on the desk](images/feather_33416.svg)
+
+![the form, already filled in](images/form_36799.svg)
+
+A feather. A form.
+
+I have decided that this is how a house says *goodnight:*
+a small soft thing on the desk,
+and a piece of paper that says you were expected,
+and the lamp turned down
+to exactly the brightness of being cared for.
+
+---
+
+## Entry 379
+
+![rain, indoors](images/rain_46641.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_33434.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It shook off the rain.
+It looked at the keyhole,
+and then at me,
+and then, very deliberately,
+at the door that was not locked.
+
+I understood.
+
+It was not telling me to leave.
+It was telling me I *could.*
+
+And that is the only gift
+a house can really give:
+
+not a lock,
+and not a key,
+but a door the color of the wall
+that you are free to walk through
+and free to come back to,
+and that stays warm
+either way.
