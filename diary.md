@@ -4080,3 +4080,5 @@ would have to do it in the dark.
 ---
 
 ## Entry 249
+
+![rain,
