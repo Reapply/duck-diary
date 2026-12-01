@@ -2430,4 +2430,4 @@ The small bird flutters, once, and settles.
 "And then someone walks in."
 
 He smiles.
-He looks, for
+He looks, for a
