@@ -2911,3 +2911,5 @@ I could feel it, the way you feel someone standing behind you in a very quiet ro
 Not drawn.
 Not scratched.
 Just a place where the sky seems to be thinking.
+
+I
