@@ -252,4 +252,4 @@ This is the most compelling thing Gary has ever said, and I have decided not to 
 
 The Ceiling spoke.
 
-It said one word. I'm not going to write the word down, because I'm
+It said one word. I'm not going to write the word down, because I'm afraid
