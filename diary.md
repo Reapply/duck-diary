@@ -3868,4 +3868,4 @@ softer.
 
 *pap.*
 
-![the drawer
+![the drawer inside
