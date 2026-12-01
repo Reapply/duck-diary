@@ -2573,3 +2573,4 @@ I think about Gary, and the factory, and the door.
 The first duck is quiet for a long time.
 
 "You did," it says.
+"Every
