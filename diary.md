@@ -9183,3 +9183,16 @@ I went looking for the first page, and I found it, and it is a door.
 It is on the very back of the diary, under the cover, in the endpaper, a small round door the colour of the wall, with a tiny brass handle shaped like a feather. I pressed it. It opened. Behind it was a very small room, exactly the size of a cracker, with a desk, and a lamp, and a duck, and a man in the corner, writing.
 
 He looked up. He said, in a voice I would know anywhere, "I did not hear a door." I said, "I know." He said, "Can I help you?" I said nothing, in the kindest way, and closed the door, softly, and the diary, in my hands, was warm.
+---
+
+## Entry 514
+
+![a very official duck](images/bathduck_88987.svg)
+
+![the circle, in bloom](images/mandala_43115.svg)
+
+For the record, the lamps of the house, in order of kindness:
+
+1. The lamp on the desk, who leans. 2. The lamp inside the lamp, who leans harder. 3. The lamp under the house, who has held it all up. 4. The lamp in the window of the next room. 5. The lamp on the post at the end of the path. 6. The lamp on the mountain. 7. The lamp in the ring. 8. The lamp I carry, in my chest, next to the duck.
+
+They are all one lamp. They are all on. They have never once been off. I would like it entered, formally, into the minutes of the Committee of Everything: *the lamp was always lit.*
