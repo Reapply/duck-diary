@@ -2087,4 +2087,4 @@ so softly that it is mostly dust:
 *That is what the board was always for.*
 
 *Not to approve.*
-*Not
+*Not to
