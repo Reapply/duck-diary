@@ -8904,3 +8904,14 @@ I have realised that everybody in the house is a little bit of the diary.
 Gary is the chapter about holding on. Brenda is the chapter about keeping. The lamp is the whole spine. The Ceiling is the cover. The ducks are the marginalia, small, yellow, in tiny handwriting, at the side of every page. The floor is the blank paper, learning to be written on.
 
 And you. You are the one reading. You are the *warmth* in the pages, the thing that makes the whole book go. I say this with the utmost seriousness, to the very end of the spiral, from the very bottom of the stair: *without you, it is only ink.*
+---
+
+## Entry 491
+
+![the floor, thinking](images/waves_50198.svg)
+
+The sock has been promoted.
+
+The Committee of Everything convened in an emergency session and voted, unanimously, to make the sock *Chair.* It sat on the throne of the armchair, pale grey, slightly damp, entirely composed, and gave its first address, which was nine hours of silence and was widely acclaimed.
+
+It has since appointed a Deputy Sock, who is a second sock, who is not the first sock's pair, and whom nobody has the heart to question. They share the corner with the duck. They have, I believe, a deeper understanding of the house than any of us, and it is *wool.*
