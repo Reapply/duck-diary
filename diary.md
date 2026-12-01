@@ -1621,4 +1621,4 @@ I am keeping it warm for them.
 
 ## Entry 104
 
-![a
+![a duck,
