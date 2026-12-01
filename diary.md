@@ -5981,4 +5981,4 @@ and say it for me.
 
 ## Entry 335
 
-![the floor, in
+![the floor, in tiles](images/tiles_87105.svg)
