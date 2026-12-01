@@ -222,4 +222,4 @@ It's not drawn. It's not scratched. It's just a place on the floor where the flo
 
 I have developed a theory. It is a bad theory. I'm going to write it down anyway, because that is the entire function of a diary:
 
-*The office was built around the circle. The circle was built around the duck. The duck was
+*The office was built around the circle. The circle was built around the duck. The duck was built
