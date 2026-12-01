@@ -6168,4 +6168,4 @@ and the lamp leaned in,
 and the pen began to write,
 and somewhere in the walls Gary hummed,
 and Brenda denied it,
-and the Ceiling
+and the Ceiling held
