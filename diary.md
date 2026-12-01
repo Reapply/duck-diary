@@ -5151,4 +5151,4 @@ He thinks it is a factory.
 
 ![a window onto the next room](images/window_31904.svg)
 
-Strangers have begun
+Strangers have begun to
