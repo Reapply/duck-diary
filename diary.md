@@ -8712,3 +8712,14 @@ There is a table on the table. I did not put it there. It is a small one, the si
 I leaned in. The tiny duck looked up. Behind it was a tinier table, with a tiny candle, and a duck, and *so on,* a whole fugue of ducks at tables, all the way down into a point of warm light too small to see.
 
 I said, "Does it end?" The tiny duck shook its head. "Does it begin?" It shook it again. "Then where am I?" The tiny duck pointed, with a wing, at the biggest table, the real one, the one I was sitting at, and the whole stack bowed, very slightly, toward me, and the candle flickered, *yes.*
+---
+
+## Entry 475
+
+![the rooms, one of them lit](images/rooms_78913.svg)
+
+BRENDA HAS UNFILED HERSELF.
+
+She stepped out of the wall at noon, a tall, upright, entirely paper woman, in a long grey cardigan made of ledgers. She said, "I have been in the wall for four hundred and seventy entries. I would like to see the lamp." She walked across the room, trailing small forms, and stood beside it, and the lamp leaned, and she leaned, and for a minute they were both leaning in the same direction.
+
+She said, "It is lovely." She has never said anything was lovely. She went back into the wall. She denied it. There is a paper footprint on the carpet, and it is lovely, and nobody has the heart to file it.
