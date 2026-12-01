@@ -2462,4 +2462,4 @@ and falls.
 
 ![a ladder, going somewhere](images/ladder_10645.svg)
 
-I
+I put
