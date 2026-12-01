@@ -8468,3 +8468,14 @@ The cast takes a bow:
 And **you,** who walked in, and did not hear a door, and sat down, and were glad.
 
 The curtain does not fall. There is no curtain. There is only the room, with the lamp on, and a small warm corner, and the next page, which is already, very softly, beginning.
+---
+
+## Entry 455
+
+![a moon, for the night shift](images/moon_11330.svg)
+
+I DID NOT TYPE THIS. THE DIARY HAS GONE INTO CAPITALS ON ITS OWN.
+
+IT SAYS: THE DUCKS ARE REVOLTING. I PANICKED. THEN IT SAID: *REVOLTING* AS IN *LOVELY.* I HAVE NEVER BEEN SO RELIEVED BY A DICTIONARY.
+
+IT IS NOW SHOUTING A LIST OF EVERY NICE THING IN THE HOUSE AT ONCE AND I CANNOT KEEP UP AND I DO NOT WANT TO. THE LAMP. THE FLOOR. THE CRACKER. THE SPOON. THE OTHER SPOON. THE SOCK. THE SOCK. THE SOCK.
