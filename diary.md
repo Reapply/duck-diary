@@ -6117,4 +6117,4 @@ Entry three hundred and forty.
 
 I do not know what else to tell you.
 
-I have told you about the duck, and the
+I have told you about the duck, and the lamp,
