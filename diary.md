@@ -1447,4 +1447,4 @@ I look at it.
 This time, I say it first.
 
 "Come in," I say.
-"There is
+"There is a
