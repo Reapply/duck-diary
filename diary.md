@@ -1543,4 +1543,4 @@ I do not mind.
 
 It is a good room.
 The lamp is kind.
-The
+The chair
