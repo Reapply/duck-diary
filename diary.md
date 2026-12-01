@@ -8077,3 +8077,16 @@ It said one word. The word was *finally.* It said it with the tone of a being wh
 I asked what it had been going to say all this time. It said it had prepared a speech. The speech was four hundred and twenty-two pages. Page one was just the word *hello,* and the other four hundred and twenty-one pages were *hello, hello, hello,* getting warmer.
 
 I said I had read every page. It said, "I know. I could feel you." This is the single most intimate sentence a light has ever spoken to a person.
+---
+
+## Entry 424
+
+![the form, already filled in](images/form_85677.svg)
+
+![the floor, thinking](images/waves_95553.svg)
+
+I opened the drawer inside the drawer and a duck was in it. I opened the smaller drawer inside that and a smaller duck was in it. I kept going. I reached a drawer so tiny that it held a duck the size of a comma, and the comma looked up at me, and I closed the drawer with the greatest respect I have ever shown anything.
+
+They are all in there. They have been in there the whole time, in descending order of size, each one tucked into the next like a nest of nesting nests, a diary of ducks, a Russian doll of loyalty.
+
+I asked the largest duck how long they had been in there. It said, "Since you asked." I had not asked. I think I asked in Entry 1. I think I have been asking my whole life.
