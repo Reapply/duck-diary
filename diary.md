@@ -985,4 +985,4 @@ in a way that implies it has read my file.
 
 ## Entry 66
 
-![a duck, as best the
+![a duck, as best the pen
