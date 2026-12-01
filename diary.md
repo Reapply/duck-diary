@@ -3785,4 +3785,4 @@ I say: *look how patient it is.*
 
 Those are yours.
 
-I know
+I know you
