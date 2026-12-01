@@ -2070,4 +2070,4 @@ Nobody makes a speech.
 
 Gary is very quiet.
 
-I
+I think
