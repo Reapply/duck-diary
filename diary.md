@@ -4370,4 +4370,4 @@ that has just been told it was loved.
 
 ![an inkblot Gary would call architecture](images/inkblot_79037.svg)
 
-![the
+![the circle](images/circle_8742.svg)
