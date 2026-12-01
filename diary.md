@@ -5498,4 +5498,4 @@ Entry two hundred and fifty.
 
 Gary looked around.
 
-He looked at the pictures pinned to the
+He looked at the pictures pinned to the wall.
