@@ -1094,3 +1094,4 @@ I lie down inside the looking.
 In the looking there is a floor.
 In the floor there is a circle.
 In the circle there is a duck.
+In
