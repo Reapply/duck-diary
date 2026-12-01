@@ -2951,4 +2951,4 @@ to reach someone else.
 
 Inside, a voice I almost know says:
 
-"I want to be clear that I did not hear a
+"I want to be clear that I did not hear a door."
