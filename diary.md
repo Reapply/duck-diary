@@ -2417,4 +2417,4 @@ He finishes.
 He puts down the pen.
 The small bird flutters, once, and settles.
 
-"Is that
+"Is that it?"
