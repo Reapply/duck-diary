@@ -2073,4 +2073,4 @@ Gary is very quiet.
 I think Gary is crying too.
 I think walls cry in a way that looks like damp.
 I choose not to mention it.
-Some things you hold
+Some things you hold up,
