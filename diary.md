@@ -894,4 +894,4 @@ down.
 
 ## Entry 59
 
-![a duck, as best
+![a duck, as best the
