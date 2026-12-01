@@ -4287,3 +4287,5 @@ I have made a little room for each.
 ![the lamp, or possibly an eye](images/eye_58328.svg)
 
 ![the circle, in bloom](images/mandala_63305.svg)
+
+And
