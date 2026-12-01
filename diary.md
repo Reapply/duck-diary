@@ -4983,4 +4983,4 @@ I have been told this is a *choice.*
 ![the pen, which is a very small bird](images/penbird_99114.svg)
 
 The pen has a face now. It looks quietly pleased.
-I think it
+I think it has
