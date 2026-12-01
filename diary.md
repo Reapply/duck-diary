@@ -3823,4 +3823,4 @@ They are all the same lamp.
 
 ![the lamp, as seen by the lamp](images/sunburst_23989.svg)
 
-They are all
+They are all leaning
