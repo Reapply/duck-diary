@@ -3838,4 +3838,4 @@ You do not have to do anything.
 
 That is the other secret.
 I told it to you once already.
-I will tell it to you every
+I will tell it to you every time,
