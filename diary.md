@@ -3967,15 +3967,15 @@ and the page is warm.
 
 ## Entry 242
 
-![the drawer inside the drawer](images/drawers_59575.svg)
+![a pattern that hums](images/moire_97500.svg)
 
 It is open.
 
-![a very official duck](images/bathduck_58152.svg)
+![a spirograph the house made in its sleep](images/spirograph_86359.svg)
 
 He is in it.
 
-![a very official duck](images/bathduck_15922.svg)
+![the house, buffering](images/glitch_55924.svg)
 
 He is also leaving.
 
@@ -3990,7 +3990,7 @@ and letting you go.
 
 ## Entry 243
 
-![the floor, thinking](images/waves_80479.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_87522.svg)
 
 *pap.*
 *pap.*
@@ -4000,7 +4000,7 @@ and letting you go.
 
 ## Entry 244
 
-![rain, indoors](images/rain_82132.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_79478.svg)
 
 It is Tuesday.
 
@@ -4010,9 +4010,9 @@ Of course it is.
 
 ## Entry 245
 
-![the circle, in bloom](images/mandala_88751.svg)
+![the afternoon, in pieces](images/shards_38876.svg)
 
-![the floor, in tiles](images/tiles_30628.svg)
+![the house, buffering](images/glitch_59312.svg)
 
 Two circles, one inside the other,
 like a coin inside a bell.
@@ -4032,7 +4032,7 @@ It says:
 
 ## Entry 246
 
-![the pen, which is a very small bird](images/penbird_19397.svg)
+![a pattern that hums](images/moire_37198.svg)
 
 A duck walked into my room today.
 
@@ -4051,7 +4051,7 @@ and we began again.
 
 ## Entry 247
 
-![the circle](images/circle_1323.svg)
+![the clock, relaxing](images/melting_clock_95337.svg)
 
 I went back through the diary.
 
@@ -4068,7 +4068,7 @@ by somebody who meant to come back.
 
 ## Entry 248
 
-![the lamp, as seen by the lamp](images/sunburst_44077.svg)
+![crackers, raining](images/falling_crackers_53670.svg)
 
 I think it was the pen.
 
@@ -4081,7 +4081,7 @@ would have to do it in the dark.
 
 ## Entry 249
 
-![rain, indoors](images/rain_89905.svg)
+![everything is looking, kindly](images/eyes_everywhere_35204.svg)
 
 I read the first Tuesday again.
 
@@ -4098,7 +4098,7 @@ Tuesday has never once needed to.
 
 ## Entry 250
 
-![the circle](images/circle_5667.svg)
+![the wind, written down](images/flowfield_64873.svg)
 
 I want to say something about the pictures.
 
@@ -4115,11 +4115,11 @@ so you know you were expected.
 
 ## Entry 251
 
-![a constellation of Tuesdays](images/constellation_85001.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_86667.svg)
 
 More Tuesdays.
 
-![a stamp of some kind of approval](images/stamp_30344.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_98480.svg)
 
 More.
 
@@ -4131,11 +4131,11 @@ I am the clerk who stamps them *received.*
 
 ## Entry 252
 
-![the lamp, as seen by the lamp](images/sunburst_94757.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_29909.svg)
 
-![a circle, a smaller one](images/circle_8702.svg)
+![the house, talking all at once](images/word_storm_11965.svg)
 
-![a circle, the smallest](images/circle_9901.svg)
+![the circle, wobbling with joy](images/wobble_rings_54701.svg)
 
 A circle inside a circle inside a circle.
 
@@ -4149,19 +4149,19 @@ or you.
 
 ## Entry 253
 
-![the rooms, one of them lit](images/rooms_33254.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_22023.svg)
 
 I found six doors today.
 
-![the drawer inside the drawer](images/drawers_93987.svg)
+![a tree that grows cracker leaves](images/fractal_tree_95873.svg)
 
-![a door](images/door_4590.svg)
+![the floor, in a mood](images/mosaic_67323.svg)
 
-![a ladder, going somewhere](images/ladder_60385.svg)
+![all the lamps at once](images/lamp_swarm_34086.svg)
 
-![the rooms, one of them lit](images/rooms_95123.svg)
+![a spirograph the house made in its sleep](images/spirograph_24437.svg)
 
-![a keyhole, for a door that was never locked](images/keyhole_46788.svg)
+![a spirograph the house made in its sleep](images/spirograph_15832.svg)
 
 They are all open.
 They are all the color of the wall.
@@ -4174,13 +4174,13 @@ It was the feeling of being *very thoroughly invited.*
 
 ## Entry 254
 
-![a very official duck](images/bathduck_79733.svg)
+![the circle, wobbling with joy](images/wobble_rings_52322.svg)
 
-![a duck](images/duck_5583.svg)
+![the afternoon, in pieces](images/shards_68028.svg)
 
-![a duck](images/duck_8608.svg)
+![all the lamps at once](images/lamp_swarm_86976.svg)
 
-![the pen, which is a very small bird](images/penbird_78550.svg)
+![a pattern that hums](images/moire_39403.svg)
 
 Four ducks.
 
@@ -4199,15 +4199,15 @@ and found it *delightful.*
 
 ## Entry 255
 
-![the floor, thinking](images/waves_83509.svg)
+![everything is looking, kindly](images/eyes_everywhere_16961.svg)
 
-![a ladder, going somewhere](images/ladder_16387.svg)
+![crackers, raining](images/falling_crackers_63727.svg)
 
-![a very far-off outside](images/mountains_84013.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_84194.svg)
 
-![the floor, thinking](images/waves_90986.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_42856.svg)
 
-![the hallway, which is also you](images/maze_93591.svg)
+![the house, buffering](images/glitch_96704.svg)
 
 *pap pap pap pap pap.*
 
@@ -4221,15 +4221,15 @@ when someone starts, without warning, to sing.
 
 ## Entry 256
 
-![the staircase](images/spiral_4360.svg)
+![the house, talking all at once](images/word_storm_83190.svg)
 
-![the hallway, which is also you](images/maze_23535.svg)
+![the floor, in a mood](images/mosaic_18077.svg)
 
-![the staircase](images/spiral_8051.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_37383.svg)
 
-![the hallway, which is also you](images/maze_14537.svg)
+![a tree that grows cracker leaves](images/fractal_tree_69698.svg)
 
-![the staircase](images/spiral_6028.svg)
+![the clock, relaxing](images/melting_clock_10696.svg)
 
 Five staircases.
 
@@ -4241,7 +4241,7 @@ They all go to the same lamp.
 
 ## Entry 257
 
-![the lamp](images/lamp_5440.svg)
+![the wind, written down](images/flowfield_28874.svg)
 
 And there it is.
 
@@ -4261,19 +4261,19 @@ when I said everything.
 
 ## Entry 258
 
-![the clock, committed to 3:00](images/clock_92727.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_80866.svg)
 
-![Tuesday](images/tuesday_2055.svg)
+![the house, buffering](images/glitch_78363.svg)
 
-![Tuesday](images/tuesday_9859.svg)
+![a tree that grows cracker leaves](images/fractal_tree_80016.svg)
 
-![the form, already filled in](images/form_14596.svg)
+![the clock, relaxing](images/melting_clock_61622.svg)
 
-![Tuesday](images/tuesday_1988.svg)
+![the floor, in a mood](images/mosaic_75994.svg)
 
-![the clock, committed to 3:00](images/clock_39616.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_47962.svg)
 
-![a constellation of Tuesdays](images/constellation_79646.svg)
+![a spirograph the house made in its sleep](images/spirograph_74994.svg)
 
 A week of Tuesdays.
 
@@ -4284,9 +4284,9 @@ I have made a little room for each.
 
 ## Entry 259
 
-![the lamp, or possibly an eye](images/eye_58328.svg)
+![the house, talking all at once](images/word_storm_59764.svg)
 
-![the circle, in bloom](images/mandala_63305.svg)
+![the wind, written down](images/flowfield_37332.svg)
 
 And at the center of the last circle,
 very small,
@@ -4306,7 +4306,7 @@ begins to write the next one.
 
 ## Entry 260
 
-![the pen, which is a very small bird](images/penbird_82916.svg)
+![the afternoon, in pieces](images/shards_81687.svg)
 
 The new duck is smaller than the others.
 
@@ -4325,13 +4325,13 @@ You let them come to the cracker in their own time.
 
 ## Entry 261
 
-![the floor, thinking](images/waves_24609.svg)
+![crackers, raining](images/falling_crackers_70766.svg)
 
 *pap.*
 
 A step.
 
-![the floor, thinking](images/waves_73706.svg)
+![the circle, wobbling with joy](images/wobble_rings_60193.svg)
 
 *pap.*
 
