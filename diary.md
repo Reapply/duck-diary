@@ -218,4 +218,4 @@ The duck is sitting in the exact center of the floor. The floor, I notice, has a
 
 I have been staring at the circle for most of the day.
 
-It's not drawn. It's not scratched. It's just a place on
+It's not drawn. It's not scratched. It's just a place on the
