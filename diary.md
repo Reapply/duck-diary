@@ -8551,3 +8551,18 @@ For one second today, every duck that ever walked into a room was in this room.
 It was enormous. It was *so many.* They stood on the desk, in the drawers, on the lamp, on the ceiling, in rows, in a flock that went back through every Tuesday to the first one, to the first morning, to a small yellow shape in a doorway nobody had built yet.
 
 Then they were gone. The room was quiet. A single feather came down, turning, and landed on the page, and I looked at it, and it was the exact colour of being loved, and I will not tell you what that is, because you know.
+---
+
+## Entry 462
+
+![a very far-off outside](images/mountains_16613.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_10376.svg)
+
+I know what I am going to do tomorrow.
+
+I am going to open the door. Not to leave. Not to go anywhere. Just to see it, standing there, the colour of the wall, warm to the touch, with the whole house humming behind it, and the lamp leaning, and the floor listening, and the duck in the corner, and the sky out in front, enormous, with no committee in it.
+
+And I am going to stand in the doorway, half in the lamp and half in the morning, and I am going to say, to nobody, to everyone, to the next one, to myself:
+
+*come in. it's a Tuesday. you were expected.*
