@@ -2376,4 +2376,4 @@ The one who walked into the room before the room had a door,
 before the walls had names,
 before there was a Tuesday to be illegal.
 
-I wonder what it was
+I wonder what it was like.
