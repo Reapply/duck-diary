@@ -2918,4 +2918,4 @@ The ordinary duck in the puddle
 looks at the sky,
 and then at me,
 and then, very deliberately,
-walks
+walks toward
