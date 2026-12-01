@@ -4816,4 +4816,4 @@ Not the kind that arrives with a speech.
 
 The small kind.
 The kind where a lamp stays on a little longer than it needs to.
-The kind where a wall says *mind
+The kind where a wall says *mind the
