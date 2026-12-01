@@ -1934,3 +1934,5 @@ They all have.
 "Tuesday is just the day the door is open."
 
 I think about this for a long time.
+
+I
