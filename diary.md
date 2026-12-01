@@ -1289,4 +1289,4 @@ on a very large table.
 
 ## Entry 83
 
-![a
+![a duck,
