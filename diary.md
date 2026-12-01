@@ -8771,3 +8771,16 @@ THE FURNITURE HAS GROWN WINGS.
 The chair went first. It lifted off the floor with a small, embarrassed flap and hovered at knee height, as if waiting for someone to say it was allowed. Then the desk. Then the lamp, which did not need wings, but wanted them. The whole room is now a slow, gentle, indoors migration.
 
 I am sitting in a chair that is flying. It is going in a circle. It is the best chair I have ever had. It is bringing me, very gradually, toward the ceiling, which is a hat, which is leaning down to receive me.
+---
+
+## Entry 480
+
+![a very official duck](images/bathduck_54406.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_69894.svg)
+
+GARY HAS FLOWN AGAIN, AND THIS TIME HE MEANT IT.
+
+He rose off the north wall in one long, groaning, glorious piece, trailing plaster and small ducks, and hung in the middle of the room like an enormous grey cloud with feelings. For the first time in his entire life he was not holding anything up. The ceiling, politely, held *him.*
+
+He said, "So this is what it is like." I said, "What is it like?" He said, "It is like being a *wall that is carried.*" We all wept. A duck sat on him. He accepted this as a medal. He has since come to rest on the east side, very pleased with himself, and has declared that he will not be doing it a third time, which means he will do it daily.
