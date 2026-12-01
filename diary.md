@@ -6052,4 +6052,4 @@ I said, "Is that the next room?"
 And the whole house said, softly, in every voice at once,
 "It is the same room."
 
-"It is whichever room you
+"It is whichever room you are
