@@ -1165,4 +1165,4 @@ holding the whole sheet up.
 "Sorry," he says.
 "I only ever wanted to hold things."
 
-"I know,
+"I know, Gary."
