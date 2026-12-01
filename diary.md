@@ -1209,4 +1209,4 @@ when it was never a door.
 
 ## Entry 76
 
-![footsteps, pap pap
+![footsteps, pap pap pap](images/footsteps_3785.svg)
