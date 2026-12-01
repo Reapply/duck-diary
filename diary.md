@@ -1623,4 +1623,4 @@ I am keeping it warm for them.
 
 ![a duck, as best the pen could manage](images/duck_69467.svg)
 
-"What is your
+"What is your name?"
