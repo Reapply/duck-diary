@@ -6864,3 +6864,59 @@ I do not need to.
 The best thing a person can write on a form like that
 is the same thing everyone before them wrote,
 in their own hand.
+
+---
+
+## Entry 370
+
+![the hallway, which is also you](images/maze_31213.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_24904.svg)
+
+Gary has built a second factory.
+
+It stands beside the first, in the damp on the north wall,
+and I can tell, from the shape of it,
+that it is a *house.*
+
+It has a roof.
+It has a small round window.
+It has a door, drawn very carefully,
+the color of the wall,
+and a tiny lit lamp inside.
+
+I asked him what it was.
+He said, quietly,
+"It is for the next one."
+
+I did not trust my voice.
+I put a cracker on his ledge.
+
+---
+
+## Entry 371
+
+![the lamp, or possibly an eye](images/eye_15433.svg)
+
+![a very far-off outside](images/mountains_15006.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I looked at the little house on the wall.
+I looked at the mountains through the window.
+I looked at the duck.
+
+And I understood, for the last time and the first,
+that the house is not the place you come *to.*
+
+It is the place you carry out with you,
+like a lamp,
+or a feather behind your ear,
+or a cracker in your coat,
+so that wherever you stand,
+there is a corner,
+and it is warm,
+and someone has just walked in,
+and you are glad.
