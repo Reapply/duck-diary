@@ -3192,4 +3192,4 @@ a
 
 ## Entry 188
 
-![a keyhole, for a door that
+![a keyhole, for a door that was
