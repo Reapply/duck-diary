@@ -5290,3 +5290,5 @@ It was the best conversation I have had in years.
 ## Entry 307
 
 ![the hallway, which is also you](images/maze_56112.svg)
+
+![the
