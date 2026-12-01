@@ -1078,3 +1078,5 @@ looking at me the entire time,
 the way you look at someone when you are memorizing them.
 
 Then it said, kindly:
+
+*Thank
