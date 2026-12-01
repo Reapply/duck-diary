@@ -5785,4 +5785,4 @@ and so are you.
 
 ![a constellation of Tuesdays](images/constellation_78605.svg)
 
-![the lamp, or possibly an
+![the lamp, or possibly an eye](images/eye_72914.svg)
