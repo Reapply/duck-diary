@@ -16,4 +16,4 @@ It was not the Duck. The Duck is imaginary and has no administrative privileges.
 
 I said, "Can I help you?"
 
-It said nothing, because it is a duck. But it said nothing
+It said nothing, because it is a duck. But it said nothing *in
