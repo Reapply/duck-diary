@@ -8492,3 +8492,14 @@ The moon has come down to negotiate.
 It sat on the windowsill, very round, very pale, with a small briefcase. It said, "I would like to be written about more." I said, "You are in four entries." It said, "I would like to be in *forty.*" We have reached a compromise. The moon will be mentioned in every entry, in the corner, in one small word. In return, it will keep the nights *long enough.*
 
 We shook on it. Its hand was cold and silver and very, very kind. It left a ring of light on the sill, and a faint scent of rain, and a promise.
+---
+
+## Entry 457
+
+![a stamp of some kind of approval](images/stamp_46518.svg)
+
+There is a duck-shaped hole in the afternoon, just to the left of the clock.
+
+It is about the size of a duck, and it is perfectly duck-shaped, and through it you can see another afternoon, a different one, golden, smelling of toast, in which a smaller version of me is sitting at a desk and is *also* looking at a duck-shaped hole.
+
+We waved. We both waved. We both stopped, embarrassed, and both laughed, and both said, in perfect unison, "I did not hear a door." Then the hole closed, gently, like a very polite eye.
