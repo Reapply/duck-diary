@@ -4180,4 +4180,4 @@ It was the feeling of being *very thoroughly invited.*
 
 ![a duck](images/duck_8608.svg)
 
-![the pen, which
+![the pen, which is
