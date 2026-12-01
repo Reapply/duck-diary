@@ -1813,4 +1813,4 @@ They go.
 
 And the door closes, softly, like a book,
 and the room is quiet,
-and the lamp
+and the lamp is
