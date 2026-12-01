@@ -3711,4 +3711,4 @@ It is an excellent filing system.
 
 ## Entry 222
 
-![a ladder,
+![a ladder, going
