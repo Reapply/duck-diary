@@ -3951,4 +3951,4 @@ I will not tell you which is which.
 
 ## Entry 241
 
-![the circle, in
+![the circle, in bloom](images/mandala_87127.svg)
