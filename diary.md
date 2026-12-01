@@ -5118,4 +5118,4 @@ is that nobody ever has to hear the door.
 It simply opens,
 the way a diary opens,
 the way a hand does,
-the way a morning
+the way a morning does,
