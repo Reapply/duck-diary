@@ -1900,3 +1900,5 @@ Gary, are you there?
 "That is the whole problem with me."
 
 Brenda?
+
+"Present,"
