@@ -5530,4 +5530,4 @@ The form has one line left blank again.
 *Name of the person who walked into the room:*
 
 The pen hops onto my hand.
-I do not guide
+I do not guide it.
