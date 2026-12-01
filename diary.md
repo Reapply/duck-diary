@@ -3727,4 +3727,4 @@ pap.
 
 ## Entry 224
 
-![the
+![the drawer
