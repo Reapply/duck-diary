@@ -764,4 +764,4 @@ i think it says
 
 ## Entry 54
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_97938.svg)
