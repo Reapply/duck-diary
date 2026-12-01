@@ -2948,3 +2948,5 @@ to reach someone else.
 ## Entry 164
 
 ![the lamp, as seen by the lamp](images/sunburst_91958.svg)
+
+Inside,
