@@ -312,4 +312,4 @@ Now that it has spoken once, the Ceiling will not stop.
 
 It's mostly disapproval. It disapproves of my posture, my handwriting, the way I hold the pen, and the fact that I have not yet filed the thing I was supposed to file. I asked what thing. It sighed. A ceiling sighing is a *tremendous* sound. Dust came down. It felt like being judged by weather.
 
-The duck sat through it perfectly still, and when the Ceiling finished, the duck gave one small nod. I do not know what was agreed. I think a vote may have
+The duck sat through it perfectly still, and when the Ceiling finished, the duck gave one small nod. I do not know what was agreed. I think a vote may have happened.
