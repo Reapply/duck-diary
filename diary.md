@@ -1276,4 +1276,4 @@ like a word you have finished saying.
 
 ## Entry 82
 
-![a very official
+![a very official duck](images/bathduck_53879.svg)
