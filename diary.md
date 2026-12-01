@@ -1197,4 +1197,4 @@ It says, in a voice like a very large envelope:
 *The duck was only ever the one who knocked.*
 
 I want to say something.
-I do not have the
+I do not have the word
