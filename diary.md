@@ -8540,3 +8540,14 @@ We have, at last, agreed to discuss the sock.
 It is a plain grey sock. It was found under the weekend. It has been present, I now realise, in *every entry,* just out of frame, in the corner of every illustration, a small folded shape, patient, wool, entirely itself.
 
 I asked what it knew. It said, in a voice like a hundred washes, "I have been to the end of the diary." I asked what is at the end. It said, "A door. The colour of the wall. Open." I asked who is on the other side. The sock said, "*You.*" Then it went quiet, and I put it on, and it fit, and I walked off into the house.
+---
+
+## Entry 461
+
+![a feather left on the desk](images/feather_64873.svg)
+
+For one second today, every duck that ever walked into a room was in this room.
+
+It was enormous. It was *so many.* They stood on the desk, in the drawers, on the lamp, on the ceiling, in rows, in a flock that went back through every Tuesday to the first one, to the first morning, to a small yellow shape in a doorway nobody had built yet.
+
+Then they were gone. The room was quiet. A single feather came down, turning, and landed on the page, and I looked at it, and it was the exact colour of being loved, and I will not tell you what that is, because you know.
