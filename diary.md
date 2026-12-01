@@ -5822,4 +5822,4 @@ Nothing happens in it.
 That is the whole point.
 
 I wake. The lamp is on, because it is always on,
-the
+the way
