@@ -4375,4 +4375,4 @@ that has just been told it was loved.
 The circle opens.
 
 Not like a door.
-Like
+Like an
