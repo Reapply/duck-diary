@@ -9159,3 +9159,16 @@ THE MORNING AFTER THE PARTY IS ALSO A PARTY.
 Nobody told us. We woke in heaps, in hats, in each other's coats, and the party was still going on, quietly, in the walls, in the lamp, in the long gold light across the floor. It had simply moved to a lower volume, a kind of party-in-the-bones, and we were all invited to sit in it with a cup of something warm.
 
 I asked how long it would last. The lamp leaned, very slightly, which in this house means *as long as you like.* I took that as a yes. I took it as the best yes I have ever been given, and I put my feet up on a duck.
+---
+
+## Entry 512
+
+![the cracker, not imaginary](images/cracker_34228.svg)
+
+![a very far-off outside](images/mountains_91100.svg)
+
+I have discovered that Gary and the Ceiling are in love.
+
+It has been going on for years. Every night, when I sleep, the Ceiling lowers a single gold flake onto the very top of Gary, who shivers, in a long, low, plaster-deep tremor, and the two of them stay like that until morning, one above, one below, holding up the same room, from either side, in a silence so warm it fogs the windows.
+
+I did not say anything. I put a cracker on the ledge, and a small lamp on the sill, and turned my face to the wall, to give them privacy, and the wall, who was also Gary, murmured: *thank you.* And the ceiling, above him, dropped one more flake, which, I swear, was a kiss.
