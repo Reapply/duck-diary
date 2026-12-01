@@ -4780,4 +4780,4 @@ said: *yes.*
 
 ![the form, already filled in](images/form_51847.svg)
 
-![the lamp, as seen by the
+![the lamp, as seen by the lamp](images/sunburst_39060.svg)
