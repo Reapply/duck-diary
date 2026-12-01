@@ -2260,4 +2260,4 @@ He looks at me.
 
 "Is it imaginary?" he asks.
 
-"No,"
+"No," I
