@@ -2166,4 +2166,4 @@ the small one stands.
 
 "I think I can see the door," it says.
 
-"It's the color of the wall,"
+"It's the color of the wall," I
