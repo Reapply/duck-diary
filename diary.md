@@ -2415,4 +2415,4 @@ It is the warmest thing in the building.
 He finishes.
 
 He puts down the pen.
-The small bird flutters,
+The small bird flutters, once,
