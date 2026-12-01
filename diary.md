@@ -4364,4 +4364,4 @@ that has just been told it was loved.
 
 ## Entry 263
 
-![the
+![the circle](images/circle_3154.svg)
