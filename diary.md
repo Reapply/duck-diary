@@ -2352,4 +2352,4 @@ that has decided to be generous.
 
 He writes for a long time.
 
-I do not read over his
+I do not read over his shoulder.
