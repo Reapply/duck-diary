@@ -646,4 +646,4 @@ I do not remember my middle name. It was on the form. The duck has it. The duck 
 
 ## Entry 44 — I Hear the Meeting Again
 
-![a door the color of the
+![a door the color of the wall](images/door_5228.svg)
