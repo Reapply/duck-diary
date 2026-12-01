@@ -704,4 +704,4 @@ I'm still here.
 
 ## Entry 49 — The Handwriting
 
-![the lamp,
+![the lamp, leaning
