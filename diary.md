@@ -4026,4 +4026,4 @@ It says:
 
 *somebody is here.*
 
-*and they are
+*and they are welcome.*
