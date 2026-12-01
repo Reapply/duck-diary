@@ -5642,4 +5642,4 @@ I did not need to.
 
 ![the lamp, or possibly an eye](images/eye_33511.svg)
 
-The
+The floor
