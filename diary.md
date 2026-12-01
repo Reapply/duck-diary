@@ -5714,4 +5714,4 @@ That is what a lamp is for.
 
 ## Entry 324
 
-![a window onto
+![a window onto the
