@@ -6217,4 +6217,4 @@ Night.
 The grid of rooms is dark, except for one.
 
 I have started to think that the lit one
-is not the one where something is
+is not the one where something is happening.
