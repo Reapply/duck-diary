@@ -4926,3 +4926,4 @@ through the door the color of the wall,
 into the room where the lamp is waiting,
 where the pen is a small bird,
 where a duck has just walked in,
+and
