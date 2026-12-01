@@ -1361,4 +1361,4 @@ and start being it.
 
 ![a very official duck](images/bathduck_50989.svg)
 
-I have
+I have a
