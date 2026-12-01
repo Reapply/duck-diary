@@ -4452,4 +4452,4 @@ They have never once needed to.
 
 ## Entry 267
 
-![a
+![a door](images/door_1115.svg)
