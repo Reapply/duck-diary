@@ -3532,4 +3532,4 @@ I think the drawing is more truthful.
 
 ## Entry 207
 
-![a moon,
+![a moon, for
