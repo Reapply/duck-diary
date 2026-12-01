@@ -4306,4 +4306,4 @@ begins to write the next one.
 
 ## Entry 260
 
-![the pen, which
+![the pen, which is
