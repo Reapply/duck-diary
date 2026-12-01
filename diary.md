@@ -4203,4 +4203,4 @@ and found it *delightful.*
 
 ![a ladder, going somewhere](images/ladder_16387.svg)
 
-![a
+![a very
