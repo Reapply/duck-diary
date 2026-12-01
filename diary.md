@@ -3270,4 +3270,4 @@ very gently,
 in the voice of someone holding a door:
 
 *come in.*
-*come
+*come in.*
