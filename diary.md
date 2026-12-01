@@ -4980,4 +4980,4 @@ The clock is back.
 It is still three o'clock.
 I have been told this is a *choice.*
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_99114.svg)
