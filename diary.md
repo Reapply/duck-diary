@@ -5830,4 +5830,4 @@ writes the next.
 The walls hum. The floor thinks.
 A duck comes in. A duck goes out.
 
-And at the end of it I am
+And at the end of it I am not
