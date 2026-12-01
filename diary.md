@@ -2510,4 +2510,4 @@ when it is deciding to be a room:
 
 *yes.*
 
-*somebody
+*somebody is
