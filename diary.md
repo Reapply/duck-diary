@@ -5631,3 +5631,4 @@ Under *signature* I drew a small, warm circle,
 and the circle was exactly the right size.
 
 The duck stamped it.
+I
