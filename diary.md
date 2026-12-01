@@ -1159,4 +1159,4 @@ I do not see the hand.
 I see the page change,
 and the lamp is on the next page,
 and the chair is on the next page,
-and Gary is a
+and Gary is a thin
