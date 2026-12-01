@@ -39,3 +39,5 @@ I have written the duck's name on a card and put the card on the desk. The card 
 ## Entry 3 — The Form
 
 ![a duck, as best the pen could manage](images/duck_1731.svg)
+
+There
