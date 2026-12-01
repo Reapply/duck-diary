@@ -4850,4 +4850,4 @@ the happiest I have ever been in a building.
 
 ![the cracker, not imaginary](images/cracker_60698.svg)
 
-![the pen, which
+![the pen, which is
