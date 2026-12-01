@@ -633,3 +633,5 @@ It is not falling. Falling has a bottom. This is walking, in a circle that tight
 Each lap I leave something behind. Lap one I left my certainty. Lap two I left my watch. Lap three I left the word for the thing you sit on. I know it's there. I'm *looking at it.* It has four legs. It has been very loyal.
 
 ---
+
+##
