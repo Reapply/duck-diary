@@ -1289,4 +1289,4 @@ on a very large table.
 
 ## Entry 83
 
-![a duck, as
+![a duck, as best
