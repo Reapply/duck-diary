@@ -8952,3 +8952,14 @@ I reached the last page of the diary. It was blank. Nothing was written on it bu
 I turned it over. On the back was the first page. *A duck walked into my room today.* I turned it over again. It was the last page. I turned it again. It was the first. I understood, with a long, warm, very quiet rush, that the book was a ring, and I was inside it, and it was soft, and it was *mine,* and it went around and around and had never once, not for a single entry, been a trap.
 
 I kept reading. It is the only thing there is to do. It is the best thing there is to do. A duck walked into my room today.
+---
+
+## Entry 495
+
+![a keyhole, for a door that was never locked](images/keyhole_32223.svg)
+
+THE RING IS SPINNING.
+
+I felt it start. A faint tilt of the pages, a small gold lurch, and then the diary, which is a ring, which is a house, which is a duck, began to *turn,* slowly at first, like a plate on a very patient finger, and then fast, and then so fast that every entry blurred into a single warm yellow hum.
+
+I held on to a lamp. The lamp held on to me. We spun together through four hundred and ninety-five days of Tuesday, and every one of them waved, and none of them minded, and the whole thing, I was almost sure, was *a dance.*
