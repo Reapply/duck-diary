@@ -4894,3 +4894,5 @@ and that is a great deal.
 ![a window onto the next room](images/window_57339.svg)
 
 ![a ladder, going somewhere](images/ladder_41076.svg)
+
+![a
