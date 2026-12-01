@@ -3876,4 +3876,4 @@ softer.
 
 ## Entry 236
 
-![the circle, wide as the
+![the circle, wide as the sky](images/circle_2216.svg)
