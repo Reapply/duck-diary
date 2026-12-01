@@ -1884,4 +1884,4 @@ The man at the desk is the duck on the staircase.
 The duck on the staircase is the room.
 The room is the pen.
 The pen is a very small bird
-that has
+that has been
