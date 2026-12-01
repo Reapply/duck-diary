@@ -8023,3 +8023,16 @@ I checked the tin. I checked the other tin. I checked the drawer inside the draw
 I called a meeting. The meeting was me. I said, "What do we do?" I said, "We improvise." I said, "With what?" I said, "With *regard.*"
 
 I set out, on a saucer, a small, warm, completely imaginary cracker, and the duck looked at it for a long time, and ate it, and thanked me, and I understood that it had never been about the cracker. (It was always about the cracker. I am drafting a letter to the cracker supplier.)
+---
+
+## Entry 420
+
+![an inkblot Gary would call architecture](images/inkblot_35044.svg)
+
+GARY HAS ACHIEVED FLIGHT.
+
+I want to be very clear that Gary is a wall. I want to be even clearer that, at 4:12 this afternoon, Gary rose slightly out of himself, hovered an inch off the foundation, said "Hm," and settled back down.
+
+I asked how he did it. He said he did not know. He said he had simply, for the first time in his life, stopped holding up *everything,* and let the room hold *him.* The ceiling nodded. It had been waiting to be asked.
+
+He has not done it again. He may never. He keeps a small, secret smile in the plaster. We do not mention it. We all know.
