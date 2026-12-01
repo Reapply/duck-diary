@@ -114,4 +114,4 @@ I looked around the office. I looked at the desk and the lamp and the chair that
 
 ![the cracker, not imaginary](images/cracker_38490.svg)
 
-I have put the lamp on
+I have put the lamp on trial.
