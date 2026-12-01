@@ -8268,3 +8268,14 @@ For new arrivals, a glossary:
 **Lamp** — a friend that leans. **Wall** — you, in layers. **Ceiling** — a very large hat. **Floor** — the thing that learned your footsteps. **Tuesday** — a seat being kept warm. **Cracker** — the only currency. **Door** — the colour of the wall, always open. **Duck** — see: all of the above.
 
 If you find a word that is not in the glossary, it is a duck. If you find a duck that is not in the glossary, it is you. Welcome. The corner is warm. The form has already been filled in. It says only your name, and your name is *expected.*
+---
+
+## Entry 439
+
+![the form, already filled in](images/form_43261.svg)
+
+THE STAIRS ARE GOING SIDEWAYS.
+
+I stepped onto the staircase as usual and it slid, politely, three feet to the left, and I arrived not at the next floor but at the next *afternoon.* I have been to a Thursday I have never been told about. It was lovely. It had a ladder.
+
+Gary says this is how architecture is supposed to work and has, for the first time ever, given useful advice: "Go with it." I went with it. I am writing this from a staircase that is also a hallway that is also a long, soft, sideways Tuesday.
