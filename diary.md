@@ -2869,4 +2869,4 @@ and says, in the way ducks do,
 nothing,
 in the kindest way I have ever heard nothing said.
 
-I
+I laugh.
