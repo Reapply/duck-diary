@@ -6615,3 +6615,51 @@ was no name at all.
 It said:
 
 *home.*
+
+---
+
+## Entry 360
+
+![a very far-off outside](images/mountains_23324.svg)
+
+![a very official duck](images/bathduck_46332.svg)
+
+I went outside today.
+
+I did not make an announcement of it.
+I put on my coat, which turned out to exist,
+and I opened the door, which turned out to be a door,
+and I walked into a morning
+that had been waiting very patiently
+with a sky in it.
+
+The duck came with me.
+It walked a little ahead, as ducks do,
+stopping now and then to check that I was still there,
+the way a good friend does
+when the path is unfamiliar
+and the weather is kind.
+
+---
+
+## Entry 361
+
+![the clock, committed to 3:00](images/clock_59076.svg)
+
+![the drawer inside the drawer](images/drawers_50966.svg)
+
+We were gone for an hour.
+
+Gary said eleven minutes.
+Brenda said nine.
+The clock, which had started to move, said *a little past three.*
+
+I think they were all right.
+I think that is what time is, in this house:
+not a number,
+but the width of an afternoon
+that was long enough for you.
+
+I put my coat back in the drawer.
+It fit.
+It always fits.
