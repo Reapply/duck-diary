@@ -2368,4 +2368,4 @@ when it matters.
 
 ![a duck, as best the pen could manage](images/duck_13283.svg)
 
-I am
+I am thinking
