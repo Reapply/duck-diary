@@ -2936,3 +2936,4 @@ It goes in the way a duck goes in
 when it has been sent.
 
 I stand in the doorway,
+half
