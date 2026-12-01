@@ -140,4 +140,4 @@ The duck, in the corner, did not look at the clock. It has never looked at the c
 
 ## Entry 10 — I Have Begun Talking to Things
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_7838.svg)
