@@ -6241,4 +6241,4 @@ It is not a trap.
 It is not a shrine.
 It is not a thought the floor is having about me.
 
-It is
+It is the
