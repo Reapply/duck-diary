@@ -1434,4 +1434,4 @@ i
 
 ## Entry 94
 
-![a feather left on
+![a feather left on the
