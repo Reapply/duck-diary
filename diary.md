@@ -1930,4 +1930,4 @@ They all have.
 
 "That is what I was afraid of."
 
-"It's not so
+"It's not so bad,"
