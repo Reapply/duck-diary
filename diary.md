@@ -4085,4 +4085,4 @@ would have to do it in the dark.
 
 I read the first Tuesday again.
 
-I was so
+I was so afraid.
