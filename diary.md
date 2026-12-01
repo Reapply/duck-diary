@@ -6292,4 +6292,4 @@ I said, "Can I help you?"
 
 And the duck said nothing,
 which, in this house,
-is how everything true has always
+is how everything true has always been
