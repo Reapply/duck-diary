@@ -14,4 +14,4 @@ I want to be clear that I did not hear a door. There is no door. I have checked,
 
 It was not the Duck. The Duck is imaginary and has no administrative privileges. This duck had feet. I could hear them on the floor. *Pap. Pap. Pap.* It looked at me the way an inspector looks at a restaurant.
 
-I said, "Can
+I said, "Can I
