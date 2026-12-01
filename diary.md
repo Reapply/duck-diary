@@ -5274,4 +5274,4 @@ I looked through the window.
 In the next room there was a man at a desk,
 writing in a diary,
 with a lamp on,
-and
+and a
