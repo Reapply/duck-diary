@@ -2647,4 +2647,4 @@ and the nothing will be exactly right.
 
 "The spiral."
 
-The first duck looks at
+The first duck looks at me
