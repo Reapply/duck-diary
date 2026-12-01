@@ -4010,4 +4010,4 @@ Of course it is.
 
 ## Entry 245
 
-![the circle, in
+![the circle, in bloom](images/mandala_88751.svg)
