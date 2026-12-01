@@ -2144,4 +2144,4 @@ For a while.
 
 ![a duck, as best the pen could manage](images/duck_97061.svg)
 
-For
+For a
