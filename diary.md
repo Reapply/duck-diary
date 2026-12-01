@@ -1079,4 +1079,4 @@ the way you look at someone when you are memorizing them.
 
 Then it said, kindly:
 
-*Thank you for the
+*Thank you for the cracker.*
