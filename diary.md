@@ -3936,4 +3936,4 @@ until the remembering is the person.
 
 ## Entry 240
 
-![the lamp, or possibly an
+![the lamp, or possibly an eye](images/eye_55001.svg)
