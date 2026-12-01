@@ -534,3 +534,5 @@ I said, "Gary?"
 A very distant voice said, "It's a franchise."
 
 I don't know what that means and I understood it completely.
+
+---
