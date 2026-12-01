@@ -7734,3 +7734,59 @@ And I said nothing,
 in the kindest way I know,
 and moved over,
 and he sat.
+
+---
+
+## Entry 404
+
+![a keyhole, for a door that was never locked](images/keyhole_90221.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_98004.svg)
+
+The man sat for a long time without saying anything.
+
+I did not mind.
+I know how long that takes.
+I put a cracker on the arm of the chair
+and did not look at it,
+which is the courtesy,
+and Gary, in the wall,
+drew a very small lit window in the damp
+just above his head,
+which is Gary's courtesy,
+and the lamp turned itself up one notch,
+which is the lamp's.
+
+Nobody said *welcome.*
+We have never needed to.
+The whole room said it,
+in the only language it has:
+being exactly as warm as he needed.
+
+---
+
+## Entry 405
+
+![the lamp, as seen by the lamp](images/sunburst_32726.svg)
+
+![the rooms, one of them lit](images/rooms_61356.svg)
+
+He ate the cracker.
+
+I did not see it.
+I felt it, the way you feel a held breath let go
+in a room you share with someone.
+
+And then he said, to no one,
+the way you say things to a lamp:
+
+"Is it Tuesday?"
+
+And all of us,
+every wall, every tile, every small and ridiculous light,
+said it at once,
+very gently:
+
+*Yes.*
+
+*Welcome in.*
