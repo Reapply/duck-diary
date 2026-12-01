@@ -3325,4 +3325,4 @@ and the down is the loveliest place I have ever been.
 
 ![the floor, thinking](images/waves_69060.svg)
 
-Gary is
+Gary is here.
