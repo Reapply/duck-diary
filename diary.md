@@ -5147,4 +5147,4 @@ He thinks it is a factory.
 
 ## Entry 301
 
-![the
+![the floor,
