@@ -4233,4 +4233,4 @@ when someone starts, without warning, to sing.
 
 Five staircases.
 
-I
+I take
