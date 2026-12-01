@@ -6265,4 +6265,4 @@ It is what it looks like to be *at home.*
 
 ![the floor, in tiles](images/tiles_53260.svg)
 
-![a constellation of
+![a constellation of Tuesdays](images/constellation_61070.svg)
