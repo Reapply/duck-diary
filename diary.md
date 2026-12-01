@@ -2883,4 +2883,4 @@ And it is *taken.*
 
 ![the lamp, as seen by the lamp](images/sunburst_61585.svg)
 
-Behind me, very
+Behind me, very faintly,
