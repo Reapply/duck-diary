@@ -3575,4 +3575,4 @@ I am letting the Tuesdays be as many as they like.
 
 There he is.
 
-He is shaped
+He is shaped like
