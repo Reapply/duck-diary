@@ -1765,4 +1765,4 @@ That is the only rule.
 
 They write for a long time.
 
-I sit in the
+I sit in the corner,
