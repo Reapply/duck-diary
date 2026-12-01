@@ -1352,4 +1352,4 @@ It answers.
 
 Gary is humming.
 Brenda is humming.
-The Ceiling holds the
+The Ceiling holds the note
