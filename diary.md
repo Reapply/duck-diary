@@ -5676,3 +5676,4 @@ I said, "Is that the outside?"
 
 And the duck said nothing,
 in the kindest way I have ever heard nothing said,
+and
