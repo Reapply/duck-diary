@@ -4510,4 +4510,4 @@ for a room.
 New pictures.
 
 I want it known that I did not reuse a single one.
-Every drawing in this diary is a drawing nobody
+Every drawing in this diary is a drawing nobody has
