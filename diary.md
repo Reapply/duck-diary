@@ -710,4 +710,4 @@ The handwriting is getting smaller.
 
 ---
 
-## Entry 50
+## Entry 50 —
