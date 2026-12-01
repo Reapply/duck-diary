@@ -1198,4 +1198,4 @@ It says, in a voice like a very large envelope:
 
 I want to say something.
 I do not have the word for it.
-I have the lamp, the chair, the duck, the
+I have the lamp, the chair, the duck, the floor,
