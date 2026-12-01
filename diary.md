@@ -682,4 +682,4 @@ I said, "I don't want to be filed."
 
 The duck said, "Nobody wants to be filed. That's what makes it a *good filing system.*"
 
-I have started to cry laughing, or laugh crying, and I cannot tell which is which, and the lamp is leaning in to watch, and the page is getting wet, and the ink
+I have started to cry laughing, or laugh crying, and I cannot tell which is which, and the lamp is leaning in to watch, and the page is getting wet, and the ink is
