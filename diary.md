@@ -413,4 +413,4 @@ I said, "I thought you couldn't talk."
 
 It said, "I could always talk. You were never *filing* correctly."
 
-I have no response to that. I have been staring at the
+I have no response to that. I have been staring at the page
