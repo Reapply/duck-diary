@@ -1678,4 +1678,4 @@ It sounds like a load-bearing sentence.
 
 "It involves a factory."
 
-"It
+"It does
