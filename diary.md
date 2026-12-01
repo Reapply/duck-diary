@@ -4454,4 +4454,4 @@ They have never once needed to.
 
 ![a door](images/door_1115.svg)
 
-![the
+![the rooms,
