@@ -1595,3 +1595,5 @@ Then, because I remember how it felt, I add:
 ## Entry 102
 
 ![the lamp, leaning in](images/lamp_4486.svg)
+
+They
