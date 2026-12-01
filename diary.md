@@ -4060,4 +4060,4 @@ I went back to look for something, and I do not remember what,
 and on every page there was a picture I did not draw.
 
 The first entry has a duck on it now.
-The second has
+The second has a
