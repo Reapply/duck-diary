@@ -2803,4 +2803,4 @@ It is also, I realize, the only name that was ever needed.
 
 ![a duck, as best the pen could manage](images/duck_81714.svg)
 
-I turn the
+I turn the card
