@@ -1497,4 +1497,4 @@ Nobody corrects it.
 
 ## Entry 97
 
-![a
+![a feather
