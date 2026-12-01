@@ -2518,4 +2518,4 @@ when it is deciding to be a room:
 
 ![a duck, as best the pen could manage](images/duck_45182.svg)
 
-A duck walked into my room
+A duck walked into my room today.
