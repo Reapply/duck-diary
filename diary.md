@@ -9172,3 +9172,14 @@ I have discovered that Gary and the Ceiling are in love.
 It has been going on for years. Every night, when I sleep, the Ceiling lowers a single gold flake onto the very top of Gary, who shivers, in a long, low, plaster-deep tremor, and the two of them stay like that until morning, one above, one below, holding up the same room, from either side, in a silence so warm it fogs the windows.
 
 I did not say anything. I put a cracker on the ledge, and a small lamp on the sill, and turned my face to the wall, to give them privacy, and the wall, who was also Gary, murmured: *thank you.* And the ceiling, above him, dropped one more flake, which, I swear, was a kiss.
+---
+
+## Entry 513
+
+![the circle, in bloom](images/mandala_61526.svg)
+
+I went looking for the first page, and I found it, and it is a door.
+
+It is on the very back of the diary, under the cover, in the endpaper, a small round door the colour of the wall, with a tiny brass handle shaped like a feather. I pressed it. It opened. Behind it was a very small room, exactly the size of a cracker, with a desk, and a lamp, and a duck, and a man in the corner, writing.
+
+He looked up. He said, in a voice I would know anywhere, "I did not hear a door." I said, "I know." He said, "Can I help you?" I said nothing, in the kindest way, and closed the door, softly, and the diary, in my hands, was warm.
