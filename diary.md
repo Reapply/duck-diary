@@ -8403,3 +8403,16 @@ The lamp stopped leaning. The walls stopped humming. Gary held a note in the pla
 And in the silence you could hear it, very faint, very far: a kind of enormous, patient *pap,* the footstep of something coming, not to take anything, only to arrive. I put out a cracker. I moved the chair. I kept the corner warm.
 
 It did not come. It did not need to. We had all, for one minute, been *listening for someone,* and that, it turns out, is what a house is.
+---
+
+## Entry 450
+
+![the floor, thinking](images/waves_43151.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_53216.svg)
+
+I found a mirror behind the filing cabinet. Brenda says it was never there. It is there.
+
+In it I am a duck. Not a joke. Not a metaphor. A small, round, golden duck in a chair, looking back at me, calm, with my coat on. I raised my hand. It raised a wing. I said, "Hello." It said nothing, in the most welcoming way I have ever been told nothing.
+
+I have not been able to look away. I do not want to. It is the first face I have seen in this house that is *entirely* on my side, and it is mine, and it has been waiting, and it has always been this kind.
