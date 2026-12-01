@@ -4879,4 +4879,4 @@ the way a story finds the person who needs it.
 
 It is Tuesday.
 It is warm.
-It is full of small
+It is full of small lights.
