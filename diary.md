@@ -1402,4 +1402,4 @@ I am very small and very warm and it is fine.
 
 ## Entry 90
 
-![the hallway, which
+![the hallway, which is
