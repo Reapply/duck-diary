@@ -5291,4 +5291,4 @@ It was the best conversation I have had in years.
 
 ![the hallway, which is also you](images/maze_56112.svg)
 
-![the
+![the cracker,
