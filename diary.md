@@ -600,4 +600,4 @@ Brenda said, "I'm not listening." She was.
 I went around the room and asked everyone how they were doing. This is not something I have done before and I do not recommend it.
 
 The lamp is fine, but dimmer than it admits.
-The chair is exhausted. It has held a
+The chair is exhausted. It has held a lot
