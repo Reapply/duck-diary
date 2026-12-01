@@ -2317,4 +2317,4 @@ He writes the title.
 
 He writes the dedication.
 
-*Property
+*Property of
