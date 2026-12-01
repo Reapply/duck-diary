@@ -5958,4 +5958,4 @@ so as not to disturb anything that is sleeping.
 
 ## Entry 334
 
-![an inkblot Gary would call
+![an inkblot Gary would call architecture](images/inkblot_47929.svg)
