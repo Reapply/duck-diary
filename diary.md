@@ -120,4 +120,4 @@ It is the only way. The lamp has been in a suspicious position, and nobody else 
 
 I am the judge. The Duck is the prosecutor. The duck, the real duck, is the jury, and also the defendant's only character witness, because it has been sitting in the lamp's light all week and refuses to say anything bad about it.
 
-The lamp, to its credit, did not flicker once during the proceedings. That is either innocence or a very strong
+The lamp, to its credit, did not flicker once during the proceedings. That is either innocence or a very strong lawyer.
