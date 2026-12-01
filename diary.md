@@ -2649,4 +2649,4 @@ and the nothing will be exactly right.
 
 The first duck looks at me with something very close to a smile.
 
-"It was
+"It was never
