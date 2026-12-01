@@ -4939,4 +4939,4 @@ that I did not hear a door.
 The pictures have changed.
 
 I did not ask them to.
-I
+I woke,
