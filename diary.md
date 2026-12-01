@@ -4611,4 +4611,4 @@ which I learned from a wall.
 
 At the bottom there is a second room.
 
-It is the
+It is the same
