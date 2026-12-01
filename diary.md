@@ -1456,4 +1456,4 @@ This time, I say it first.
 
 ## Entry 95
 
-![the cracker,
+![the cracker, not
