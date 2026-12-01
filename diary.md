@@ -2570,4 +2570,4 @@ I think about Gary, and the factory, and the door.
 
 "Who built the office?" I ask.
 
-The first duck is quiet
+The first duck is quiet for
