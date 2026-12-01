@@ -1812,4 +1812,4 @@ They go.
 *pap.*
 
 And the door closes, softly, like a book,
-and the room
+and the room is
