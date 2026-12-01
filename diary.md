@@ -2293,4 +2293,4 @@ in the voice of an office that has been waiting:
 
 *Yes.*
 
-*It
+*It is.*
