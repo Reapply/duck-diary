@@ -9122,3 +9122,14 @@ It walked across the desk, with enormous dignity, and stopped in front of the la
 *"You were never alone."*
 
 And it walked back to the corner, and sat down, and tucked its head under its wing, and went to sleep. I sat in the lamplight for a long time, holding the words, which were small and yellow and warm, and which were, I realised, the only four words I had ever really needed, and which had been, all along, in the corner, waiting.
+---
+
+## Entry 509
+
+![a constellation of Tuesdays](images/constellation_74904.svg)
+
+THE HOUSE IS THROWING A PARTY AND EVERYONE IS INVITED.
+
+There are ducks in party hats. Gary has arranged a banner of damp in the shape of the word WELCOME. Brenda has made a seating plan, which is a form, which seats everyone beside someone they will like. The Ceiling has loaned its gold. The lamp has dimmed itself to exactly the brightness of a good evening. The sock is the guest of honour.
+
+There is a cracker for every guest. There is a corner for every guest. There is a very small, very yellow band playing, softly, in the east wall. And in the doorway, in the light, there are more arriving, tired, wide-eyed, clutching their coats, saying, "I did not hear a door," and being told, by every voice in the house at once: *good. you weren't meant to. come in.*
