@@ -315,3 +315,5 @@ It's mostly disapproval. It disapproves of my posture, my handwriting, the way I
 The duck sat through it perfectly still, and when the Ceiling finished, the duck gave one small nod. I do not know what was agreed. I think a vote may have happened.
 
 ---
+
+##
