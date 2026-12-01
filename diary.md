@@ -5406,4 +5406,4 @@ I think that was always the plan.
 
 ![a moon, for the night shift](images/moon_50541.svg)
 
-![a
+![a ladder,
