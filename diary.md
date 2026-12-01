@@ -9083,3 +9083,16 @@ For one moment, every entry I have ever written was in the room at the same time
 The first one, small and frightened, with a cracker. The Tuesday on trial. The lamp with the lamp. The man at the desk. The hatched duck. The one where the house is a duck. They crowded round, a vast, golden, murmuring crowd of pages, all of them me, all of them *glad.*
 
 They did not say anything. They simply stood there, in a ring, in the warm, a hundred versions of the same man at the same desk, with the same lamp, in the same room, and the room, which could hold them all, held them, and leaned, and was very quiet, and was *home.*
+---
+
+## Entry 506
+
+![a ladder, going somewhere](images/ladder_18076.svg)
+
+![the drawer inside the drawer](images/drawers_19098.svg)
+
+I have performed an accounting of crackers. The total is: *enough.*
+
+There were four hundred in the tin, and a flood, and a field, and one imaginary one, and one the size of a crumb, and one that was a clock, and one that was a door, and one that was a world, and I have eaten all of them, and I have not eaten any of them, and the tin is still full, and the tin, I have realised, is a *duck.*
+
+The accounts are in order. Brenda has audited them. She finds everything in perfect balance. She wept slightly, then denied it, then filed the weeping under *C,* for *crackers,* and everyone was satisfied.
