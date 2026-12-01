@@ -2321,4 +2321,4 @@ He writes the dedication.
 
 He pauses.
 
-He
+He writes:
