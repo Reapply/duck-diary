@@ -6111,4 +6111,4 @@ like it is smiling.
 
 ![the clock, committed to 3:00](images/clock_10526.svg)
 
-![a very
+![a very far-off
