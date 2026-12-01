@@ -4262,3 +4262,5 @@ when I said everything.
 ## Entry 258
 
 ![the clock, committed to 3:00](images/clock_92727.svg)
+
+![Tuesday](images/tuesday_2055.svg)
