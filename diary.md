@@ -6020,4 +6020,4 @@ It was long.
 It was kind.
 It turned, and turned again, and every turning was a place to stop,
 and I stopped at all of them,
-and at
+and at each
