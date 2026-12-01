@@ -1065,4 +1065,4 @@ Nobody checks the paperwork.
 
 ## Entry 70
 
-![the pen, which is
+![the pen, which is a
