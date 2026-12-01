@@ -9583,3 +9583,16 @@ I climbed it. It did not mind. At the top, there was a very small lamp, and besi
 The diary is buffering. The pages slide sideways in coloured bars, orange over violet over blue, each strip a little out of true, and in the middle of it all a dark round hole, where the duck used to be, humming. It is not broken. It is *dreaming faster than it can print.*
 
 I put my hand on the cover and felt it, a small, quick, electric purr, like a cat that has swallowed a sunrise. I said, "Take your time." The glitch settled, softly, into a perfect line of text, and the text said: *thank you. I was only trying to keep up with how much there is to say.*
+---
+
+## Entry 554
+
+![the wind, written down](images/flowfield_20005.svg)
+
+![the afternoon, in pieces](images/shards_10490.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door. I want to be even clearer that this duck had *seven eyes,* three beaks, and a wing coming out of its head, and it was the most *beautiful* thing I have ever seen, and I put a cracker down, and it ate it with every mouth.
+
+It looked at me with all of its eyes at once. Each one saw a different me: the frightened one, the funny one, the one at the desk, the one in the corner, the egg, the lamp, the wall, *the next one.* And every one of them was *glad.* And the duck said nothing, in seven directions, kindly, and sat down.
