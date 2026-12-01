@@ -1193,4 +1193,4 @@ It says, in a voice like a very large envelope:
 *The office is only ever the room around the person.*
 
 *You thought you were the one in the room.*
-*You were
+*You were the
