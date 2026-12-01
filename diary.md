@@ -746,4 +746,4 @@ i think it says
 
 ## Entry 53
 
-![a feather left on
+![a feather left on the
