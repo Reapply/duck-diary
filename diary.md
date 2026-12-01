@@ -3441,4 +3441,4 @@ to be excellent.
 
 I say, "Can I help you?"
 
-And the duck
+And the duck says,
