@@ -4790,4 +4790,4 @@ said: *yes.*
 
 Two ducks, in a circle, in the middle of a Tuesday.
 
-They are
+They are not
