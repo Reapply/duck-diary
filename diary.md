@@ -6049,4 +6049,4 @@ and a very small, very warm light.
 
 I said, "Is that the next room?"
 
-And
+And the
