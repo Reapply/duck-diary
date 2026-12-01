@@ -3596,4 +3596,4 @@ down
 
 ## Entry 212
 
-![a very official
+![a very official duck](images/bathduck_76060.svg)
