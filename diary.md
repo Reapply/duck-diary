@@ -5305,4 +5305,4 @@ and somebody fed them anyway.
 
 ## Entry 308
 
-![a constellation
+![a constellation of
