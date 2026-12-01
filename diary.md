@@ -788,4 +788,4 @@ We look.
 
 This is the whole entry now. This is what the entries are. A looking.
 
-The lamp is looking
+The lamp is looking too.
