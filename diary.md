@@ -1607,4 +1607,4 @@ someone begins to hum.
 
 ## Entry 103
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_93114.svg)
