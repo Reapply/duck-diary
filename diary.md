@@ -2453,4 +2453,4 @@ breathing,
 the way a stack of sleeping animals breathes,
 one long warm shared breath
 that rises, and falls,
-and
+and rises,
