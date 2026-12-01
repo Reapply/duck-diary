@@ -3643,4 +3643,4 @@ I would like it noted that that is the best part.
 
 ## Entry 216
 
-![a window onto the next
+![a window onto the next room](images/window_69756.svg)
