@@ -5701,4 +5701,4 @@ I walk through it.
 
 I want to be clear that this is new.
 I have walked through doors in this diary before,
-into
+into skies,
