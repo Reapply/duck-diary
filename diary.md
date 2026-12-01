@@ -2280,4 +2280,4 @@ He sits in the corner.
 It is warm.
 I kept it warm.
 
-He says, to no one, the way you say things to a
+He says, to no one, the way you say things to a lamp:
