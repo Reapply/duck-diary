@@ -5387,4 +5387,4 @@ and something in bloom.
 
 ![rain, indoors](images/rain_27157.svg)
 
-![the
+![the form,
