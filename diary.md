@@ -4271,4 +4271,4 @@ when I said everything.
 
 ![Tuesday](images/tuesday_1988.svg)
 
-![the clock, committed
+![the clock, committed to
