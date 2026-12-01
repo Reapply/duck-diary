@@ -6246,3 +6246,5 @@ when someone has sat in the same spot
 for long enough,
 gently enough,
 that the room decides to keep the warmth.
+
+Every
