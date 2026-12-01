@@ -1380,4 +1380,4 @@ I hold it out anyway.
 
 The duck takes it.
 
-Not with
+Not with the
