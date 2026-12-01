@@ -1460,4 +1460,4 @@ This time, I say it first.
 
 The duck sits.
 
-The
+The room
