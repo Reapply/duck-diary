@@ -4515,4 +4515,4 @@ and nobody will draw again,
 which is exactly how I would like to be remembered:
 
 once,
-and in no way
+and in no way a
