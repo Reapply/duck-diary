@@ -875,4 +875,4 @@ the duck said:
 
 ![a duck, as best the pen could manage](images/duck_89719.svg)
 
-the walls are
+the walls are not
