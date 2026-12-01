@@ -194,4 +194,4 @@ The duck is probably a regular duck.
 
 ...
 
-There. That's out of my system. Anyway, the
+There. That's out of my system. Anyway, the lamp
