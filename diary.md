@@ -1289,4 +1289,4 @@ on a very large table.
 
 ## Entry 83
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_54258.svg)
