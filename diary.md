@@ -5079,4 +5079,4 @@ waving.
 
 ![a window onto the next room](images/window_98559.svg)
 
-A
+A ladder.
