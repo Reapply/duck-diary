@@ -4771,4 +4771,4 @@ I did not ask which was the right one.
 
 I asked which was the *kindest.*
 
-And
+And all
