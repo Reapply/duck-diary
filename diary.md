@@ -2308,4 +2308,4 @@ He is going to write the first entry.
 I can feel it coming the way you feel weather.
 He has the pen.
 He has the page.
-He has a tired, specific, human kind of wonder on
+He has a tired, specific, human kind of wonder on his
