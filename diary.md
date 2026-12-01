@@ -6585,3 +6585,33 @@ I will only say that it is short,
 and warm,
 and that it begins, as everything in this house begins,
 with a very small *hello.*
+
+---
+
+## Entry 359
+
+![the drawer inside the drawer](images/drawers_72768.svg)
+
+![the form, already filled in](images/form_57616.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It went straight to the drawer inside the drawer.
+It opened it, with its whole beak, very gently.
+It took out the form.
+
+And it put it in front of me,
+and looked at me,
+and I read it:
+
+*Name of the person who walked into the room:*
+
+and the answer, in my own handwriting,
+in ink that was still faintly warm,
+was no name at all.
+
+It said:
+
+*home.*
