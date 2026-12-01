@@ -2114,4 +2114,4 @@ I do not read over its shoulder.
 
 It stops.
 
-It looks at
+It looks at me.
