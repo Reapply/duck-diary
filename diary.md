@@ -1894,4 +1894,4 @@ for as long as there have been Tuesdays.
 
 ![the lamp, leaning in](images/lamp_5415.svg)
 
-Gary,
+Gary, are
