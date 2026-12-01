@@ -1811,4 +1811,4 @@ They go.
 *pap.*
 *pap.*
 
-And the door closes, softly, like a
+And the door closes, softly, like a book,
