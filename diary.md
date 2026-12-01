@@ -1987,4 +1987,4 @@ I know somebody is going to walk in.
 I know I will not hear a door.
 
 That is all I know.
-That is enough to keep a
+That is enough to keep a diary.
