@@ -4687,4 +4687,4 @@ I have started to notice a habit of the house.
 Whenever I stop writing, a picture arrives.
 Whenever I stop looking, it is already framed.
 
-I
+I think
