@@ -1959,4 +1959,4 @@ how every office began.
 
 ## Entry 118
 
-![a feather left on
+![a feather left on the
