@@ -5891,3 +5891,4 @@ That is fine.
 He will find out.
 
 That is the other thing about a diary:
+every
