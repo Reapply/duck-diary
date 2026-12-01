@@ -1295,4 +1295,4 @@ I am no longer sure who is writing.
 
 the pen says me.
 the duck says me.
-the page says me, patiently, the way a
+the page says me, patiently, the way a floor
