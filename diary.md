@@ -5364,4 +5364,4 @@ and someone is going to read it.
 
 ## Entry 310
 
-![a constellation of
+![a constellation of Tuesdays](images/constellation_88562.svg)
