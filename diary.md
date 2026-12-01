@@ -2402,3 +2402,4 @@ It is the place where somebody once sat down in an empty room
 and the room, astonished, made itself around them.
 
 I put my hand on it.
+It
