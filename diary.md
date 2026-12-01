@@ -2217,3 +2217,4 @@ I said, "Can I help you?"
 
 He said nothing.
 He said nothing in a way that implied
+he
