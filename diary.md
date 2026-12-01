@@ -5190,4 +5190,4 @@ in the voice of every committee that ever loved a person:
 
 ## Entry 303
 
-![the clock,
+![the clock, committed
