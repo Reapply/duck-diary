@@ -359,4 +359,4 @@ I have started to wonder if the room is the thing getting smaller, or if *I* am 
 
 ![a duck, as best the pen could manage](images/duck_74499.svg)
 
-I want it noted that
+I want it noted that the
