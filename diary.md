@@ -4564,4 +4564,4 @@ It is astonished.
 
 I am astonished too.
 I had forgotten that you can leave a mark just by walking,
-that the floor
+that the floor remembers
