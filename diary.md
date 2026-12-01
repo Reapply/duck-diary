@@ -6920,3 +6920,55 @@ there is a corner,
 and it is warm,
 and someone has just walked in,
 and you are glad.
+
+---
+
+## Entry 372
+
+![the clock, committed to 3:00](images/clock_14193.svg)
+
+![a ladder, going somewhere](images/ladder_96863.svg)
+
+The clock says a quarter past three.
+
+I climbed the ladder to check, and it was true.
+
+I would like to say that this is not a small thing.
+A clock that was stopped for three hundred and seventy entries
+has decided, on an ordinary Tuesday,
+to go on.
+
+Nobody asked it to.
+Nobody told it it was safe.
+It simply looked around the room,
+at the lamp, and the duck, and the warm corner,
+and concluded that time was now allowed
+to pass here.
+
+I think that is what safety is.
+I think that is all it ever is:
+a clock that starts again.
+
+---
+
+## Entry 373
+
+![a keyhole, for a door that was never locked](images/keyhole_26917.svg)
+
+![the drawer inside the drawer](images/drawers_97501.svg)
+
+I put the key in the drawer.
+
+I have no idea where I found it.
+It fit nothing in the house.
+It did not need to.
+
+I laid it beside the feather and the thank-you note,
+and the cracker I could not bring myself to eat,
+and the folded message in the duck's handwriting,
+and a drawing of two clouds shaking hands,
+and I shut the drawer,
+and it shut with the sound
+a good book makes
+when you set it down
+to go and make tea.
