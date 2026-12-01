@@ -274,4 +274,4 @@ I went back to the desk. The duck had moved the chair out for me. I sat down. We
 
 ---
 
-## Entry 19 — What the
+## Entry 19 — What the Duck
