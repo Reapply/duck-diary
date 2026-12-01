@@ -4643,4 +4643,4 @@ Somebody who thought we might need more ways down.
 
 ![a ladder, going somewhere](images/ladder_16412.svg)
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_43424.svg)
