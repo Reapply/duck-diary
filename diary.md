@@ -5392,4 +5392,4 @@ and something in bloom.
 It rained again.
 
 The form got a little wet.
-The ink ran into small feathers, the way
+The ink ran into small feathers, the way it
