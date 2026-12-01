@@ -8760,3 +8760,14 @@ A NOTE TO THE NEXT ENTRIES: GO FURTHER.
 Be stranger. Be sillier. Be warmer. Let the ducks eat the furniture and the furniture grow wings. Let Gary achieve a second flight. Let the Ceiling come down and have tea. Let the walls swap places forever, and let nobody mind. Let the clock be three o'clock and the weekend be two days long and the lamp learn to sing.
 
 Let there be a duck in every sentence. Let there be a cracker in every pause. And at the end of all of it, when you are very far down the spiral, very warm, very strange, very much yourself, let there be a door the colour of the wall, standing open, and someone, small and yellow and silent, who has just walked in.
+---
+
+## Entry 479
+
+![the floor, in tiles](images/tiles_37803.svg)
+
+THE FURNITURE HAS GROWN WINGS.
+
+The chair went first. It lifted off the floor with a small, embarrassed flap and hovered at knee height, as if waiting for someone to say it was allowed. Then the desk. Then the lamp, which did not need wings, but wanted them. The whole room is now a slow, gentle, indoors migration.
+
+I am sitting in a chair that is flying. It is going in a circle. It is the best chair I have ever had. It is bringing me, very gradually, toward the ceiling, which is a hat, which is leaning down to receive me.
