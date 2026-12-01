@@ -4794,4 +4794,4 @@ They are not doing anything.
 
 They are *being company for each other,*
 which is the most important thing
-a creature can
+a creature can do
