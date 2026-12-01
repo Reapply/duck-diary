@@ -2354,4 +2354,4 @@ He writes for a long time.
 
 I do not read over his shoulder.
 I read the lamp instead.
-The lamp is
+The lamp is reading
