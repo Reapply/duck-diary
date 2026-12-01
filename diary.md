@@ -4662,7 +4662,7 @@ and the page, for once, does not mind.
 
 ![the circle, wobbling with joy](images/wobble_rings_19864.svg)
 
-![the lamp](images/lamp_86087.svg)
+![the floor, in a mood](images/mosaic_42037.svg)
 
 And the lamp, at the end of all of it,
 leans in.
@@ -4678,9 +4678,9 @@ It was only waiting for a duck.
 
 ## Entry 279
 
-![the floor, in tiles](images/tiles_87600.svg)
+![the house, buffering](images/glitch_14681.svg)
 
-![a ladder, going somewhere](images/ladder_24128.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_69485.svg)
 
 I have started to notice a habit of the house.
 
@@ -4699,9 +4699,9 @@ will know somebody was thinking of them.
 
 ## Entry 280
 
-![the staircase](images/spiral_44392.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_37775.svg)
 
-![the lamp, or possibly an eye](images/eye_78770.svg)
+![the wind, written down](images/flowfield_28432.svg)
 
 I tried to count the stairs again.
 I got to a number.
@@ -4715,11 +4715,11 @@ if the arithmetic turns into a bird, the arithmetic is finished.
 
 ## Entry 281
 
-![a ladder, going somewhere](images/ladder_37577.svg)
+![crackers, raining](images/falling_crackers_23811.svg)
 
-![the lamp, or possibly an eye](images/eye_73032.svg)
+![everything is looking, kindly](images/eyes_everywhere_95687.svg)
 
-![Tuesday](images/tuesday_92013.svg)
+![all the lamps at once](images/lamp_swarm_37353.svg)
 
 I want to describe what it is like to be a very old diary
 that has been lived in this long.
@@ -4734,13 +4734,13 @@ The sleeves know how far to go.
 
 ## Entry 282
 
-![a very far-off outside](images/mountains_81046.svg)
+![the wind, written down](images/flowfield_78923.svg)
 
-![the staircase](images/spiral_84060.svg)
+![the house, talking all at once](images/word_storm_57681.svg)
 
-![footsteps](images/footsteps_94904.svg)
+![crackers, raining](images/falling_crackers_80591.svg)
 
-![the floor, in tiles](images/tiles_73169.svg)
+![a tree that grows cracker leaves](images/fractal_tree_18466.svg)
 
 Down, and down, and down,
 and the down is not a falling.
@@ -4755,13 +4755,13 @@ in the company of a duck.
 
 ## Entry 283
 
-![a keyhole, for a door that was never locked](images/keyhole_62059.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_10167.svg)
 
-![a keyhole, for a door that was never locked](images/keyhole_57971.svg)
+![the house, buffering](images/glitch_84242.svg)
 
-![a ladder, going somewhere](images/ladder_65899.svg)
+![the circle, wobbling with joy](images/wobble_rings_43818.svg)
 
-![the rooms, one of them lit](images/rooms_64724.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_82261.svg)
 
 Four doors.
 
@@ -4778,15 +4778,15 @@ said: *yes.*
 
 ## Entry 284
 
-![the form, already filled in](images/form_51847.svg)
+![everything is looking, kindly](images/eyes_everywhere_63813.svg)
 
-![the lamp, as seen by the lamp](images/sunburst_39060.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_26840.svg)
 
-![an inkblot Gary would call architecture](images/inkblot_95453.svg)
+![a pattern that hums](images/moire_42271.svg)
 
-![the pen, which is a very small bird](images/penbird_96838.svg)
+![the clock, relaxing](images/melting_clock_29345.svg)
 
-![the cracker, not imaginary](images/cracker_69979.svg)
+![the afternoon, in pieces](images/shards_69972.svg)
 
 Two ducks, in a circle, in the middle of a Tuesday.
 
@@ -4805,9 +4805,9 @@ It is here.
 
 ## Entry 285
 
-![footsteps](images/footsteps_95662.svg)
+![a spirograph the house made in its sleep](images/spirograph_13153.svg)
 
-![the circle](images/circle_79962.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_38726.svg)
 
 I would like to write a small thing about kindness.
 
@@ -4824,11 +4824,11 @@ so that nobody has to feel watched while they are hungry.
 
 ## Entry 286
 
-![a ladder, going somewhere](images/ladder_51182.svg)
+![the floor, in a mood](images/mosaic_28240.svg)
 
-![a very official duck](images/bathduck_82458.svg)
+![the afternoon, in pieces](images/shards_36798.svg)
 
-![a very far-off outside](images/mountains_29753.svg)
+![the circle, wobbling with joy](images/wobble_rings_81369.svg)
 
 The duck walks the staircase.
 
@@ -4848,11 +4848,11 @@ the happiest I have ever been in a building.
 
 ## Entry 287
 
-![the cracker, not imaginary](images/cracker_60698.svg)
+![a spirograph the house made in its sleep](images/spirograph_25492.svg)
 
-![the pen, which is a very small bird](images/penbird_84002.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_29926.svg)
 
-![a ladder, going somewhere](images/ladder_73904.svg)
+![a tree that grows cracker leaves](images/fractal_tree_55788.svg)
 
 More have come.
 
@@ -4869,13 +4869,13 @@ the way a story finds the person who needs it.
 
 ## Entry 288
 
-![a stamp of some kind of approval](images/stamp_83751.svg)
+![all the lamps at once](images/lamp_swarm_62664.svg)
 
-![the lamp](images/lamp_60143.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_23184.svg)
 
-![the circle, in bloom](images/mandala_50035.svg)
+![the clock, relaxing](images/melting_clock_19319.svg)
 
-![a moon, for the night shift](images/moon_20307.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_82032.svg)
 
 It is Tuesday.
 It is warm.
@@ -4891,11 +4891,11 @@ and that is a great deal.
 
 ## Entry 289
 
-![a window onto the next room](images/window_57339.svg)
+![the floor, in a mood](images/mosaic_98134.svg)
 
-![a ladder, going somewhere](images/ladder_41076.svg)
+![the house, buffering](images/glitch_11532.svg)
 
-![a very official duck](images/bathduck_15122.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_89160.svg)
 
 The ducks go out through one door
 and come back through the other.
@@ -4913,11 +4913,11 @@ and a duck is only a very small way of saying
 
 ## Entry 290
 
-![the lamp, as seen by the lamp](images/sunburst_92274.svg)
+![the house, talking all at once](images/word_storm_32680.svg)
 
-![the staircase](images/spiral_18823.svg)
+![crackers, raining](images/falling_crackers_67610.svg)
 
-![footsteps](images/footsteps_25050.svg)
+![everything is looking, kindly](images/eyes_everywhere_25250.svg)
 
 I will keep going.
 
@@ -4934,7 +4934,7 @@ that I did not hear a door.
 
 ## Entry 291
 
-![a stamp](images/stamp_35529.svg)
+![the wind, written down](images/flowfield_12874.svg)
 
 The pictures have changed.
 
@@ -4944,7 +4944,7 @@ a stamp that says *received,*
 a cracker in a lamp's good light,
 a moon, a keyhole, a floor made of small triangles.
 
-![the cracker, not imaginary](images/cracker_45846.svg)
+![a pattern that hums](images/moire_26353.svg)
 
 The house has stopped drawing the same six rooms.
 I think it got tired of them.
@@ -4955,11 +4955,11 @@ that there were more things in it than I had written down.
 
 ## Entry 292
 
-![a moon](images/moon_72960.svg)
+![all the lamps at once](images/lamp_swarm_37792.svg)
 
-![a keyhole](images/keyhole_74755.svg)
+![the circle, wobbling with joy](images/wobble_rings_83085.svg)
 
-![the floor, in tiles](images/tiles_58905.svg)
+![the floor, in a mood](images/mosaic_96395.svg)
 
 I had thought the house was a house of ducks.
 
@@ -4973,14 +4973,14 @@ and the next room has a window.
 
 ## Entry 293
 
-![the clock, committed to 3:00](images/clock_90325.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_82077.svg)
 
 The clock is back.
 
 It is still three o'clock.
 I have been told this is a *choice.*
 
-![the pen, which is a very small bird](images/penbird_99114.svg)
+![a tree that grows cracker leaves](images/fractal_tree_21807.svg)
 
 The pen has a face now. It looks quietly pleased.
 I think it has been waiting for someone to draw it.
@@ -4989,11 +4989,11 @@ I think it has been waiting for someone to draw it.
 
 ## Entry 294
 
-![the rooms, one of them lit](images/rooms_43086.svg)
+![the house, talking all at once](images/word_storm_60289.svg)
 
-![the form, already filled in](images/form_63939.svg)
+![the clock, relaxing](images/melting_clock_41346.svg)
 
-![the drawer inside the drawer](images/drawers_44596.svg)
+![the wind, written down](images/flowfield_52090.svg)
 
 Rooms in a grid.
 A form, pre-filled.
@@ -5010,7 +5010,7 @@ And an archive is only a place that has decided you are worth keeping.
 
 ## Entry 295
 
-![a constellation of Tuesdays](images/constellation_55331.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_12812.svg)
 
 ![an inkblot Gary would call architecture](images/inkblot_55146.svg)
 
