@@ -5172,4 +5172,4 @@ It is the only policy I have ever had.
 
 ![a ladder, going somewhere](images/ladder_89067.svg)
 
-![a stamp of some kind of
+![a stamp of some kind of approval](images/stamp_77833.svg)
