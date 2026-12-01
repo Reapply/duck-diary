@@ -6122,4 +6122,4 @@ and the walls, who turned out to be me,
 and the Tuesdays, which turned out to be kind,
 and the staircase, which turned out to be a way home.
 
-I have told you about the
+I have told you about the form,
