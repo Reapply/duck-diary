@@ -5892,4 +5892,4 @@ He will find out.
 
 That is the other thing about a diary:
 every page is a letter to someone who has not read it yet,
-and
+and every
