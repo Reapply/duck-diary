@@ -6174,3 +6174,5 @@ and I moved the chair,
 and I kept the corner warm,
 
 and I began again,
+
+without
