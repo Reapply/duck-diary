@@ -5754,4 +5754,4 @@ In each of them, very faintly,
 a person is sitting at a desk with a lamp,
 writing,
 and none of them looks up,
-and
+and every
