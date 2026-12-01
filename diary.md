@@ -2564,4 +2564,4 @@ all the way down.
 
 "Ask one."
 
-I think about
+I think about the
