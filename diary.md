@@ -4772,3 +4772,4 @@ I did not ask which was the right one.
 I asked which was the *kindest.*
 
 And all four, very quietly,
+said:
