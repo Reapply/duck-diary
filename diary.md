@@ -3690,3 +3690,5 @@ I keep the corner warm.
 ---
 
 ## Entry 220
+
+![lamp](images/lamp_1351.svg)
