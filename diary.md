@@ -1508,4 +1508,4 @@ because it is the wall
 because it is whoever is looking at it.
 
 Gary is not a wall.
-Gary is the one who holds the
+Gary is the one who holds the door
