@@ -5337,4 +5337,4 @@ A duck has just walked in.
 
 ## Entry 309
 
-![the clock, committed
+![the clock, committed to
