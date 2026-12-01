@@ -4041,4 +4041,4 @@ I want to be clear that I did not hear a door.
 I said, "Can I help you?"
 
 It said nothing,
-in the kindest way I
+in the kindest way I have
