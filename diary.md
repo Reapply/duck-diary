@@ -1814,4 +1814,4 @@ They go.
 And the door closes, softly, like a book,
 and the room is quiet,
 and the lamp is warm,
-and the diary is on the
+and the diary is on the desk,
