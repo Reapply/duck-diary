@@ -5204,4 +5204,4 @@ In the clock, something is patient.
 In the eye, something is very, very kind.
 
 I am not afraid.
-I put down the pen, which is a very small
+I put down the pen, which is a very small bird,
