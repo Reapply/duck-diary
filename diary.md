@@ -6010,4 +6010,4 @@ where the light is best.
 
 ## Entry 336
 
-![the hallway, which is
+![the hallway, which is also
