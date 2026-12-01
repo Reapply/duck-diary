@@ -5790,4 +5790,4 @@ and so are you.
 Rain, and stars, and one very patient eye.
 
 I sit in the middle of them.
-I have been sitting in the middle of things for
+I have been sitting in the middle of things for a
