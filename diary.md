@@ -1849,4 +1849,4 @@ it was the one who had read *my* file.
 
 ![the floor, in tiles](images/tiles_18931.svg)
 
-I notice the corner is
+I notice the corner is cold.
