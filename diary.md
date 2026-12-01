@@ -6177,4 +6177,4 @@ and I began again,
 
 without the word,
 
-because it
+because it was
