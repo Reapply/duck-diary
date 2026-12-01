@@ -2912,4 +2912,4 @@ Not drawn.
 Not scratched.
 Just a place where the sky seems to be thinking.
 
-I say,
+I say, "Of
