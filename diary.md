@@ -2605,4 +2605,4 @@ because I could not bear to let it fall.
 
 "Yes," says the first duck.
 
-"Gary was always going
+"Gary was always going to
