@@ -2507,3 +2507,5 @@ the one the room makes
 when it is deciding to be a room:
 
 *yes.*
+
+*yes.*
