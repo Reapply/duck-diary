@@ -1783,4 +1783,4 @@ until they are ready.
 
 ## Entry 111
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_62407.svg)
