@@ -5110,4 +5110,4 @@ It looked at me with one dark, round, entirely trustworthy eye
 and left a feather on the desk,
 which is a duck's way of signing something.
 
-I want to be clear that I did not
+I want to be clear that I did not hear
