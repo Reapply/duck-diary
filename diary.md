@@ -2110,4 +2110,4 @@ I do not read over its shoulder.
 
 ## Entry 126
 
-![a duck, as best the pen
+![a duck, as best the pen could
