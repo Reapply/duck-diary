@@ -4992,3 +4992,5 @@ I think it has been waiting for someone to draw it.
 ![the rooms, one of them lit](images/rooms_43086.svg)
 
 ![the form, already filled in](images/form_63939.svg)
+
+![the
