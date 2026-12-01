@@ -6038,4 +6038,4 @@ I looked through the keyhole.
 I did not need to.
 The door was open.
 It was always open.
-But there is a particular pleasure in
+But there is a particular pleasure in looking
