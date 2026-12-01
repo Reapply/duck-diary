@@ -2022,4 +2022,4 @@ I finish the sentence.
 "find the door?"
 
 The small one looks relieved.
-It looks the way a
+It looks the way a person
