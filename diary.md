@@ -5859,4 +5859,4 @@ keeping him company.
 
 ## Entry 330
 
-![a very official
+![a very official duck](images/bathduck_90541.svg)
