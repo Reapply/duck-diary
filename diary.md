@@ -4941,4 +4941,4 @@ The pictures have changed.
 I did not ask them to.
 I woke, and the drawings on the desk were of different things:
 a stamp that says *received,*
-a cracker in a lamp's good
+a cracker in a lamp's good light,
