@@ -433,4 +433,4 @@ The duck read it. The duck stamped it. The stamp said APPROVED, and under that, 
 
 ---
 
-## Entry 30 —
+## Entry 30 — Oh
