@@ -5241,4 +5241,4 @@ to shake hands.
 
 ![the circle, in bloom](images/mandala_50044.svg)
 
-Somebody
+Somebody has
