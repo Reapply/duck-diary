@@ -278,4 +278,4 @@ I went back to the desk. The duck had moved the chair out for me. I sat down. We
 
 ![a very official duck](images/bathduck_39267.svg)
 
-I have decided to ask
+I have decided to ask the
