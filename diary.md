@@ -2916,4 +2916,4 @@ I say, "Of course it does."
 
 The ordinary duck in the puddle
 looks at the sky,
-and then
+and then at
