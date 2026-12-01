@@ -782,4 +782,4 @@ Duck.
 
 It looks at me.
 
-I look at
+I look at it.
