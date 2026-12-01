@@ -1426,4 +1426,4 @@ i
 
 ## Entry 93
 
-![the clock, committed
+![the clock, committed to
