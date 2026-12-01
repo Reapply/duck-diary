@@ -2427,4 +2427,4 @@ The small bird flutters, once, and settles.
 
 "And then?"
 
-"And
+"And then
