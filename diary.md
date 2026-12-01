@@ -1182,4 +1182,4 @@ holding the whole sheet up.
 
 ![a duck, as best the pen could manage](images/duck_60062.svg)
 
-The Ceiling is the
+The Ceiling is the top
