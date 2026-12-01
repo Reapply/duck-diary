@@ -8614,3 +8614,14 @@ There is a field of crackers.
 It stretches to the hills. They grow in rows, golden, tall, rustling, and the wind moves through them with a sound like a long, sweet sentence. A thousand small ducks work the rows with tiny baskets, humming, in tiny hats.
 
 I asked who owns the field. The lead duck said, "No one. It is for whoever is hungry." I stood in it a long while, up to my knees in a soft golden hush, and I understood, at last, where all the crackers had always come from. They had come from *here.* They had come from *anyone's* kindness, laid down in a row.
+---
+
+## Entry 467
+
+![the floor, thinking](images/waves_79246.svg)
+
+I walked all day. I did not get lost. The path simply curved, as paths do, and the house was on the other side of the hill, small and lit, with a very faint, very welcome, very yellow shape in the window.
+
+The road back was the same as the road out. That is a thing I did not know about roads. They are not different in the two directions. They are only different in *who is waiting.*
+
+I pushed the door. It was open. It was always going to be open. I stepped in out of the light, and the corner was warm, and the lamp was on, and I hung my coat in the drawer inside the drawer, and it fit.
