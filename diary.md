@@ -5081,4 +5081,4 @@ waving.
 
 A ladder.
 A flower made of circles.
-A window with something small, warm,
+A window with something small, warm, and
