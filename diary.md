@@ -4236,3 +4236,5 @@ Five staircases.
 I take the middle one.
 It does not matter which.
 They all go to the same lamp.
+
+---
