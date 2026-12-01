@@ -9503,3 +9503,12 @@ I was alarmed for a full second. Then I noticed that every single one of them wa
 The clock has stopped being upright. It is melting, very gently, off the wall, over the sill, in a long gold drip, and it looks *so relieved.* It has been holding itself round for four hundred and fifty entries. Now it simply lets go. The numbers slide. The hands droop like two tired ferns. A single minute drips off the bottom and lands in the cup, and I drink it, and it tastes of toast.
 
 It is no particular time. It is *the shape of an afternoon.* I have placed a small saucer beneath it to catch the hours. I am told the ducks will be using them for soup.
+---
+
+## Entry 546
+
+![the hallway, narrowing toward a small lit door](images/hallway_99403.svg)
+
+I took the staircase tonight and it went somewhere *impossible.* Every step turned a little, and every turn was a little more, and I spiralled in through a hundred nested squares, each one slightly smaller and slightly brighter, until I was standing in the middle of a room that was *inside the previous room,* and the one inside that, and so on, down to a single, very small, very lit door.
+
+I put my hand on it. It was warm. It opened inward, and I was holding a cracker, in the first room, on the first Tuesday, at the very beginning, and there, in the corner, was a duck, who looked at me and said nothing, in a way that implied *finally.*
