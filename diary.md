@@ -2119,4 +2119,4 @@ It looks at me.
 "What happens now?" it asks.
 
 I think about everything.
-The Tuesdays. The circle. The drawer. The outside
+The Tuesdays. The circle. The drawer. The outside that
