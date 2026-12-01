@@ -1250,3 +1250,5 @@ the duck is the direction.
 ---
 
 ## Entry 80
+
+![the
