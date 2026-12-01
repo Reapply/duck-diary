@@ -5919,3 +5919,4 @@ I said, "Can I help you?"
 
 And the duck, for the first time in all these pages,
 looked at the diary instead of at me,
+and
