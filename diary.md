@@ -4784,4 +4784,4 @@ said: *yes.*
 
 ![an inkblot Gary would call architecture](images/inkblot_95453.svg)
 
-![the
+![the pen,
