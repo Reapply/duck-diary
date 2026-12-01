@@ -4228,3 +4228,5 @@ when someone starts, without warning, to sing.
 ![the staircase](images/spiral_8051.svg)
 
 ![the hallway, which is also you](images/maze_14537.svg)
+
+![the
