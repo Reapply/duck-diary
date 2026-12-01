@@ -5942,4 +5942,4 @@ it stayed.
 
 The duck has left a feather on the desk.
 
-I have been told this is how a duck
+I have been told this is how a duck signs
