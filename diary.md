@@ -5923,4 +5923,4 @@ and read it,
 all of it,
 every line, every picture, every footstep,
 with its head tilted,
-while I
+while I sat
