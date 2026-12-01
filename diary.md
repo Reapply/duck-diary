@@ -1953,4 +1953,4 @@ We sit in the lamp.
 
 Two people and a lamp is a perfectly good office.
 Two people and a lamp is, if you think about it,
-how
+how every
