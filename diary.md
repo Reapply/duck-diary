@@ -3412,4 +3412,4 @@ while you were pretending to be asleep.
 
 ![the lamp, leaning in](images/lamp_30614.svg)
 
-The lamp is
+The lamp is waiting
