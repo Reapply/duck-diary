@@ -4377,4 +4377,4 @@ The circle opens.
 Not like a door.
 Like an eye.
 Like a very large, patient eye
-that has been
+that has been watching
