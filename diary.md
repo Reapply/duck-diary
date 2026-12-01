@@ -2275,3 +2275,5 @@ Brenda says, from a very long way inside the wall:
 ## Entry 134
 
 ![the lamp, leaning in](images/lamp_67816.svg)
+
+He
