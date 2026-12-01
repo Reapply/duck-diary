@@ -515,4 +515,4 @@ I did not leave. I want to be precise about this. I stepped through the door and
 
 Not drawn. Not scratched. Just a place where the sky seemed to be thinking.
 
-I went
+I went back
