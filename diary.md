@@ -3472,4 +3472,4 @@ who had finally stopped needing it to make sense.
 ## Entry 202
 
 I find a picture on the desk.
-I did not draw
+I did not draw it.
