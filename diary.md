@@ -5471,4 +5471,4 @@ Gary has asked to say something.
 
 I said, "Go on."
 
-He said, "I would like to apologize for the
+He said, "I would like to apologize for the factory."
