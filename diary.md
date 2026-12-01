@@ -3601,4 +3601,4 @@ down
 He has turned around.
 
 I do not know what that means.
-I think it means someone has
+I think it means someone has walked
