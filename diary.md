@@ -6255,4 +6255,4 @@ or the corner where the light lands
 and the cat, or the duck, or you,
 ends up.
 
-That
+That is
