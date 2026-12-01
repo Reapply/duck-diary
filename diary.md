@@ -705,3 +705,5 @@ I'm still here.
 ## Entry 49 — The Handwriting
 
 ![the lamp, leaning in](images/lamp_7399.svg)
+
+The
