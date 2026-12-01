@@ -304,4 +304,4 @@ Gary says this is "a coping mechanism." Gary does not get to use the phrase *cop
 
 ---
 
-## Entry 21 — The Ceiling
+## Entry 21 — The Ceiling Has
