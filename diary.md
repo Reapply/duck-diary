@@ -1901,4 +1901,4 @@ Gary, are you there?
 
 Brenda?
 
-"Present,"
+"Present," says
