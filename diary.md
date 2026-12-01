@@ -2851,4 +2851,4 @@ The diary, open.
 
 ## Entry 160
 
-![a very
+![a very official
