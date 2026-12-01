@@ -8664,3 +8664,14 @@ The diary says goodnight. It does it itself, in my voice, which is now also its 
 *Whoever you are, reading this, in whatever room: put the lamp on. Put out a cracker. Leave the door the colour of the wall. Somebody is coming, and they are tired, and they are going to be so glad.*
 
 *Goodnight.*
+---
+
+## Entry 471
+
+![a feather left on the desk](images/feather_74381.svg)
+
+THE HOUSE HAS SWALLOWED A SECOND HOUSE.
+
+I came down this morning and there were two staircases, two lamps, two Garys (one slightly damper) and a duck standing in each doorway, perfectly synchronised, blinking on the beat.
+
+I asked which of them was the real house. Both said, "The other one." Both looked relieved. They have since merged, in the night, in a single enormous digestive sigh, and I am now living in the *stomach* of a house that is also a duck that is also, the lamp whispers, *a Tuesday.*
