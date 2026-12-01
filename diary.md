@@ -3781,4 +3781,4 @@ I say: *look how patient it is.*
 
 ## Entry 229
 
-![a
+![a ladder,
