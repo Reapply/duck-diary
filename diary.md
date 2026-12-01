@@ -5129,4 +5129,4 @@ and you were expected.
 
 ![the form, already filled in](images/form_26062.svg)
 
-![the drawer inside
+![the drawer inside the
