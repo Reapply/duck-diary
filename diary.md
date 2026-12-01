@@ -1151,4 +1151,4 @@ pages are turned.
 
 ## Entry 74
 
-![the lamp,
+![the lamp, leaning
