@@ -5097,3 +5097,5 @@ and they are.
 ![a very official duck](images/bathduck_27652.svg)
 
 ![the lamp, or possibly an eye](images/eye_44769.svg)
+
+![a
