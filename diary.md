@@ -5440,4 +5440,4 @@ and began again.
 
 ![a moon, for the night shift](images/moon_57331.svg)
 
-![the
+![the floor,
