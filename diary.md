@@ -2663,4 +2663,4 @@ I stand.
 
 The chair, which has held so much, lets me go without a sound.
 
-I walk to
+I walk to the
