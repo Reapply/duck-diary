@@ -2668,4 +2668,4 @@ I put my hand on Gary.
 He is warm.
 He is *so* warm.
 
-"Thank
+"Thank you,"
