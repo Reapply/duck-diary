@@ -4563,4 +4563,4 @@ It has never made anything before.
 It is astonished.
 
 I am astonished too.
-I had forgotten that you can leave a mark just by
+I had forgotten that you can leave a mark just by walking,
