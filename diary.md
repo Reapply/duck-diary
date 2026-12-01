@@ -300,4 +300,4 @@ I am aware, and I am choosing to continue, because stopping would mean sitting i
 
 So I'll keep going. Down and down, around and around, the way the floor does when I stare at it too long. If this is a spiral, it's a very organized one. It has *headings.*
 
-Gary says this is "a coping mechanism." Gary does not get to use the phrase *coping mechanism.* Gary is
+Gary says this is "a coping mechanism." Gary does not get to use the phrase *coping mechanism.* Gary is a
