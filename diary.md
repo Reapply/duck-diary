@@ -1507,4 +1507,4 @@ The door is the color of the wall
 because it is the wall
 because it is whoever is looking at it.
 
-Gary
+Gary is
