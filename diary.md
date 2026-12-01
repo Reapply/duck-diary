@@ -4901,4 +4901,4 @@ The ducks go out through one door
 and come back through the other.
 
 I used to think that was a contradiction.
-I used to think a thing was either coming or
+I used to think a thing was either coming or going.
