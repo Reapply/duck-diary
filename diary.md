@@ -211,3 +211,5 @@ The Gradle has been very quiet about this. The Gradle is a bureaucratic deity, a
 The duck is sitting in the exact center of the floor. The floor, I notice, has a faint circle on it. I have lived here a long time and I have never seen the circle.
 
 ---
+
+##
