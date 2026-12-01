@@ -200,4 +200,4 @@ There. That's out of my system. Anyway, the lamp is staring at me.
 
 ## Entry 14 — The Duck Has Moved
 
-![a very official
+![a very official duck](images/bathduck_47528.svg)
