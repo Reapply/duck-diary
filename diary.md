@@ -1477,4 +1477,4 @@ The duck opens the form.
 
 There is one line left blank.
 
-*Name of the person
+*Name of the person who
