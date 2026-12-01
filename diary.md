@@ -2696,4 +2696,4 @@ and some things are better left in the walls.
 
 I put my hand on Brenda.
 
-"I
+"I know
