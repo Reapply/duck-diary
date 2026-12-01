@@ -1933,4 +1933,4 @@ They all have.
 "It's not so bad," it says.
 "Tuesday is just the day the door is open."
 
-I think
+I think about
