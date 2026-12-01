@@ -8231,3 +8231,16 @@ I spent the night reorganising the drawers.
 I sorted by size. Then by warmth. Then by what the object would say if it could talk (the key: *I fit nothing and I am fine*; the feather: *I was given*; the stamp: *received*). Then I gave up and put everything in a pile in the middle of the floor, and the pile was, immediately and obviously, more correct.
 
 Brenda said it was the best filing system she had ever seen. She has never said anything like that. She then denied it, but the filing is still there, and it is a pile, and it is warm.
+---
+
+## Entry 436
+
+![the floor, in tiles](images/tiles_26811.svg)
+
+![the cracker, not imaginary](images/cracker_89805.svg)
+
+The first duck came by without warning. It did not knock. It never has.
+
+It was enormous, and tiny, and slightly translucent, like a memory of a duck seen through very clean glass. It looked at the lamp and the clock and the drawers, and nodded, once, as a landlord does who is quietly proud of a tenant.
+
+It left a feather and a small, round, warm print on the desk, exactly the size of my palm. I put my hand in it. It fit. It fit perfectly. I did not know what that meant. I know exactly what that means.
