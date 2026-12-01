@@ -1783,4 +1783,4 @@ until they are ready.
 
 ## Entry 111
 
-![a duck,
+![a duck, as
