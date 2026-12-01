@@ -68,4 +68,4 @@ I am declaring Tuesday illegal. Effective immediately. Nobody has objected, but 
 
 The cracker is gone.
 
-I gave the duck a cracker in Entry 1. I did not see it eat the
+I gave the duck a cracker in Entry 1. I did not see it eat the cracker.
