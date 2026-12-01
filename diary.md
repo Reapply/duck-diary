@@ -6187,4 +6187,4 @@ It was only ever
 
 ## Entry 343
 
-![the pen, which is
+![the pen, which is a
