@@ -6214,4 +6214,4 @@ and the shelf, I noticed, was already warm.
 ![a moon, for the night shift](images/moon_15932.svg)
 
 Night.
-The grid of rooms is dark, except
+The grid of rooms is dark, except for
