@@ -3192,4 +3192,4 @@ a
 
 ## Entry 188
 
-![a
+![a keyhole,
