@@ -4072,4 +4072,4 @@ by somebody who meant to come back.
 
 I think it was the pen.
 
-I think the
+I think the pen
