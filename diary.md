@@ -758,4 +758,4 @@ i think it says
 
 *(It's always been Tuesday.)*
 
-*(Come in. The door is
+*(Come in. The door is the
