@@ -2805,4 +2805,4 @@ It is also, I realize, the only name that was ever needed.
 
 I turn the card over.
 
-On the back, very
+On the back, very small:
