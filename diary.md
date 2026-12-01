@@ -1676,4 +1676,4 @@ It sounds like a load-bearing sentence.
 
 "I haven't said it."
 
-"It involves a
+"It involves a factory."
