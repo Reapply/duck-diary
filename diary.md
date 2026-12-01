@@ -5960,4 +5960,4 @@ so as not to disturb anything that is sleeping.
 
 ![an inkblot Gary would call architecture](images/inkblot_47929.svg)
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_23208.svg)
