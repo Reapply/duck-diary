@@ -1949,4 +1949,4 @@ to a load-bearing wall.
 ![the lamp, as seen by the lamp](images/sunburst_89933.svg)
 
 We do not talk after that.
-We sit in
+We sit in the
