@@ -4,4 +4,4 @@
 
 ---
 
-## Entry 1 — The
+## Entry 1 — The Duck
