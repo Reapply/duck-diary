@@ -2769,4 +2769,4 @@ Not covered in duck.
 Made of duck.
 The Ceiling is a very large duck.
 It does not speak.
-It chairs the review board with great
+It chairs the review board with great dignity
