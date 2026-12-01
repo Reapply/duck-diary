@@ -4873,4 +4873,4 @@ the way a story finds the person who needs it.
 
 ![the lamp](images/lamp_60143.svg)
 
-![the circle,
+![the circle, in
