@@ -9261,3 +9261,14 @@ And you came in.
 IT IS RAINING DUCKS.
 
 Small ones. Gentle ones. They fall past the window in a long, soft, yellow drizzle, each one landing, with a tiny *pap,* on the lawn, and standing up, and shaking off, and walking, very seriously, toward the door. There is a queue. I have put out forty crackers. I am going to need a bigger corner.
+---
+
+## Entry 520
+
+![an inkblot Gary would call architecture](images/inkblot_98954.svg)
+
+![the rooms, one of them lit](images/rooms_14185.svg)
+
+The lamp has had a baby lamp.
+
+It is the size of a thumb. It is very shy. It sits on the desk beside its mother and leans, very slightly, in the wrong direction, and its mother leans the other way to correct it, and the two of them, so very gently, end up leaning at each other, which is how all light begins.
