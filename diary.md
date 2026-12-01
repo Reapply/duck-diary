@@ -667,3 +667,5 @@ I'd like to be clear that I did not *shrink.* The drawer *welcomed me.* There is
 The duck is standing over the open drawer. It looks enormous from here. It's looking down at me with great tenderness and, I think, a little pride.
 
 It said, "Almost."
+
+---
