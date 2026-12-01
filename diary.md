@@ -75,3 +75,5 @@ Possibility two: Gary ate it. (Gary is a wall. Gary has no mouth. This is exactl
 Possibility three: there was never a cracker, and I have been giving the duck imaginary crackers this entire time, and the duck has been too polite to say.
 
 I am leaning toward three. I feel like an idiot, and the duck feels sorry for me, and that is the worst part.
+
+---
