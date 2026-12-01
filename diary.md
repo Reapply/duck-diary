@@ -5343,4 +5343,4 @@ A duck has just walked in.
 
 I would like to record a small piece of news.
 
-Nobody is taking credit for this
+Nobody is taking credit for this diary.
