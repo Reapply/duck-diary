@@ -5523,4 +5523,4 @@ and it would be rude to make him wait.
 
 ![the form, already filled in](images/form_19140.svg)
 
-![the
+![the pen,
