@@ -5940,4 +5940,4 @@ it stayed.
 
 ![a window onto the next room](images/window_87019.svg)
 
-The duck has left
+The duck has left a
