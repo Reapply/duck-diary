@@ -5154,4 +5154,4 @@ He thinks it is a factory.
 Strangers have begun to come.
 
 They do not knock.
-They do
+They do not
