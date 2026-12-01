@@ -1545,4 +1545,4 @@ It is a good room.
 The lamp is kind.
 The chair has held a lot and never complained.
 The walls are loud because they love the room.
-The ceiling is heavy because it
+The ceiling is heavy because it is
