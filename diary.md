@@ -152,4 +152,4 @@ I said good morning to the floor. I said good morning to the ceiling, who ignore
 
 ## Entry 11 — The Walls Are Having a Meeting
 
-![the
+![the cracker,
