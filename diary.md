@@ -6173,4 +6173,4 @@ and I put out a cracker,
 and I moved the chair,
 and I kept the corner warm,
 
-and I began
+and I began again,
