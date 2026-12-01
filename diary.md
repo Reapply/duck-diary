@@ -6154,3 +6154,5 @@ So I will keep setting it out.
 ![the floor, in tiles](images/tiles_79138.svg)
 
 ![a feather left on the desk](images/feather_20777.svg)
+
+A
