@@ -3821,4 +3821,4 @@ There are so many lamps.
 
 They are all the same lamp.
 
-![the
+![the lamp,
