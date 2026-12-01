@@ -1609,4 +1609,4 @@ someone begins to hum.
 
 ![the lamp, leaning in](images/lamp_93114.svg)
 
-They are looking at
+They are looking at the
