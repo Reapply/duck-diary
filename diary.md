@@ -752,4 +752,4 @@ i think it says
 
 *A duck has walked into your room.*
 
-*It has
+*It has a
