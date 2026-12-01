@@ -3459,4 +3459,4 @@ We laugh until the walls stop humming and start laughing too,
 Gary like a landslide,
 Brenda like a drawer being quietly opened,
 the Ceiling like dust falling in slow gold confetti,
-the lamp
+the lamp flickering
