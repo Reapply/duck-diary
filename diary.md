@@ -6100,4 +6100,4 @@ when something is happy in it.
 And the stamp, which hangs on the wall now,
 which has hung there since the first night,
 which has said the same word through every single page,
-looks,
+looks, for
