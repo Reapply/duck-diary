@@ -3670,4 +3670,4 @@ There are a lot of doors.
 
 I was wrong.
 
-There was
+There was never
