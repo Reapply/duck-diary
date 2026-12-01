@@ -2745,4 +2745,4 @@ is a very comfortable thing to be.
 The first duck lies down beside me.
 
 It is bigger than I thought.
-It is smaller than
+It is smaller than I
