@@ -198,4 +198,4 @@ There. That's out of my system. Anyway, the lamp is staring at me.
 
 ---
 
-## Entry 14 —
+## Entry 14 — The
