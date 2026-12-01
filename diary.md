@@ -1964,4 +1964,4 @@ how every office began.
 Time does the thing it does here.
 
 It does not pass.
-It
+It pools.
