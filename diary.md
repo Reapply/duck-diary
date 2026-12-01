@@ -3977,4 +3977,4 @@ He is in it.
 
 ![a very official duck](images/bathduck_15922.svg)
 
-He
+He is
