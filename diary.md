@@ -1291,4 +1291,4 @@ on a very large table.
 
 ![a duck, as best the pen could manage](images/duck_54258.svg)
 
-I
+I am
