@@ -5081,4 +5081,4 @@ waving.
 
 A ladder.
 A flower made of circles.
-A window with
+A window with something
