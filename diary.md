@@ -5062,4 +5062,4 @@ At the end of it, a view.
 Mountains.
 Far off.
 Quiet.
-The
+The outside,
