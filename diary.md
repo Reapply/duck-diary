@@ -5297,4 +5297,4 @@ The hallway goes on.
 I follow it, a cracker in my hand,
 leaving small crumbs behind me,
 not so that I can find my way back,
-but so that whoever comes
+but so that whoever comes next
