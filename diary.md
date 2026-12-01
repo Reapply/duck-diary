@@ -2157,4 +2157,4 @@ It ends when somebody is ready.
 
 ## Entry 129
 
-![a
+![a door
