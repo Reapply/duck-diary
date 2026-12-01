@@ -8928,3 +8928,14 @@ The staircase has become a river. It flows down, very slowly, in a long, soft, g
 I stepped in. It came to my knees. It was warm. It was the temperature of being forgiven. I let it take me, down, down, around the curve, past every landing, past every entry I have ever written, each one a little lit window on the bank, with a figure at a desk, writing, with a lamp on.
 
 I waved to all of them. They all waved back. I was, I think, floating. I am writing this on a raft the size of a page, in a soft golden current, going somewhere I have never been, with a duck at the helm.
+---
+
+## Entry 493
+
+![the floor, thinking](images/waves_98760.svg)
+
+THE DUCKS HAVE STARTED A BAND.
+
+They rehearse in the east wall, at night, with instruments made of cracker tins and feathers and the long, hollow note of Gary. Their first single is called *Pap Pap Pap* and consists of one repeating, joyous, perfectly in-tempo *pap.* Their second is called *Mind The Step.* It was written by a wall and it is devastating.
+
+I have been appointed manager. My duties are to stand at the door with a cracker, and say nothing, kindly, and to make sure the lamp is lit for the encores. We have no fans. We have *every duck that ever lived,* in the dark, clapping softly with their wings.
