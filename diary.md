@@ -2002,4 +2002,4 @@ I want to be clear that I did not hear a door.
 It was there.
 
 It was very small.
-It was so small that for a moment I
+It was so small that for a moment I thought
