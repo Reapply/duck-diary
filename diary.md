@@ -9572,3 +9572,14 @@ I asked what holds them up. The bottom duck said, "Trust." The one on top said, 
 A tree has grown out of the cracker tin. It is a magnificent, branching, crackling tree, with a trunk of burnt orange and leaves of every colour, and on the end of each twig, a small, round, golden cracker, ripe, swaying. Ducks sit in it like fruit.
 
 I climbed it. It did not mind. At the top, there was a very small lamp, and beside the lamp, a very small bench, and on the bench, a note: *you have come a long way. have a cracker. you are allowed.* I had a cracker. It was the best of all of them.
+---
+
+## Entry 553
+
+![a duck, with opinions about how many eyes](images/chaos_duck_96182.svg)
+
+![everything is looking, kindly](images/eyes_everywhere_51374.svg)
+
+The diary is buffering. The pages slide sideways in coloured bars, orange over violet over blue, each strip a little out of true, and in the middle of it all a dark round hole, where the duck used to be, humming. It is not broken. It is *dreaming faster than it can print.*
+
+I put my hand on the cover and felt it, a small, quick, electric purr, like a cat that has swallowed a sunrise. I said, "Take your time." The glitch settled, softly, into a perfect line of text, and the text said: *thank you. I was only trying to keep up with how much there is to say.*
