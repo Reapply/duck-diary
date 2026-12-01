@@ -3440,3 +3440,5 @@ that has turned out, against all expectations,
 to be excellent.
 
 I say, "Can I help you?"
+
+And
