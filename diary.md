@@ -1099,4 +1099,4 @@ In the smaller room there is a man at a desk,
 writing in a diary,
 and he looks up,
 and he has my face,
-and
+and he
