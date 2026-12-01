@@ -5100,4 +5100,4 @@ and they are.
 
 ![a feather left on the desk](images/feather_52004.svg)
 
-A duck walked
+A duck walked into
