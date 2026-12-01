@@ -2607,4 +2607,4 @@ because I could not bear to let it fall.
 
 "Gary was always going to build a factory."
 
-"He was the part of you that
+"He was the part of you that wanted
