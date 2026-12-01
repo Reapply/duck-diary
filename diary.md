@@ -784,4 +784,4 @@ It looks at me.
 
 I look at it.
 
-We
+We look.
