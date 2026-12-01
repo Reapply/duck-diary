@@ -3056,4 +3056,4 @@ duck
 
 ## Entry 171
 
-![a very far-off
+![a very far-off outside](images/mountains_59766.svg)
