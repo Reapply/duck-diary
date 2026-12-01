@@ -4203,4 +4203,4 @@ and found it *delightful.*
 
 ![a ladder, going somewhere](images/ladder_16387.svg)
 
-![a very far-off
+![a very far-off outside](images/mountains_84013.svg)
