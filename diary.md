@@ -1314,4 +1314,4 @@ down
 
 and the down is warm,
 and the down is a room,
-and in the room, a
+and in the room, a lamp,
