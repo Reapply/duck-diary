@@ -4150,3 +4150,5 @@ or you.
 ## Entry 253
 
 ![the rooms, one of them lit](images/rooms_33254.svg)
+
+I
