@@ -2124,4 +2124,4 @@ The staircase of ducks.
 The form, which is a courtesy.
 
 "Now," I say,
-"you decide whether to go
+"you decide whether to go or
