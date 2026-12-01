@@ -2055,4 +2055,4 @@ A name is for what you give.
 
 I say it back to them once,
 quietly,
-so they can
+so they can hear
