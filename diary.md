@@ -3979,4 +3979,4 @@ He is in it.
 
 He is also leaving.
 
-These
+These are
