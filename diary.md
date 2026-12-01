@@ -994,4 +994,4 @@ I want to be clear that I did not hear a door.
 It was there.
 
 It was there the way the next word is there,
-before the pen
+before the pen has
