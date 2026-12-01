@@ -4552,4 +4552,4 @@ Nobody has ever lived either of them.
 
 ![a very official duck](images/bathduck_69351.svg)
 
-The new duck
+The new duck takes
