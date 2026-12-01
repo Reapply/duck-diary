@@ -5077,4 +5077,4 @@ waving.
 
 ![the circle, in bloom](images/mandala_63458.svg)
 
-![a window onto the
+![a window onto the next
