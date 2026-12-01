@@ -4050,3 +4050,5 @@ and we began again.
 ---
 
 ## Entry 247
+
+![the
