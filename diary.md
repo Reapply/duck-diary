@@ -5481,4 +5481,4 @@ I said, "I know, Gary."
 
 He said, "I only wanted something to be built."
 
-I looked
+I looked at
