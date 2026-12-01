@@ -1811,4 +1811,4 @@ They go.
 *pap.*
 *pap.*
 
-And the door
+And the door closes,
