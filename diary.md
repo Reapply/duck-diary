@@ -9618,3 +9618,14 @@ I asked the house why. It said nothing, leaning. Then, very quietly, from the wa
 The official portrait of the household has been unveiled. It is a single duck, with seven eyes, three beaks, and a wing growing out of its head, in a gold frame, above the fireplace.
 
 I asked who it is meant to be. Gary: "Me." Brenda: "Me." The lamp: "Me, and also you." The Ceiling, from a great height: "*all of us. obviously.*" I looked at it for a long time, and every one of its eyes looked back, and I felt, very clearly, *seen,* in the exact way I have always wanted and never had the word for.
+---
+
+## Entry 557
+
+![the wind, written down](images/flowfield_95014.svg)
+
+![the afternoon, in pieces](images/shards_37262.svg)
+
+There is a pattern on today's Tuesday. It is made of thousands of fine, silvery lines, laid over each other at slightly different angles, and where they cross, a slow, drifting, ghostly watermark of diamonds, which moves when I do.
+
+It is not on the day. It is *between the lines.* It is what the lines make when they agree. I walked through it all afternoon, in a daze, with a cup of tea, with a duck on each shoulder, and the pattern walked with me, and shimmered, and was, I think, the most *accurate* thing I have ever seen.
