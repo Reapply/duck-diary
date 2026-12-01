@@ -2175,4 +2175,4 @@ the small one stands.
 
 ## Entry 130
 
-![the
+![the cracker,
