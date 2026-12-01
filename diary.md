@@ -4737,3 +4737,5 @@ The sleeves know how far to go.
 ![a very far-off outside](images/mountains_81046.svg)
 
 ![the staircase](images/spiral_84060.svg)
+
+![footsteps](images/footsteps_94904.svg)
