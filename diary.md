@@ -4755,4 +4755,4 @@ in the company of a duck.
 
 ## Entry 283
 
-![a keyhole, for a door that was never
+![a keyhole, for a door that was never locked](images/keyhole_62059.svg)
