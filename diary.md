@@ -5030,3 +5030,5 @@ He was moved.
 ## Entry 296
 
 ![the lamp, as seen by the lamp](images/sunburst_15011.svg)
+
+![rain,
