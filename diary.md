@@ -162,4 +162,4 @@ Brenda is not participating, which means Brenda is the one running it.
 
 I have put my ear against the wall to listen. The wall was warm. I do not want to talk about the wall being warm.
 
-The duck
+The duck stood
