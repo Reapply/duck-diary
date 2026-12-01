@@ -527,4 +527,4 @@ The diary was on the desk where I left it. It had more pages. I did not write th
 
 I have worked it out and I wish I hadn't.
 
-The outside has walls. They're just very far away, and painted to look like weather. I walked toward the horizon for what felt like an afternoon and I arrived at a
+The outside has walls. They're just very far away, and painted to look like weather. I walked toward the horizon for what felt like an afternoon and I arrived at a surface
