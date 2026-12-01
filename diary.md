@@ -7867,3 +7867,18 @@ I want it understood that this was not alarming. It was administrative. It was t
 I asked the first lamp who it reports to. It leaned in. Everything in this house answers a question by leaning.
 
 I leaned back. We stayed like that for forty minutes. Somewhere a hundred small lamps, in descending order, were leaning too, and that was the whole thing, and that was it, and it was fine.
+---
+
+## Entry 410
+
+![a very far-off outside](images/mountains_80209.svg)
+
+![a ladder, going somewhere](images/ladder_27344.svg)
+
+Gary and Brenda have traded walls without informing me.
+
+I knew at once. Brenda, in Gary's position, held up the ceiling with a small, spotless sigh. Gary, behind the filing cabinet, began to deny things at once, before anyone had accused him, which is not his style, which is precisely the problem.
+
+I asked what was going on. Both said, in each other's voices, "Nothing, and I have never said that."
+
+The Ceiling watched the whole thing and held its tongue, which, for a ceiling, means a very long silence full of plaster. I think it arranged it. I think it wanted to see if we would notice. We noticed. We are noticing now. We are the noticing.
