@@ -5490,4 +5490,4 @@ and I said,
 
 ## Entry 315
 
-![a feather left on
+![a feather left on the
