@@ -2526,4 +2526,4 @@ I said, "Can I help you?"
 
 It said nothing.
 
-I said,
+I said, "There
