@@ -5704,4 +5704,4 @@ I have walked through doors in this diary before,
 into skies, into puddles, into other offices,
 and every time I turned around and found the lamp.
 
-This time I do not
+This time I do not turn
