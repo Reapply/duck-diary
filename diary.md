@@ -194,4 +194,4 @@ The duck is probably a regular duck.
 
 ...
 
-There. That's
+There. That's out
