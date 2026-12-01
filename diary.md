@@ -5847,4 +5847,4 @@ It was only Tuesday.
 
 I read the old entries tonight.
 
-The
+The early
