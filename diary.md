@@ -2969,4 +2969,4 @@ say the only thing I have ever been able to say:
 Entry one hundred.
 
 I did not think I would reach it.
-I did not think there were
+I did not think there were numbers
