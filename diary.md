@@ -1837,4 +1837,4 @@ It had a coat on, though there was no weather.
 It looked at me the way an inspector looks at a restaurant
 it has been to before.
 
-I said,
+I said, "Can
