@@ -2568,4 +2568,4 @@ I think about the circle.
 I think about the Tuesdays.
 I think about Gary, and the factory, and the door.
 
-"Who built the office?" I
+"Who built the office?" I ask.
