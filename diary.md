@@ -5576,4 +5576,4 @@ Come in.
 
 ## Entry 318
 
-![a stamp
+![a stamp of
