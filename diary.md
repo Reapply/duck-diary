@@ -3123,3 +3123,5 @@ want
 ![the lamp, as seen by the lamp](images/sunburst_28434.svg)
 
 to
+
+---
