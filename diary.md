@@ -2245,4 +2245,4 @@ That is the only way it has ever worked.
 
 ## Entry 132
 
-![a duck, as best the pen
+![a duck, as best the pen could
