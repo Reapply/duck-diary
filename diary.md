@@ -627,3 +627,5 @@ I did not step in. I wrote down that I did not step in. I am going to keep writi
 ![a duck, as best the pen could manage](images/duck_39434.svg)
 
 I have decided something about the spiral.
+
+It
