@@ -202,4 +202,4 @@ There. That's out of my system. Anyway, the lamp is staring at me.
 
 ![a very official duck](images/bathduck_47528.svg)
 
-It has
+It has moved
