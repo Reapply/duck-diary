@@ -2853,4 +2853,4 @@ The diary, open.
 
 ![a very official duck](images/bathduck_55861.svg)
 
-I
+I open
