@@ -3752,4 +3752,4 @@ The door is open.
 
 A duck walked into my room today.
 
-![the pen, which is a
+![the pen, which is a very
