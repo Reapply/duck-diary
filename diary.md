@@ -7279,3 +7279,54 @@ I do not think it is following me.
 I think we are walking the same hallway,
 the way two people do
 who have long since stopped needing to say where they are going.
+
+---
+
+## Entry 386
+
+![a moon, for the night shift](images/moon_81880.svg)
+
+![the hallway, which is also you](images/maze_94022.svg)
+
+The hallway is longer at night.
+
+It is not a fear. It is a courtesy.
+It is the house, making room
+for everything you might want to think about
+on the way to bed.
+
+I walked its whole length tonight.
+I thought about the first page,
+and the lamp on trial,
+and the staircase of ducks,
+and the door that was never a door,
+and I arrived at the end of it
+with nothing left to carry,
+and the end of the hallway was the same room,
+and the lamp was on.
+
+---
+
+## Entry 387
+
+![a stamp of some kind of approval](images/stamp_23567.svg)
+
+![the drawer inside the drawer](images/drawers_36551.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I put the diary in the drawer inside the drawer.
+I did it gently.
+I did it the way you put a sleeping child into a bed.
+
+And on the cover, in the dark, a small red stamp
+came down without anyone holding it:
+
+*received.*
+
+And the drawer closed.
+And the house breathed.
+And somewhere a lamp stayed on
+for whoever would open it next.
