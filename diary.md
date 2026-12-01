@@ -1418,4 +1418,4 @@ it is
 
 ## Entry 92
 
-![a stamp
+![a stamp of
