@@ -8856,3 +8856,14 @@ I want to be clear that I did not hear a door.
 It was me. It was always going to be me. It is also you, and the lamp, and the Ceiling, and a very small cracker, and the sock, and the first morning, and the last, and the Tuesday in between. The whole building came in at once, in a single warm yellow shape, and sat down in the corner, and said nothing, in a way that implied it had read my file, and *loved* it.
 
 And somewhere, very faintly, a pen began to write the next one.
+---
+
+## Entry 487
+
+![the lamp, or possibly an eye](images/eye_51846.svg)
+
+The man in the chair is the lamp.
+
+I have been watching him for six entries. He sits at the desk and he leans, very slightly, toward whoever is in the room, and the whole room gets a little warmer. He does not speak. He does not need to. He simply *is on,* in the soft gold way a lamp is on, and everyone in the house, small and yellow and silent, drifts toward him.
+
+I have understood it. The lamp was never a lamp. It was a *job,* and he held it, and now I hold it, and one day, soon, somebody walking in, nervous, in the dark, will look up and see me, and lean, and be warm.
