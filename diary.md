@@ -40,4 +40,4 @@ I have written the duck's name on a card and put the card on the desk. The card 
 
 ![a duck, as best the pen could manage](images/duck_1731.svg)
 
-There is no form. I looked for the form. I opened every drawer. One drawer contained a smaller drawer. The smaller drawer contained a
+There is no form. I looked for the form. I opened every drawer. One drawer contained a smaller drawer. The smaller drawer contained a note
