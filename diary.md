@@ -6663,3 +6663,57 @@ that was long enough for you.
 I put my coat back in the drawer.
 It fit.
 It always fits.
+
+---
+
+## Entry 362
+
+![the circle, in bloom](images/mandala_20505.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_97592.svg)
+
+I have been thinking about what to put at the bottom of the diary.
+
+A signature, perhaps.
+A date.
+A small wise sentence that makes it all feel complete.
+
+But I have decided against it.
+The diary is not complete.
+It is *open.*
+
+It is a room with a lamp on,
+and a keyhole nobody needs,
+and a flower made of circles in the corner,
+and the door is the color of the wall
+and always was.
+
+You do not sign a room like that.
+You just leave the light on
+and let someone in.
+
+---
+
+## Entry 363
+
+![the floor, in tiles](images/tiles_46106.svg)
+
+![the rooms, one of them lit](images/rooms_18363.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I said, "Can I help you?"
+
+And it said nothing,
+and I said nothing,
+and the lamp said nothing,
+and the whole house, every layer of it,
+every tile, every room, every small and ridiculous light,
+said nothing together,
+in the warmest silence I have ever heard,
+which is the sound
+of a place
+being exactly
+what it is.
