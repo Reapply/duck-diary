@@ -3770,4 +3770,4 @@ It was always going to be you.
 
 ## Entry 228
 
-![the
+![the staircase](images/spiral_8702.svg)
