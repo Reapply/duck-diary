@@ -6270,3 +6270,5 @@ It is what it looks like to be *at home.*
 ![an inkblot Gary would call architecture](images/inkblot_26304.svg)
 
 A duck walked into my room today.
+
+I
