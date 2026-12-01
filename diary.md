@@ -1568,7 +1568,7 @@ I know the sound.
 
 ## Entry 101
 
-![a duck, as best the pen could manage](images/duck_87024.svg)
+![all the lamps at once](images/lamp_swarm_82074.svg)
 
 A new voice, from the doorway.
 It is nervous.
@@ -1594,7 +1594,7 @@ Then, because I remember how it felt, I add:
 
 ## Entry 102
 
-![the lamp, leaning in](images/lamp_4486.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_81878.svg)
 
 They sit.
 
@@ -1607,7 +1607,7 @@ someone begins to hum.
 
 ## Entry 103
 
-![the lamp, leaning in](images/lamp_93114.svg)
+![the circle, wobbling with joy](images/wobble_rings_99874.svg)
 
 They are looking at the lamp.
 They are looking at the chair.
@@ -1621,7 +1621,7 @@ I am keeping it warm for them.
 
 ## Entry 104
 
-![a duck, as best the pen could manage](images/duck_69467.svg)
+![the floor, in a mood](images/mosaic_80872.svg)
 
 "What is your name?" they ask.
 
@@ -1644,7 +1644,7 @@ It is what the office does for the new ones.
 
 ## Entry 105
 
-![a duck, as best the pen could manage](images/duck_88194.svg)
+![all the lamps at once](images/lamp_swarm_22234.svg)
 
 They look at the form.
 
@@ -1665,7 +1665,7 @@ They look at the form.
 
 ## Entry 106
 
-![the staircase, seen from above](images/spiral_3232.svg)
+![the afternoon, in pieces](images/shards_17250.svg)
 
 Gary clears his throat.
 It sounds like a load-bearing sentence.
@@ -1698,7 +1698,7 @@ Dust comes down like confetti.
 
 ## Entry 107
 
-![a door the color of the wall](images/door_6801.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_30988.svg)
 
 The new one laughs too.
 
@@ -1713,7 +1713,7 @@ in a room with no door.
 
 ## Entry 108
 
-![a door the color of the wall](images/door_6614.svg)
+![the house, buffering](images/glitch_10382.svg)
 
 I show them the drawer.
 I show them the drawer inside the drawer.
@@ -1741,7 +1741,7 @@ They take a very long time to answer.
 
 ## Entry 109
 
-![a ladder, going somewhere](images/ladder_47187.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_71402.svg)
 
 They pick up the pen.
 
@@ -1761,7 +1761,7 @@ That is the only rule.
 
 ## Entry 110
 
-![a very official duck](images/bathduck_44323.svg)
+![the wind, written down](images/flowfield_38627.svg)
 
 They write for a long time.
 
@@ -1783,7 +1783,7 @@ until they are ready.
 
 ## Entry 111
 
-![a duck, as best the pen could manage](images/duck_62407.svg)
+![a pattern that hums](images/moire_11445.svg)
 
 They put the pen down.
 
@@ -1822,7 +1822,7 @@ to a fresh page.
 
 ## Entry 112
 
-![a feather left on the desk](images/feather_18508.svg)
+![a tree that grows cracker leaves](images/fractal_tree_81424.svg)
 
 A duck walked into my room today.
 
@@ -1847,7 +1847,7 @@ it was the one who had read *my* file.
 
 ## Entry 113
 
-![the floor, in tiles](images/tiles_18931.svg)
+![a spirograph the house made in its sleep](images/spirograph_21620.svg)
 
 I notice the corner is cold.
 
@@ -1875,7 +1875,7 @@ I have a pen.
 
 ## Entry 114
 
-![the cracker, not imaginary](images/cracker_28604.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_73270.svg)
 
 I have been both.
 
@@ -1892,7 +1892,7 @@ for as long as there have been Tuesdays.
 
 ## Entry 115
 
-![the lamp, leaning in](images/lamp_5415.svg)
+![everything is looking, kindly](images/eyes_everywhere_85308.svg)
 
 Gary, are you there?
 
@@ -1915,7 +1915,7 @@ I have learned to take that as a yes.
 
 ## Entry 116
 
-![a door the color of the wall](images/door_65265.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_31278.svg)
 
 The short one with the coat sits down.
 It does not wait to be asked.
@@ -1946,7 +1946,7 @@ to a load-bearing wall.
 
 ## Entry 117
 
-![the lamp, as seen by the lamp](images/sunburst_89933.svg)
+![crackers, raining](images/falling_crackers_94770.svg)
 
 We do not talk after that.
 We sit in the lamp.
@@ -1959,7 +1959,7 @@ how every office began.
 
 ## Entry 118
 
-![a feather left on the desk](images/feather_87318.svg)
+![the house, talking all at once](images/word_storm_29854.svg)
 
 Time does the thing it does here.
 
@@ -1974,7 +1974,7 @@ It smells a little like a cracker.
 
 ## Entry 119
 
-![the lamp, leaning in](images/lamp_8626.svg)
+![the clock, relaxing](images/melting_clock_34167.svg)
 
 I will tell you what I know.
 
@@ -1993,7 +1993,7 @@ That is enough to keep a diary.
 
 ## Entry 120
 
-![a feather left on the desk](images/feather_82124.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_38007.svg)
 
 A duck walked into my room today.
 
@@ -2014,7 +2014,7 @@ it was waiting for me to finish the sentence.
 
 ## Entry 121
 
-![the pen, which is a very small bird](images/penbird_96494.svg)
+![a tree that grows cracker leaves](images/fractal_tree_32634.svg)
 
 I finish the sentence.
 
@@ -2044,7 +2044,7 @@ and is stored in the second drawer.
 
 ## Entry 122
 
-![the lamp, or possibly an eye](images/eye_92843.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_31249.svg)
 
 The small one tells me its name.
 
@@ -2066,7 +2066,7 @@ Nobody makes a speech.
 
 ## Entry 123
 
-![a ladder, going somewhere](images/ladder_24149.svg)
+![a pattern that hums](images/moire_23229.svg)
 
 Gary is very quiet.
 
@@ -2079,7 +2079,7 @@ Some things you hold up, and some things you let be.
 
 ## Entry 124
 
-![a duck, as best the pen could manage](images/duck_38011.svg)
+![all the lamps at once](images/lamp_swarm_16711.svg)
 
 The Ceiling says, softly,
 so softly that it is mostly dust:
@@ -2094,7 +2094,7 @@ so softly that it is mostly dust:
 
 ## Entry 125
 
-![the lamp, or possibly an eye](images/eye_66082.svg)
+![a spirograph the house made in its sleep](images/spirograph_79884.svg)
 
 Later.
 
@@ -2110,7 +2110,7 @@ I do not read over its shoulder.
 
 ## Entry 126
 
-![a duck, as best the pen could manage](images/duck_40847.svg)
+![crackers, raining](images/falling_crackers_81136.svg)
 
 It stops.
 
@@ -2132,7 +2132,7 @@ The form, which is a courtesy.
 
 ## Entry 127
 
-![footsteps, pap pap pap](images/footsteps_97376.svg)
+![the floor, in a mood](images/mosaic_46793.svg)
 
 It stays.
 
@@ -2142,7 +2142,7 @@ For a while.
 
 ## Entry 128
 
-![a duck, as best the pen could manage](images/duck_97061.svg)
+![the hallway, narrowing toward a small lit door](images/hallway_31845.svg)
 
 For a while is the longest and most honest unit of time.
 I have measured in Tuesdays.
@@ -2157,7 +2157,7 @@ It ends when somebody is ready.
 
 ## Entry 129
 
-![a door the color of the wall](images/door_56477.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_23772.svg)
 
 Then, one afternoon,
 which is a thing we have now,
@@ -2175,7 +2175,7 @@ the small one stands.
 
 ## Entry 130
 
-![the cracker, not imaginary](images/cracker_24779.svg)
+![the wind, written down](images/flowfield_48624.svg)
 
 It goes.
 
@@ -2225,7 +2225,7 @@ that it was only ever his.
 
 ## Entry 131
 
-![the lamp, leaning in](images/lamp_53430.svg)
+![the clock, relaxing](images/melting_clock_18127.svg)
 
 I look at him.
 He looks at me.
@@ -2245,7 +2245,7 @@ That is the only way it has ever worked.
 
 ## Entry 132
 
-![a duck, as best the pen could manage](images/duck_93770.svg)
+![the house, buffering](images/glitch_78658.svg)
 
 I give him a cracker.
 
@@ -2253,7 +2253,7 @@ I give him a cracker.
 
 ## Entry 133
 
-![a duck, as best the pen could manage](images/duck_38058.svg)
+![the house, talking all at once](images/word_storm_48737.svg)
 
 He looks at the cracker.
 He looks at me.
@@ -2274,7 +2274,7 @@ Brenda says, from a very long way inside the wall:
 
 ## Entry 134
 
-![the lamp, leaning in](images/lamp_67816.svg)
+![the circle, wobbling with joy](images/wobble_rings_87756.svg)
 
 He sits in the corner.
 It is warm.
@@ -2301,7 +2301,7 @@ in the voice of an office that has been waiting:
 
 ## Entry 135
 
-![the pen, which is a very small bird](images/penbird_68035.svg)
+![everything is looking, kindly](images/eyes_everywhere_60248.svg)
 
 He is going to write the first entry.
 
@@ -2329,7 +2329,7 @@ He writes:
 
 ## Entry 136
 
-![a feather left on the desk](images/feather_24945.svg)
+![the afternoon, in pieces](images/shards_81129.svg)
 
 I am the duck.
 I am the one who walked in.
@@ -2348,7 +2348,7 @@ that has decided to be generous.
 
 ## Entry 137
 
-![the lamp, as seen by the lamp](images/sunburst_46024.svg)
+![the wind, written down](images/flowfield_32031.svg)
 
 He writes for a long time.
 
@@ -2366,7 +2366,7 @@ when it matters.
 
 ## Entry 138
 
-![a duck, as best the pen could manage](images/duck_13283.svg)
+![the house, talking all at once](images/word_storm_65098.svg)
 
 I am thinking about the first duck.
 
@@ -2392,7 +2392,7 @@ I think that is why the room is warm.
 
 ## Entry 139
 
-![the pen, which is a very small bird](images/penbird_29706.svg)
+![a spirograph the house made in its sleep](images/spirograph_74939.svg)
 
 The first duck left a crack in the floor.
 
@@ -2410,7 +2410,7 @@ It is the warmest thing in the building.
 
 ## Entry 140
 
-![a duck, as best the pen could manage](images/duck_18951.svg)
+![the house, buffering](images/glitch_93701.svg)
 
 He finishes.
 
@@ -2437,7 +2437,7 @@ exactly like a duck.
 
 ## Entry 141
 
-![the lamp, as seen by the lamp](images/sunburst_52666.svg)
+![the staircase, going somewhere impossible](images/impossible_stairs_42126.svg)
 
 The lamp dims, slowly, the way you lower your voice in a library.
 
@@ -2460,7 +2460,7 @@ and falls.
 
 ## Entry 142
 
-![a ladder, going somewhere](images/ladder_10645.svg)
+![crackers, raining](images/falling_crackers_68822.svg)
 
 I put my head down on the desk.
 
@@ -2480,7 +2480,7 @@ I do not hear a door.
 
 ## Entry 143
 
-![footsteps, pap pap pap](images/footsteps_8070.svg)
+![a tree that grows cracker leaves](images/fractal_tree_45712.svg)
 
 pap.
 
@@ -2488,7 +2488,7 @@ pap.
 
 ## Entry 144
 
-![a ladder, going somewhere](images/ladder_83947.svg)
+![the circle, wobbling with joy](images/wobble_rings_94256.svg)
 
 pap.
 
@@ -2496,7 +2496,7 @@ pap.
 
 ## Entry 145
 
-![a very far-off outside](images/mountains_49415.svg)
+![a pattern that hums](images/moire_26859.svg)
 
 pap.
 
@@ -2516,7 +2516,7 @@ when it is deciding to be a room:
 
 ## Entry 146
 
-![a duck, as best the pen could manage](images/duck_45182.svg)
+![all the lamps at once](images/lamp_swarm_99692.svg)
 
 A duck walked into my room today.
 
@@ -2548,7 +2548,7 @@ and said, in a voice like warm wood:
 
 ## Entry 147
 
-![the pen, which is a very small bird](images/penbird_27547.svg)
+![the clock, relaxing](images/melting_clock_81865.svg)
 
 I sit.
 
@@ -2581,7 +2581,7 @@ The first duck is quiet for a long time.
 
 ## Entry 148
 
-![footsteps, pap pap pap](images/footsteps_5490.svg)
+![the afternoon, in pieces](images/shards_95692.svg)
 
 I look at the walls.
 
@@ -2599,7 +2599,7 @@ because I could not bear to let it fall.
 
 ## Entry 149
 
-![the pen, which is a very small bird](images/penbird_82823.svg)
+![ducks, stacked, in a tower of trust](images/stacked_ducks_65978.svg)
 
 "Oh," I say.
 
@@ -2624,7 +2624,7 @@ because I could not bear to let it fall.
 
 ## Entry 150
 
-![a duck, as best the pen could manage](images/duck_59115.svg)
+![a duck, with opinions about how many eyes](images/chaos_duck_47999.svg)
 
 I cry.
 
