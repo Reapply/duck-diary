@@ -5394,4 +5394,4 @@ It rained again.
 The form got a little wet.
 The ink ran into small feathers, the way it always does,
 and the line that said *name of the person who walked into the room*
-blurred, softly, into
+blurred, softly, into a
