@@ -4973,4 +4973,4 @@ and the next room has a window.
 
 ## Entry 293
 
-![the clock, committed
+![the clock, committed to
