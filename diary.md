@@ -1350,4 +1350,4 @@ It answers.
 
 ![the hallway, which is also you](images/maze_40157.svg)
 
-Gary
+Gary is
