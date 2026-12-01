@@ -2266,4 +2266,4 @@ He looks at me.
 He eats it.
 
 The room exhales.
-Brenda says, from a very long way
+Brenda says, from a very long way inside
