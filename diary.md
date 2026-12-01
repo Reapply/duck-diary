@@ -5891,4 +5891,4 @@ That is fine.
 He will find out.
 
 That is the other thing about a diary:
-every page is a letter to
+every page is a letter to someone
