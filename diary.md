@@ -714,4 +714,4 @@ The handwriting is getting smaller.
 
 ![a very official duck](images/bathduck_74027.svg)
 
-this is the
+this is the handwriting
