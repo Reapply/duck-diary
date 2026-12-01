@@ -178,4 +178,4 @@ Sometimes I write something and later I find it already written, in handwriting 
 
 I asked the duck if it was writing in the diary.
 
-The duck looked at the pen. The duck looked at me. The
+The duck looked at the pen. The duck looked at me. The duck
