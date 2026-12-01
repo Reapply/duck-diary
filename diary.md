@@ -2322,3 +2322,5 @@ He writes the dedication.
 He pauses.
 
 He writes:
+
+*A
