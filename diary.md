@@ -6268,3 +6268,5 @@ It is what it looks like to be *at home.*
 ![a constellation of Tuesdays](images/constellation_61070.svg)
 
 ![an inkblot Gary would call architecture](images/inkblot_26304.svg)
+
+A
