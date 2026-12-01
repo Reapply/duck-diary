@@ -190,4 +190,4 @@ I want to write down a normal thought, while I still can.
 
 I am tired. I am a person in a room, and I have been in this room for a long time, and I have started giving personalities to the furniture because the furniture is the only company I have. That is a funny thing, and also a slightly sad thing, and both of those are true.
 
-The duck
+The duck is
