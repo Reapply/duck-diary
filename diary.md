@@ -1917,4 +1917,4 @@ I have learned to take that as a yes.
 
 ![a door the color of the wall](images/door_65265.svg)
 
-The short one with the coat sits
+The short one with the coat sits down.
