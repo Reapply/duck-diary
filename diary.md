@@ -5905,4 +5905,4 @@ in the same worn red ink:
 
 ![the cracker, not imaginary](images/cracker_19294.svg)
 
-![a window
+![a window onto
