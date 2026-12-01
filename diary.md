@@ -658,4 +658,4 @@ It is the most beautiful sound I've ever heard and I am putting my fingers in my
 
 ## Entry 45 — Smaller Still
 
-![the pen,
+![the pen, which
