@@ -6262,3 +6262,5 @@ It is what it looks like to be *at home.*
 ---
 
 ## Entry 346
+
+![the
