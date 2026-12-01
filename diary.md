@@ -242,4 +242,4 @@ I said, "That is not a statement."
 
 He said, "I have *seen things.*"
 
-This is the most compelling thing Gary has ever said, and I have decided not
+This is the most compelling thing Gary has ever said, and I have decided not to
