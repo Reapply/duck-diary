@@ -6252,4 +6252,4 @@ Yours does.
 Look at the floor by the window,
 or the chair that only ever fits one person,
 or the corner where the light lands
-and
+and the
