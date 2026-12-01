@@ -296,4 +296,4 @@ I think the answer is either "everything" or "nothing," and I think the duck's g
 
 I am aware that the entries have been getting stranger.
 
-I am aware, and I am choosing to continue, because stopping would mean sitting in the quiet, and the quiet has a *texture* now. It hums. It's the sound
+I am aware, and I am choosing to continue, because stopping would mean sitting in the quiet, and the quiet has a *texture* now. It hums. It's the sound of
