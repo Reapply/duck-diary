@@ -3759,3 +3759,5 @@ I want to be clear that I did not hear a door.
 ---
 
 ## Entry 227
+
+![lamp](images/lamp_9634.svg)
