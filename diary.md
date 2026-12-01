@@ -8427,3 +8427,16 @@ Gary's factory has opened. Right there on the north wall, in a long grey shape o
 The sign says **GARY & SONS.** There are no sons. There are only the ducks, a line of them on the ledge, in tiny hardhats, each holding one very small cracker. The factory produces one thing: *warmth.* It comes out of the chimneys in soft yellow puffs and drifts across the room.
 
 I asked what Gary's profit margin was. He said it was entirely *tuesdays.* I did not understand. I understood. I bought a share, paid in feathers, and Gary wept a long, slow, load-bearing tear down the wall.
+---
+
+## Entry 452
+
+![a stamp of some kind of approval](images/stamp_97939.svg)
+
+![the floor, thinking](images/waves_94851.svg)
+
+The diary has become longer than the house. I measured it. The pages stretch out the door, down the hall, over the staircases, into the sideways Thursday, out through the window, across a field I have not been to, and up a mountain, on the very top of which is a small lit lamp.
+
+I followed it. It took eleven hours or eleven entries. At the top, a person was sitting, reading the last page I wrote, by the light of the lamp, with a cracker, and a duck.
+
+They looked up. They said, "I hope that's all right." I said, "It is exactly all right." It was the first time in the whole diary that anybody had read it *in person,* and they were so glad, and so was I, and the duck, and the lamp.
