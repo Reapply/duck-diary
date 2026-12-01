@@ -2996,4 +2996,4 @@ time.
 
 ## Entry 167
 
-![a moon,
+![a moon, for
