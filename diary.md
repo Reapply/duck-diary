@@ -3205,4 +3205,4 @@ door.
 The sentence is complete.
 
 It has been complete before.
-It will be
+It will be complete
