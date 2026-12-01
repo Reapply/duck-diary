@@ -6212,3 +6212,5 @@ and the shelf, I noticed, was already warm.
 ![the rooms, one of them lit](images/rooms_42152.svg)
 
 ![a moon, for the night shift](images/moon_15932.svg)
+
+Night.
