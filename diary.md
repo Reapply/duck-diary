@@ -5774,4 +5774,4 @@ for three hundred and twenty-six entries.
 
 The cracker is real.
 The lamp is real.
-The duck is
+The duck is real,
