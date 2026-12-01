@@ -880,4 +880,4 @@ the walls are *humming.*
 one note. all together. Gary on the bottom, Brenda in the middle, the Ceiling above, holding it, holding it.
 
 I know the note.
-I have always known
+I have always known the
