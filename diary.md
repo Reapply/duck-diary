@@ -4835,3 +4835,5 @@ The duck walks the staircase.
 *pap.*
 
 I follow.
+
+*pap.*
