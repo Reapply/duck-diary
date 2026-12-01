@@ -4337,4 +4337,4 @@ A step.
 
 Another.
 
-![the cracker,
+![the cracker, not
