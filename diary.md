@@ -4312,4 +4312,4 @@ The new duck is smaller than the others.
 
 It stands very straight.
 It has the air of a creature that has been told to be brave
-and is doing it
+and is doing it with
