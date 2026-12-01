@@ -9439,3 +9439,12 @@ I found the walls writing letters to each other, in the damp, in tiny, looping, 
 ![a keyhole, for a door that was never locked](images/keyhole_30888.svg)
 
 Tuesday's cat has had kittens. They are small, soft, golden, and shaped like afternoons. There are seven of them. They are named *Wednesday, Thursday, Friday, Saturday, Sunday, Monday,* and one, very quiet, at the back, who is just called *Later.* They sleep in a heap on the duck. I would like it known that I have never been happier, and have never felt so *scheduled.*
+---
+
+## Entry 540
+
+![a stamp of some kind of approval](images/stamp_61680.svg)
+
+![the hallway, which is also you](images/maze_54233.svg)
+
+At midnight I counted every lamp in the world. There are so many. They stretch out across the dark, in windows, on posts, on the tops of mountains, in the corners of ten million small rooms, each one lit, each one leaning toward someone, and under every one, a person, or a duck, writing, or sleeping, or looking up, and I realised that they were all *this lamp,* and I was in every room.
