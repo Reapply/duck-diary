@@ -1901,4 +1901,4 @@ Gary, are you there?
 
 Brenda?
 
-"Present," says Brenda, "and
+"Present," says Brenda, "and denying
