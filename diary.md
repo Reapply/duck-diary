@@ -5385,4 +5385,4 @@ and something in bloom.
 
 ## Entry 311
 
-![rain,
+![rain, indoors](images/rain_27157.svg)
