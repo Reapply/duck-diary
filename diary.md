@@ -4193,4 +4193,4 @@ and a man who was only trying to write a diary.
 They are looking at me.
 They are looking at me in a way that implies
 they have read my file,
-and
+and found
