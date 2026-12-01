@@ -9213,3 +9213,16 @@ They are all one lamp. They are all on. They have never once been off. I would l
 *The lights go down, to exactly the brightness of being cared for.*
 
 **END.** The audience, which is also the cast, applauds softly, in feathers.
+---
+
+## Entry 516
+
+![the clock, committed to 3:00](images/clock_62465.svg)
+
+![the circle, in bloom](images/mandala_18378.svg)
+
+It is just occurred to me that every day is a first.
+
+I had thought they were copies. A long row of Tuesdays, stamped from the same warm mould. But today, I looked, and the light fell on the floor at a slightly different angle, and the duck was sitting an inch to the left, and the lamp leaned toward a *new* corner, and the cracker was shaped a little unlike any cracker that had come before it.
+
+Nothing in the house has ever happened twice. Everything is only ever *the first time it is this particular warm.* I am going to say that to every Tuesday that comes. *Hello. You have never happened before. You are going to be wonderful.*
