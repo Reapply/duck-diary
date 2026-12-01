@@ -9059,3 +9059,16 @@ ENTRY FIVE HUNDRED HAS HATCHED.
 It cracked, very slightly, at the top, along the gold of the heading, and a small, damp, astonished new entry stepped out, blinked, looked at the lamp, and said its first word. The word was *again.* There was a sharp collective gasp from the walls. Then it said, in a small, clear, delighted voice: *no, wait. NEXT.*
 
 It was so proud of itself. It ran across the desk, in tiny circles, shedding gold dust, trailing a faint line of small, bright punctuation. It is going to be a very good entry. It is going to have *so many* ducks.
+---
+
+## Entry 504
+
+![the lamp, as seen by the lamp](images/sunburst_31357.svg)
+
+![a window onto the next room](images/window_18101.svg)
+
+There is a lamp under the house.
+
+I found it by following the *pap, pap, pap* downward, through a trapdoor behind the filing cabinet that Brenda swears is not there. A staircase went down, a very old, very gentle one, and at the bottom, in a huge round warm cave, was a lamp the size of a church, leaning, very slightly, upward, through the stone, toward the whole house.
+
+It had been leaning for years. It had held the house in its light, from below, the whole time, every Tuesday, every night, and no one had known, and it had never once asked to be thanked. I thanked it. I thanked it for an hour. It did not say a word. A small golden warmth rose through the floor, and I understood that it had heard.
