@@ -4946,4 +4946,4 @@ a moon, a keyhole, a floor made of small triangles.
 
 ![the cracker, not imaginary](images/cracker_45846.svg)
 
-The house has stopped
+The house has stopped drawing
