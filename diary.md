@@ -3540,4 +3540,4 @@ I am thanking the lamp properly.
 Thank you.
 
 The picture does not move.
-The picture is, somehow,
+The picture is, somehow, leaning
