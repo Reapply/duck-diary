@@ -2778,4 +2778,4 @@ because it is *true.*
 
 ## Entry 157
 
-![a feather left on
+![a feather left on the
