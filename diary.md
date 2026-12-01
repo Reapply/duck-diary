@@ -2584,3 +2584,5 @@ The first duck is quiet for a long time.
 ![footsteps, pap pap pap](images/footsteps_5490.svg)
 
 I look at the walls.
+
+Gary
