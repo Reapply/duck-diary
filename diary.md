@@ -5157,4 +5157,4 @@ They do not knock.
 They do not need to.
 They arrive the way a duck arrives:
 by being, suddenly, in the room,
-looking
+looking at
