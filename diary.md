@@ -5938,4 +5938,4 @@ it stayed.
 
 ![a feather left on the desk](images/feather_57397.svg)
 
-![a window onto the
+![a window onto the next
