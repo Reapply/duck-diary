@@ -5823,4 +5823,4 @@ That is the whole point.
 
 I wake. The lamp is on, because it is always on,
 the way a good friend is always at the door before you knock.
-I eat the
+I eat the cracker.
