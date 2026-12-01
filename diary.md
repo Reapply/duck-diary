@@ -3385,4 +3385,4 @@ She is smooth, and old, and warm from many hands.
 
 The Ceiling is the stairwell.
 
-It
+It arches
