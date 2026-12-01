@@ -2766,4 +2766,4 @@ I sleep.
 
 In the dream the walls are all duck.
 Not covered in duck.
-Made of
+Made of duck.
