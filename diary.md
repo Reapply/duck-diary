@@ -5922,3 +5922,4 @@ looked at the diary instead of at me,
 and read it,
 all of it,
 every line, every picture, every footstep,
+with
