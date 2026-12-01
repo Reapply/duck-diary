@@ -481,4 +481,4 @@ I'm leaving the diary here, on the desk, under the lamp. It can stay. It's done 
 
 If you're reading this, and you're in a room, and a duck walks in:
 
-*Give it a cracker. Fill out
+*Give it a cracker. Fill out the
