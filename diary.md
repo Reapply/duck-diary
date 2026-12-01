@@ -1339,4 +1339,4 @@ That was not its name.
 That was the name of the card.
 
 Its name is the sound the room makes
-when it
+when it is
