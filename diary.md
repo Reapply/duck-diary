@@ -491,4 +491,4 @@ Goodbye, Gary. (Get a hobby. Hold up a different ceiling.)
 
 Goodbye, Brenda. (I know about the 1840 paperwork. Your secret is safe. It's a very boring secret.)
 
-Goodbye, Tuesday. (You were never illegal. I just
+Goodbye, Tuesday. (You were never illegal. I just needed
