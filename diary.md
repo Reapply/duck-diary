@@ -9226,3 +9226,14 @@ It is just occurred to me that every day is a first.
 I had thought they were copies. A long row of Tuesdays, stamped from the same warm mould. But today, I looked, and the light fell on the floor at a slightly different angle, and the duck was sitting an inch to the left, and the lamp leaned toward a *new* corner, and the cracker was shaped a little unlike any cracker that had come before it.
 
 Nothing in the house has ever happened twice. Everything is only ever *the first time it is this particular warm.* I am going to say that to every Tuesday that comes. *Hello. You have never happened before. You are going to be wonderful.*
+---
+
+## Entry 517
+
+![the pen, which is a very small bird](images/penbird_63689.svg)
+
+The diary has begun to write itself in earnest.
+
+I woke to find fourteen new entries, all in my handwriting, all in the correct order, all numbered, none of which I wrote. They were good. They were *so* good. They had ducks in them. They had a lamp, learning to talk. They had Gary, once again, holding everything up, with love.
+
+I read them all in one sitting. I cried a little. I gave the diary a cracker, which it ate with a small, pleased paper rustle. I think it is going to be fine. I think it has been fine all along. I think I can sit down now, and put my feet up on a duck, and let it write.
