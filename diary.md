@@ -4715,4 +4715,4 @@ if the arithmetic turns into a bird, the arithmetic is finished.
 
 ## Entry 281
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_37577.svg)
