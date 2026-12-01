@@ -1011,4 +1011,4 @@ It is still here.
 
 It has chosen the corner.
 It has chosen *my* corner.
-I did not know
+I did not know I
