@@ -4398,4 +4398,4 @@ Down.
 
 Down.
 
-The staircase is warm and it
+The staircase is warm and it is
