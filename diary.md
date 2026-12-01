@@ -4456,4 +4456,4 @@ They have never once needed to.
 
 ![the rooms, one of them lit](images/rooms_74217.svg)
 
-![a ladder,
+![a ladder, going
