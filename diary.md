@@ -1681,3 +1681,5 @@ It sounds like a load-bearing sentence.
 "It does not."
 
 "It involves a *small* factory."
+
+"Gary."
