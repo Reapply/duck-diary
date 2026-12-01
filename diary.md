@@ -2592,4 +2592,4 @@ The Ceiling is every night I looked up and waited.
 They are not furniture.
 They are not enemies.
 They are *me,* in layers, patient as paper,
-holding the room
+holding the room up
