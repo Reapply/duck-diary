@@ -1333,4 +1333,4 @@ The duck has a name.
 
 I have always known it.
 It is the name I wrote on the card in Entry 2.
-The card said
+The card said DUCK.
