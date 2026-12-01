@@ -6251,3 +6251,4 @@ Every home has one.
 Yours does.
 Look at the floor by the window,
 or the chair that only ever fits one person,
+or
