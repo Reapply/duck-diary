@@ -5829,3 +5829,5 @@ writes the next.
 
 The walls hum. The floor thinks.
 A duck comes in. A duck goes out.
+
+And
