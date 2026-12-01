@@ -5117,4 +5117,4 @@ That the whole kindness of the house
 is that nobody ever has to hear the door.
 It simply opens,
 the way a diary opens,
-the way a hand
+the way a hand does,
