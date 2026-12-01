@@ -5426,4 +5426,4 @@ kindly,
 and sat down in the warm corner,
 and the pen began to write,
 and I did not read over its shoulder,
-and the
+and the lamp
