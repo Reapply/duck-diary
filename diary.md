@@ -3879,4 +3879,4 @@ softer.
 ![the circle, wide as the sky](images/circle_2216.svg)
 
 And the sky is a room.
-And the room
+And the room is
