@@ -1811,4 +1811,4 @@ They go.
 *pap.*
 *pap.*
 
-And
+And the
