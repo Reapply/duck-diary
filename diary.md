@@ -6087,4 +6087,4 @@ of whatever is about to be lovely.
 
 ![the floor, thinking](images/waves_67849.svg)
 
-![a stamp of
+![a stamp of some
