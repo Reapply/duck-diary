@@ -8808,3 +8808,12 @@ THE LAMP SANG.
 It had been saving it. It was a single long note, low and gold, and it filled the room from corner to corner, and the walls took it up in harmony, and the floor gave it a bass, and the ducks, all seventeen, came in on the chorus with a thin, bright, perfect *pap, pap, pap.*
 
 There were no words. There was no need. It was the sound the room makes when it is deciding to be a room, and it had always been there, under the floor, under the hum, under every Tuesday, waiting for the lamp to decide it was ready. I sang too. I do not know how. I just opened my mouth and the note was already there.
+---
+
+## Entry 483
+
+![the floor, thinking](images/waves_26774.svg)
+
+The weekend has been extended. It is now a month. Nobody authorised it. Tuesday and Wednesday simply did not leave, and invited Thursday, and Thursday invited Friday, and they all came, and sat on the sofa, and began a kind of slow, golden, eight-week party.
+
+There are no obligations. There are no deadlines. There are only days, loosely arranged, passed around like a plate of crackers. I have not been to a Monday in years. I do not intend to. The Mondays have been told they are very welcome, and not to rush, and to sit anywhere.
