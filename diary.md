@@ -6237,4 +6237,4 @@ the way a duck walks toward a window.
 
 I have worked out what the circle is.
 
-It is not
+It is not a
