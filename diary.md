@@ -9483,3 +9483,12 @@ THE PICTURES HAVE GONE FERAL.
 I woke to find the drawings on the desk *unhinged.* A duck with six eyes. A clock melting politely onto the floor. A tree growing crackers, with a very small ladder leaning on it. I did not draw any of them. The house has simply stopped being *tasteful.*
 
 It is the best thing that has ever happened. The pictures no longer look like anything. They look like how it *feels.* I have pinned them all to the ceiling, which, being a hat, has accepted them with enormous dignity.
+---
+
+## Entry 544
+
+![the house, talking all at once](images/word_storm_12752.svg)
+
+There are eyes in the wallpaper. There have always been eyes in the wallpaper. It is only today that they have opened. Hundreds of them: red, green, blue, ringed with gold, sliding gently across the plaster, following me, very warmly, from the lamp to the desk to the door and back.
+
+I was alarmed for a full second. Then I noticed that every single one of them was *smiling,* in the way that eyes smile, which is with the corners, and I understood that I was being watched the way a baby is watched by a roomful of aunts. I waved. They all blinked. It was a great, soft, rippling *hello.*
