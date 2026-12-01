@@ -3802,3 +3802,5 @@ to be exactly your size.
 ---
 
 ## Entry 231
+
+![Tuesday](images/tuesday_5482.svg)
