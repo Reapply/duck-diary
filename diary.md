@@ -3897,4 +3897,4 @@ I will keep writing.
 I will keep drawing.
 
 Not because I am told.
-Because the pen
+Because the pen is
