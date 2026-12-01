@@ -2431,4 +2431,4 @@ The small bird flutters, once, and settles.
 
 He smiles.
 He looks, for a moment,
-exactly like
+exactly like a
