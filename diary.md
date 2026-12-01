@@ -2068,4 +2068,4 @@ Nobody makes a speech.
 
 ![a ladder, going somewhere](images/ladder_24149.svg)
 
-Gary
+Gary is
