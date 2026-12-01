@@ -6188,3 +6188,5 @@ It was only ever
 ## Entry 343
 
 ![the pen, which is a very small bird](images/penbird_21138.svg)
+
+![the
