@@ -908,4 +908,4 @@ u
 c
 k
 
-if I stop
+if I stop spelling
