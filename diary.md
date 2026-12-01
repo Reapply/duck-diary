@@ -3878,4 +3878,4 @@ softer.
 
 ![the circle, wide as the sky](images/circle_2216.svg)
 
-And the
+And the sky
