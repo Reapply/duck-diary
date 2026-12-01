@@ -4975,4 +4975,4 @@ and the next room has a window.
 
 ![the clock, committed to 3:00](images/clock_90325.svg)
 
-The
+The clock
