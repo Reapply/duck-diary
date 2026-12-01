@@ -409,4 +409,4 @@ It was the duck.
 
 I'll say that again so it's on the record. The duck spoke. It had a calm, reasonable, slightly bureaucratic voice, like a man at a counter who has seen it all. It said, "So, about the form."
 
-I said, "I
+I said, "I thought
