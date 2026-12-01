@@ -4664,4 +4664,4 @@ and the page, for once, does not mind.
 
 ![the lamp](images/lamp_86087.svg)
 
-And the lamp, at the end of all of
+And the lamp, at the end of all of it,
