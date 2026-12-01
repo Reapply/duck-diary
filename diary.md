@@ -5975,4 +5975,4 @@ They have small, round windows where someone has left a lamp on.
 
 I did not tell him they were beautiful.
 I let the pen sit on his shoulder
-and say it for
+and say it for me.
