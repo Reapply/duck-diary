@@ -5469,4 +5469,4 @@ It is the first thing in it that is *thanks.*
 
 Gary has asked to say something.
 
-I said, "Go
+I said, "Go on."
