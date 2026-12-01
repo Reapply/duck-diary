@@ -1283,4 +1283,4 @@ dark.
 and in the dark, a small sound,
 a sound like a cracker being set down
 very gently
-on a very large
+on a very large table.
