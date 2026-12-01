@@ -4470,4 +4470,4 @@ The last time I counted six doors
 I thought the number was a threat.
 
 Now I think a room with six open doors
-is simply
+is simply a
