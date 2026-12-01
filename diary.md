@@ -3490,4 +3490,4 @@ Another.
 ![Tuesday, apparently](images/tuesday_6911.svg)
 
 It is a Tuesday.
-It has a lot of small lights in
+It has a lot of small lights in it.
