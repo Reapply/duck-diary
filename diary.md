@@ -4624,4 +4624,4 @@ and the hallway is you.
 
 ![the circle, in bloom](images/mandala_11731.svg)
 
-![the
+![the hallway,
