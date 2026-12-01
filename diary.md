@@ -690,4 +690,4 @@ I have started to cry laughing, or laugh crying, and I cannot tell which is whic
 
 ![the circle on the floor](images/circle_8338.svg)
 
-I'm still
+I'm still here.
