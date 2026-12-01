@@ -3620,4 +3620,4 @@ The pen is already making more.
 
 ## Entry 214
 
-![a moon, for
+![a moon, for the
