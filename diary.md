@@ -5638,4 +5638,4 @@ I did not need to.
 
 ## Entry 321
 
-![the
+![the floor,
