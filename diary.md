@@ -3683,4 +3683,4 @@ and every one is open.
 
 Somebody is coming.
 
-I put the
+I put the cracker
