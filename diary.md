@@ -2633,4 +2633,4 @@ This is a diary.
 A diary is the one place
 where a duck can cry in front of a lamp
 and the lamp will say nothing
-and the nothing will
+and the nothing will be
