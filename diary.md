@@ -4074,3 +4074,4 @@ I think it was the pen.
 
 I think the pen went back, while I slept,
 and put a small light in every room I had written,
+so
