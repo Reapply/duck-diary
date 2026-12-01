@@ -3040,4 +3040,4 @@ in.
 
 ## Entry 169
 
-![Tuesday,
+![Tuesday, again](images/tuesday_7642.svg)
