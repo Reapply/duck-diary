@@ -6278,4 +6278,4 @@ It looked at the stars.
 It looked at the two clouds shaking hands on the wall.
 
 And then it looked at me,
-and for the first time I
+and for the first time I understood
