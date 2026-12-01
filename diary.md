@@ -3327,4 +3327,4 @@ and the down is the loveliest place I have ever been.
 
 Gary is here.
 
-He is on the staircase,
+He is on the staircase, holding
