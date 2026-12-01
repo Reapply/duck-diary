@@ -6064,4 +6064,4 @@ And the whole house said, softly, in every voice at once,
 
 ![a very official duck](images/bathduck_42679.svg)
 
-Another
+Another duck
