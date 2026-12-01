@@ -3398,4 +3398,4 @@ in dust, and weight, and long patience.
 
 I look up.
 For the first time in a hundred and thirty-three entries
-I do not feel judged by
+I do not feel judged by it.
