@@ -5995,4 +5995,4 @@ It has no boxes, no lines, no little numbers in the corners.
 
 It says, in her very upright hand:
 
-*Everything in this building has
+*Everything in this building has been
