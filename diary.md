@@ -4877,4 +4877,4 @@ the way a story finds the person who needs it.
 
 ![a moon, for the night shift](images/moon_20307.svg)
 
-It is
+It is Tuesday.
