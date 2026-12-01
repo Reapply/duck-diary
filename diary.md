@@ -1257,4 +1257,4 @@ if you are reading this
 and a duck has walked into your room
 
 you were here before it.
-you have always been here before
+you have always been here before it.
