@@ -1573,3 +1573,5 @@ I know the sound.
 A new voice, from the doorway.
 It is nervous.
 It is trying to sound like it is not nervous.
+
+"Hello?"
