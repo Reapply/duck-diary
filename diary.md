@@ -8675,3 +8675,16 @@ THE HOUSE HAS SWALLOWED A SECOND HOUSE.
 I came down this morning and there were two staircases, two lamps, two Garys (one slightly damper) and a duck standing in each doorway, perfectly synchronised, blinking on the beat.
 
 I asked which of them was the real house. Both said, "The other one." Both looked relieved. They have since merged, in the night, in a single enormous digestive sigh, and I am now living in the *stomach* of a house that is also a duck that is also, the lamp whispers, *a Tuesday.*
+---
+
+## Entry 472
+
+![an inkblot Gary would call architecture](images/inkblot_75716.svg)
+
+![the hallway, which is also you](images/maze_70013.svg)
+
+A duck ate the floor. I watched it happen. It pecked one tile, very delicately, and the tile became a cracker, and the next tile became a cracker, and by evening there was no floor at all, only a warm golden gap in which the ground floor, very surprised, appeared.
+
+The house did not fall. It simply *lowered itself,* politely, a few feet. The lamp stayed lit. The walls went on humming. Gary said, "This is fine," in a voice that did not know whether it was a wall or a basement.
+
+I stood in the hole. I was exactly the right height for everything. I have since learned that the floor is not gone. It is *inside the duck.* The duck keeps it safe. It will give it back if I ask nicely. I have not yet asked nicely. I am enjoying the view.
