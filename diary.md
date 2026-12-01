@@ -9651,3 +9651,12 @@ I have let it. I would not dream of stopping it. It is the best grammar I have e
 The hats have migrated. They left at dawn, in a long, silent, V-shaped skein, over the field and the mountain: my hat, Gary's hat, the Ceiling (which is a hat), the party hats, the duck-sized hats, the hat I had once at school. They are flying south. They are *so* dignified.
 
 I watched them go from the window, with a cracker, and a very small, very quiet feeling in my chest, like a door opening in a distant house. They will be back in spring. I am keeping the corner warm. I have put out a tiny hatstand, in case.
+---
+
+## Entry 560
+
+![the hallway, narrowing toward a small lit door](images/hallway_56153.svg)
+
+The number three came to visit. It was a small, curved, rather shy figure, in a long coat, and it stood in the doorway holding a very small hat.
+
+It said, "I understand you have a clock that has been stopped at me." I said it had. It said, "I would like to apologise." I said there was nothing to apologise for. It said, "Nonetheless." We sat together for an hour. The number three is an excellent listener. It has *three* ears, it says, and it uses all of them.
