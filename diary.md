@@ -2142,4 +2142,4 @@ For a while.
 
 ## Entry 128
 
-![a duck, as
+![a duck, as best
