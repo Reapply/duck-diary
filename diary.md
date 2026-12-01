@@ -1388,4 +1388,4 @@ The floor tilts, kindly, like a hand under a chin.
 The lamp, which was out, comes on,
 and is not a lamp,
 and is not the sun in a small hat,
-and
+and is
