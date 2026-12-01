@@ -851,4 +851,4 @@ the drawer said: *we don't carry those.*
 the drawer said: *you could ask the duck.*
 
 I asked the duck.
-the duck
+the duck said:
