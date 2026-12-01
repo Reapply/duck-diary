@@ -6018,4 +6018,4 @@ I walked the hallway tonight.
 
 It was long.
 It was kind.
-It turned, and turned again, and
+It turned, and turned again, and every
