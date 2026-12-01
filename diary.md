@@ -8183,3 +8183,16 @@ I WOKE UP INSIDE THE CRACKER.
 It is very spacious. The walls are crumbly and golden and smell of warm salt. There are tiny rooms in the holes, each with a tiny lamp, each lamp with a tinier duck. I have been given a title. The title is *Guest of the Cracker.* It comes with a small hat.
 
 I asked how I got in. A duck the size of a crumb said, "You were hungry in Entry 1." That is not an answer. That is the answer. I sat down in the nearest hole and ate the wall, and the wall grew back, which is the best deal in the building.
+---
+
+## Entry 432
+
+![rain, indoors](images/rain_76554.svg)
+
+![the circle, in bloom](images/mandala_60479.svg)
+
+Gary and Brenda have started a podcast. It is recorded in the dead of night, through the plaster, in a murmur I can only catch in pieces.
+
+Episode 1: "Why Nobody Listens To A Wall." Episode 2: "Forbidden Paperwork: A Retrospective." Episode 3: "Mind The Step: A Prayer In Four Parts." The Ceiling guests on Episode 4, speaking exclusively in dust.
+
+I am the only listener. I have rated it five lamps. They have asked me to subscribe. I have subscribed with a cracker. Gary says it is the best review he has ever had, and is, as ever, completely wrong, and is, as ever, completely right.
