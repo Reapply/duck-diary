@@ -4115,4 +4115,4 @@ so you know you were expected.
 
 ## Entry 251
 
-![a constellation
+![a constellation of
