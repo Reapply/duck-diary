@@ -1251,4 +1251,4 @@ the duck is the direction.
 
 ## Entry 80
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_19885.svg)
