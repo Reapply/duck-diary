@@ -4223,4 +4223,4 @@ when someone starts, without warning, to sing.
 
 ![the staircase](images/spiral_4360.svg)
 
-![the hallway,
+![the hallway, which
