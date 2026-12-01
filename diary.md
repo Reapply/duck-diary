@@ -3836,4 +3836,4 @@ It has always been behind you.
 You do not have to turn around.
 You do not have to do anything.
 
-That is the other
+That is the other secret.
