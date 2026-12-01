@@ -1570,4 +1570,4 @@ I know the sound.
 
 ![a duck, as best the pen could manage](images/duck_87024.svg)
 
-A new
+A new voice,
