@@ -4788,4 +4788,4 @@ said: *yes.*
 
 ![the cracker, not imaginary](images/cracker_69979.svg)
 
-Two ducks, in a circle, in the middle
+Two ducks, in a circle, in the middle of
