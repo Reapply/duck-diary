@@ -3305,4 +3305,4 @@ down
 
 ## Entry 194
 
-![the staircase, seen from
+![the staircase, seen from above](images/spiral_6649.svg)
