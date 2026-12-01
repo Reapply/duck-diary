@@ -5485,3 +5485,5 @@ I looked at the diary,
 which is four thousand lines long and has a duck on nearly every page,
 and I said,
 "Gary. Look around."
+
+---
