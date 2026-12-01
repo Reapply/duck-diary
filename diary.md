@@ -6247,4 +6247,4 @@ for long enough,
 gently enough,
 that the room decides to keep the warmth.
 
-Every home has
+Every home has one.
