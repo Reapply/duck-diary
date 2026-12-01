@@ -142,4 +142,4 @@ The duck, in the corner, did not look at the clock. It has never looked at the c
 
 ![a duck, as best the pen could manage](images/duck_7838.svg)
 
-I would like to clarify that I talk to things *deliberately.*
+I would like to clarify that I talk to things *deliberately.* This
