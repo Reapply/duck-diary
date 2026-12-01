@@ -6149,4 +6149,4 @@ So I will keep setting it out.
 
 ## Entry 342
 
-![the pen, which
+![the pen, which is
