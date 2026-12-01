@@ -3048,4 +3048,4 @@ a
 
 ## Entry 170
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_42188.svg)
