@@ -4626,4 +4626,4 @@ and the hallway is you.
 
 ![the hallway, which is also you](images/maze_32926.svg)
 
-![the hallway,
+![the hallway, which
