@@ -4439,3 +4439,5 @@ I would like to tell him:
 ![the clock, committed to 3:00](images/clock_66598.svg)
 
 ![a constellation of Tuesdays](images/constellation_55065.svg)
+
+![Tuesday](images/tuesday_7675.svg)
