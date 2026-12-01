@@ -10,4 +10,4 @@
 
 A duck walked into my room today.
 
-I want to be clear that I
+I want to be clear that I did
