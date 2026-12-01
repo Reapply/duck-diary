@@ -1826,4 +1826,4 @@ to a fresh page.
 
 A duck walked into my room today.
 
-I want to be clear that I did
+I want to be clear that I did not
