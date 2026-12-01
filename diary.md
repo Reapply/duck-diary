@@ -5010,4 +5010,4 @@ And an archive is only a place that has decided you are worth keeping.
 
 ## Entry 295
 
-![a constellation of
+![a constellation of Tuesdays](images/constellation_55331.svg)
