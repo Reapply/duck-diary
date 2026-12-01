@@ -5965,4 +5965,4 @@ so as not to disturb anything that is sleeping.
 Gary has begun to draw.
 
 He does it with the damp that comes up through him in the evenings,
-in
+in long
