@@ -1690,4 +1690,4 @@ The Ceiling makes the sound of a very large person
 trying not to laugh.
 
 It is the first time in all the entries
-that the Ceiling
+that the Ceiling has
