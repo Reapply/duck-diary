@@ -172,4 +172,4 @@ The duck stood next to me, with its head tilted, and listened to the wall too. I
 
 I have noticed that I am writing a lot.
 
-I do not know how many entries there are. I have lost count, and I'm afraid to count, because counting would make it a
+I do not know how many entries there are. I have lost count, and I'm afraid to count, because counting would make it a number,
