@@ -565,4 +565,4 @@ It's blinking back.
 
 ---
 
-## Entry 38 — [the page
+## Entry 38 — [the page was
