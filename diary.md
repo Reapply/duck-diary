@@ -85,3 +85,5 @@ I am leaning toward three. I feel like an idiot, and the duck feels sorry for me
 I slept, I think. I'm not certain. In the dream I was in this exact office, but the walls were all duck. Not *covered* in duck. *Made* of duck. The Ceiling was a very large duck. It did not speak. It chaired the review board with great dignity and approved all of my previous decisions, which is how I knew it was a dream.
 
 When I woke up, the real duck was sitting on my chest.
+
+I
