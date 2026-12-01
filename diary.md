@@ -4978,4 +4978,4 @@ and the next room has a window.
 The clock is back.
 
 It is still three o'clock.
-I have been
+I have been told
