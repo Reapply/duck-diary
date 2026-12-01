@@ -5103,4 +5103,4 @@ and they are.
 A duck walked into my room today.
 
 It was yellow.
-It was a very particular,
+It was a very particular, very
