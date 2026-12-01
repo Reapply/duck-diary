@@ -8292,3 +8292,14 @@ The ducks have convened an audit. There are seventeen of them in a row, in tiny 
 They inspected the lamp (satisfactory), the clock (satisfactory, resting), the drawer inside the drawer (satisfactory, wept slightly), the pen (outstanding), Gary (a wall, but making an effort) and me.
 
 The lead duck stamped my forehead. The stamp said *RECEIVED.* The second stamp said *ADEQUATE.* The third, in handwriting I would know anywhere, said *BELOVED.* I do not know how a stamp does that. I did not file an appeal.
+---
+
+## Entry 441
+
+![a feather left on the desk](images/feather_37626.svg)
+
+Someone told me the plot.
+
+It was the pen. It wrote it on the back of my hand while I slept, in one very long, very small sentence, and when I woke I read it, and I laughed until I had to sit down, and now I cannot remember a word of it, only that it was *so simple,* and *so kind,* and that it explained everything, including the sock.
+
+The ink has faded. The feeling has not. I walk around now like a man who has been told a secret by a bird and has promised to keep it by forgetting it on purpose, very warmly.
