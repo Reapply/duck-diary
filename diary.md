@@ -3340,4 +3340,4 @@ He has been the rail the whole time.
 
 "That is better than a wall."
 
-"I
+"I know,"
