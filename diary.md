@@ -411,4 +411,4 @@ I'll say that again so it's on the record. The duck spoke. It had a calm, reason
 
 I said, "I thought you couldn't talk."
 
-It
+It said,
