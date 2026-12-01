@@ -1097,4 +1097,4 @@ In the circle there is a duck.
 In the duck there is a smaller room.
 In the smaller room there is a man at a desk,
 writing in a diary,
-and he looks
+and he looks up,
