@@ -4014,4 +4014,4 @@ Of course it is.
 
 ![the floor, in tiles](images/tiles_30628.svg)
 
-Two circles, one inside
+Two circles, one inside the
