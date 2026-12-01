@@ -3026,4 +3026,4 @@ building.
 
 ## Entry 168
 
-![the pen, which is a very
+![the pen, which is a very small
