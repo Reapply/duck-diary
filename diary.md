@@ -5471,4 +5471,4 @@ Gary has asked to say something.
 
 I said, "Go on."
 
-He said,
+He said, "I
