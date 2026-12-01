@@ -5428,3 +5428,4 @@ and the pen began to write,
 and I did not read over its shoulder,
 and the lamp leaned in,
 and the whole house,
+every
