@@ -4989,4 +4989,4 @@ I think it has been waiting for someone to draw it.
 
 ## Entry 294
 
-![the rooms,
+![the rooms, one
