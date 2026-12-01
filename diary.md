@@ -1386,3 +1386,4 @@ With the whole room.
 The walls lean in.
 The floor tilts, kindly, like a hand under a chin.
 The lamp, which was out, comes on,
+and
