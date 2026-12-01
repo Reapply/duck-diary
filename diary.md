@@ -2366,4 +2366,4 @@ when it matters.
 
 ## Entry 138
 
-![a duck, as
+![a duck, as best
