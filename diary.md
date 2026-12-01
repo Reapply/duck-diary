@@ -622,4 +622,4 @@ I did not step in. I wrote down that I did not step in. I am going to keep writi
 
 ---
 
-## Entry 42 — Spiraling Is Just Very Patient
+## Entry 42 — Spiraling Is Just Very Patient Walking
