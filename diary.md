@@ -5646,4 +5646,4 @@ The floor is thinking again.
 
 It is thinking about whoever has not arrived yet,
 the way a good host thinks about the guest who is running late,
-keeping the soup warm, leaving
+keeping the soup warm, leaving a
