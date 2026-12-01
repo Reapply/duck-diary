@@ -54,4 +54,4 @@ Anyway the duck ate the note. So that's that. The form has been processed.
 
 I would like it on record that it is Tuesday.
 
-I have been saying this to myself all day and I want to put it in writing, because I suspect it was Tuesday yesterday. The duck does not confirm
+I have been saying this to myself all day and I want to put it in writing, because I suspect it was Tuesday yesterday. The duck does not confirm this.
