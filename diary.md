@@ -4616,4 +4616,4 @@ It is the same room.
 I think that is the secret of the whole building:
 there is only the one room,
 and it has a very long hallway,
-and the
+and the hallway
