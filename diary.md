@@ -670,4 +670,4 @@ It said, "Almost."
 
 ---
 
-## Entry 46 — Almost
+## Entry 46 — Almost What
