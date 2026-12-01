@@ -2120,4 +2120,4 @@ It looks at me.
 
 I think about everything.
 The Tuesdays. The circle. The drawer. The outside that was a room.
-The staircase of
+The staircase of ducks.
