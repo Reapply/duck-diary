@@ -4164,4 +4164,4 @@ I found six doors today.
 ![a keyhole, for a door that was never locked](images/keyhole_46788.svg)
 
 They are all open.
-They are all the color of
+They are all the color of the
