@@ -1598,4 +1598,4 @@ Then, because I remember how it felt, I add:
 
 They sit.
 
-The lamp
+The lamp comes
