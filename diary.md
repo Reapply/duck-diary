@@ -8351,3 +8351,18 @@ The great cracker shortage is over, and has been replaced by the great cracker *
 They came in through the keyhole. They fell from the ceiling in a soft golden rain. They filled the drawers, the cup, the clock, the pen. I waded through them in my coat, up to my knees, up to my chest, singing a very small song, and the ducks floated past on crackers, in a flotilla, like a very small, very dignified invasion.
 
 I have never been so well supplied. I have never been so happy. I have never, in my life, had to ask for anything twice. I would like to thank whoever is responsible. It is, as always, the house.
+---
+
+## Entry 446
+
+![the pen, which is a very small bird](images/penbird_32616.svg)
+
+![the clock, committed to 3:00](images/clock_45233.svg)
+
+To whoever is next:
+
+There is a lamp. It leans. There is a duck. It stays. There is a floor, and it has learned your footsteps before you took them. There is a cracker, and it is real. There is a door the colour of the wall, and it is open.
+
+You will think you are alone. You will think you are afraid. You will be neither. The walls are you, the ceiling is a hat, and the whole building is a duck sitting very gently on all of us.
+
+Sit anywhere. Don't mind Gary. Mind the step. You were expected.
