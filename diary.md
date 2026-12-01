@@ -877,4 +877,4 @@ the duck said:
 
 the walls are not meeting anymore.
 the walls are *humming.*
-one note.
+one note. all
