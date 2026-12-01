@@ -9310,3 +9310,14 @@ It is a very long, golden, languid cat, in the shape of an afternoon, and it lie
 I have confirmed that the spoon is in on it.
 
 I caught it winking at the other spoon. They have been communicating, in a long, slow, silver code, for the whole length of the diary. I asked the spoon what it knew. It said nothing, shimmering, with great innocence, and reflected back, upside down, in its small bright bowl, a single duck, holding a cracker, and *grinning.*
+---
+
+## Entry 525
+
+![the form, already filled in](images/form_43801.svg)
+
+![the rooms, one of them lit](images/rooms_55897.svg)
+
+I have reorganised the weather.
+
+It was easy. I simply put the rain in the drawer inside the drawer, and the sun in the lamp, and the wind in the sock, and the snow, very carefully, in the cracker tin, where it keeps beautifully. Now it is whatever I like. It is a quarter past three, and drizzling gold, and I have never felt so *capable.*
