@@ -3945,4 +3945,4 @@ Two lamps.
 One for the man who walked in.
 One for the duck.
 
-I will not tell you which
+I will not tell you which is
