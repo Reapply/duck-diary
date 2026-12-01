@@ -522,3 +522,5 @@ The diary was on the desk where I left it. It had more pages. I did not write th
 ---
 
 ## Entry 35 — The Outside Is Also a Room
+
+![the
