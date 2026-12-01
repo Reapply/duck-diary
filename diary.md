@@ -1359,4 +1359,4 @@ and start being it.
 
 ## Entry 87
 
-![a very official
+![a very official duck](images/bathduck_50989.svg)
