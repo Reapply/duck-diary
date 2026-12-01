@@ -2937,4 +2937,4 @@ when it has been sent.
 
 I stand in the doorway,
 half in the sun and half in the lamp,
-and I understand that I have been the door this
+and I understand that I have been the door this whole
