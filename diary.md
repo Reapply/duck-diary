@@ -3277,4 +3277,4 @@ in the voice of someone holding a door:
 
 ## Entry 192
 
-![the
+![the floor,
