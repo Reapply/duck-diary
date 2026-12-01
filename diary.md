@@ -1718,3 +1718,4 @@ in a room with no door.
 I show them the drawer.
 I show them the drawer inside the drawer.
 I show them the diaries, stacked, warm, all in different hands,
+all
