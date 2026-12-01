@@ -5559,4 +5559,4 @@ I want to be clear that I did not hear a door.
 
 I put out a cracker.
 I move the chair.
-I keep the corner
+I keep the corner warm.
