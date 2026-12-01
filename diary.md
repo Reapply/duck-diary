@@ -4562,4 +4562,4 @@ It looks back at the footprint it has made.
 It has never made anything before.
 It is astonished.
 
-I am
+I am astonished
