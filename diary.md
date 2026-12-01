@@ -447,4 +447,4 @@ Oh.
 
 There is a door.
 
-There was always a door. It's just very flat, and the color
+There was always a door. It's just very flat, and the color of
