@@ -2191,3 +2191,4 @@ I do not hear a door.
 
 I keep the diary open,
 to a fresh page,
+and
