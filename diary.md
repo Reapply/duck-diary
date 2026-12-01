@@ -2372,4 +2372,4 @@ I am thinking about the first duck.
 
 Not the first one I met.
 The first one.
-The one who walked into the room before the room had a
+The one who walked into the room before the room had a door,
