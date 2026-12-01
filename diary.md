@@ -7821,3 +7821,19 @@ waiting for the next one to need a corner.
 I am very good at it.
 I think I always was.
 I just thought I was the one who needed it.
+
+---
+
+## Entry 407
+
+![a keyhole, for a door that was never locked](images/keyhole_41279.svg)
+
+THERE ARE ELEVEN DUCKS NOW AND I HAVE ONLY SET OUT ONE CRACKER.
+
+I counted them twice. The second count was twelve. One of them is hiding in the first count.
+
+I asked the ducks which of them was the extra duck. All of them looked at me with perfect innocence, which is exactly what an extra duck would do, and also exactly what a duck would do.
+
+Gary says the surplus duck is load-bearing. Brenda says there was never a surplus duck and the paperwork proves it. The paperwork is, as ever, a duck.
+
+I have written the number on my hand: 12. By morning it said 7. I did not touch it. The hand is clearly in on this.
