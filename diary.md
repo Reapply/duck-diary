@@ -5372,4 +5372,4 @@ and someone is going to read it.
 
 A cracker on the desk.
 A map of stars on the ceiling.
-A flower made of circles,
+A flower made of circles, opening
