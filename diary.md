@@ -4398,4 +4398,4 @@ Down.
 
 Down.
 
-The staircase
+The staircase is
