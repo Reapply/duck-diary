@@ -2259,3 +2259,5 @@ He looks at the cracker.
 He looks at me.
 
 "Is it imaginary?" he asks.
+
+"No,"
