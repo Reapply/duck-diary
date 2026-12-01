@@ -5831,4 +5831,4 @@ The walls hum. The floor thinks.
 A duck comes in. A duck goes out.
 
 And at the end of it I am not afraid,
-and I am
+and I am not
