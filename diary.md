@@ -2437,4 +2437,4 @@ exactly like a duck.
 
 ## Entry 141
 
-![the lamp, as seen by the
+![the lamp, as seen by the lamp](images/sunburst_52666.svg)
