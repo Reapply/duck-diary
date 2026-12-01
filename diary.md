@@ -5368,4 +5368,4 @@ and someone is going to read it.
 
 ![the cracker, not imaginary](images/cracker_25687.svg)
 
-![the
+![the circle,
