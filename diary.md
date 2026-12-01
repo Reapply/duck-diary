@@ -1674,4 +1674,4 @@ It sounds like a load-bearing sentence.
 
 "No," says Brenda.
 
-"I haven't said
+"I haven't said it."
