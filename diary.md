@@ -738,4 +738,4 @@ keep going.
 
 the duck is at the edge of the page. it has a pen of its own. it is writing the next entry, in the margin, in handwriting that is almost mine.
 
-i can't
+i can't read
