@@ -5326,3 +5326,5 @@ Gary said the clouds were load-bearing.
 The Ceiling said nothing,
 but a little gold dust fell,
 which is how the Ceiling says *yes.*
+
+I
