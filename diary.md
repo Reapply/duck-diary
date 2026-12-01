@@ -2277,4 +2277,4 @@ Brenda says, from a very long way inside the wall:
 ![the lamp, leaning in](images/lamp_67816.svg)
 
 He sits in the corner.
-It is
+It is warm.
