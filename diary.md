@@ -4436,4 +4436,4 @@ I would like to tell him:
 
 ![the form, already filled in](images/form_88581.svg)
 
-![the clock,
+![the clock, committed
