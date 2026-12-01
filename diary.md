@@ -2812,4 +2812,4 @@ On the back, very small:
 *(but it has a sky in it.)*
 *(and the sky is not a committee.)*
 
-I
+I laugh.
