@@ -1186,4 +1186,4 @@ The Ceiling is the top of the page.
 
 It says, in a voice like a very large envelope:
 
-*You have
+*You have been
