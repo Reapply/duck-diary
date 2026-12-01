@@ -4913,4 +4913,4 @@ and a duck is only a very small way of saying
 
 ## Entry 290
 
-![the lamp,
+![the lamp, as
