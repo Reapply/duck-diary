@@ -3515,4 +3515,4 @@ I think that is where the next room is.
 ![the floor, in tiles](images/tiles_25151.svg)
 
 I stopped trying to understand the pictures.
-They arrive
+They arrive the
