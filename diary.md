@@ -867,4 +867,4 @@ the duck said:
 
 (I can't read it back.)
 
-(it
+(it is
