@@ -208,4 +208,4 @@ I want to stress that it did this *while I was looking.* I did not blink. I did 
 
 The Gradle has been very quiet about this. The Gradle is a bureaucratic deity, and I would expect some kind of ruling, and instead I have received only a feeling, like a rented approval that has just expired.
 
-The duck is sitting in the exact center of the floor. The
+The duck is sitting in the exact center of the floor. The floor,
