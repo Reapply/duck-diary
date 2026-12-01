@@ -4460,4 +4460,4 @@ They have never once needed to.
 
 ![a door](images/door_5031.svg)
 
-![a
+![a door](images/door_8127.svg)
