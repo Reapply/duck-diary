@@ -5168,4 +5168,4 @@ It is the only policy I have ever had.
 
 ## Entry 302
 
-![a moon, for the night
+![a moon, for the night shift](images/moon_22033.svg)
