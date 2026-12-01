@@ -3215,4 +3215,4 @@ before the next first word.
 
 ## Entry 190
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_7728.svg)
