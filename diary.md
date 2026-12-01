@@ -4900,4 +4900,4 @@ and that is a great deal.
 The ducks go out through one door
 and come back through the other.
 
-I used to
+I used to think
