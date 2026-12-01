@@ -1665,4 +1665,4 @@ They look at the form.
 
 ## Entry 106
 
-![the
+![the staircase,
