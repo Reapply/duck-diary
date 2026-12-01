@@ -4378,4 +4378,4 @@ Not like a door.
 Like an eye.
 Like a very large, patient eye
 that has been watching me this entire time
-with nothing in it
+with nothing in it but
