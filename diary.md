@@ -4012,4 +4012,4 @@ Of course it is.
 
 ![the circle, in bloom](images/mandala_88751.svg)
 
-![the floor,
+![the floor, in
