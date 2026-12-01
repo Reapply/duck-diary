@@ -5438,4 +5438,4 @@ and began again.
 
 ## Entry 313
 
-![a moon, for the night
+![a moon, for the night shift](images/moon_57331.svg)
