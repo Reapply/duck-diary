@@ -5714,4 +5714,4 @@ That is what a lamp is for.
 
 ## Entry 324
 
-![a window onto the next
+![a window onto the next room](images/window_13402.svg)
