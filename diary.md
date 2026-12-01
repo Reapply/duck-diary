@@ -6050,4 +6050,4 @@ and a very small, very warm light.
 I said, "Is that the next room?"
 
 And the whole house said, softly, in every voice at once,
-"It is the
+"It is the same
