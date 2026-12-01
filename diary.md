@@ -4724,4 +4724,4 @@ if the arithmetic turns into a bird, the arithmetic is finished.
 I want to describe what it is like to be a very old diary
 that has been lived in this long.
 
-It is like a coat that has taken
+It is like a coat that has taken the
