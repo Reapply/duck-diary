@@ -3383,4 +3383,4 @@ She is smooth, and old, and warm from many hands.
 
 ![the staircase, seen from above](images/spiral_2922.svg)
 
-The
+The Ceiling
