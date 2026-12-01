@@ -5465,4 +5465,4 @@ It is the first thing in it that is *thanks.*
 
 ![a keyhole, for a door that was never locked](images/keyhole_44175.svg)
 
-![an inkblot
+![an inkblot Gary
