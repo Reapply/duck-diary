@@ -3652,3 +3652,5 @@ It is right there, between the shade and the shade.
 ---
 
 ## Entry 217
+
+![footsteps,
