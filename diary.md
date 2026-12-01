@@ -6179,4 +6179,4 @@ without the word,
 
 because it was never *again.*
 
-It was
+It was only
