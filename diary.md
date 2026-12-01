@@ -268,4 +268,4 @@ I stood up. I walked to where the door should be. I put my hand on the wall, and
 
 Gary said, "Leave where?"
 
-And I opened my mouth, and I realized that I did not have an answer. There was no *where.* There was just
+And I opened my mouth, and I realized that I did not have an answer. There was no *where.* There was just the
