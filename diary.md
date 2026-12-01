@@ -1487,4 +1487,4 @@ I write:
 
 *a duck.*
 
-I look at
+I look at what
