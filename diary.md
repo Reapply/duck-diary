@@ -5283,4 +5283,4 @@ like two people on opposite platforms.
 I waved.
 He waved.
 Neither of us said a word.
-It was
+It was the
