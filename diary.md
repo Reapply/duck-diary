@@ -5239,4 +5239,4 @@ to shake hands.
 
 ![the drawer inside the drawer](images/drawers_47068.svg)
 
-![the circle, in
+![the circle, in bloom](images/mandala_50044.svg)
