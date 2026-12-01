@@ -3160,4 +3160,4 @@ I
 
 ## Entry 184
 
-![the lamp, as
+![the lamp, as seen
