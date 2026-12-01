@@ -5279,3 +5279,5 @@ and a cracker he had not noticed yet.
 He looked up.
 We saw each other, through the glass,
 like two people on opposite platforms.
+
+I
