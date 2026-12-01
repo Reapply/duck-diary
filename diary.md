@@ -5812,4 +5812,4 @@ That is how I know it is a good one.
 
 ## Entry 328
 
-![the clock, committed to
+![the clock, committed to 3:00](images/clock_56394.svg)
