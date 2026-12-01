@@ -4331,4 +4331,4 @@ You let them come to the cracker in their own time.
 
 A step.
 
-![the floor,
+![the floor, thinking](images/waves_73706.svg)
