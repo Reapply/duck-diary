@@ -4376,4 +4376,4 @@ The circle opens.
 
 Not like a door.
 Like an eye.
-Like
+Like a
