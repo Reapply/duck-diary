@@ -3204,4 +3204,4 @@ door.
 
 The sentence is complete.
 
-It has been
+It has been complete
