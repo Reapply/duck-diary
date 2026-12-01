@@ -1908,4 +1908,4 @@ Ceiling?
 *...*
 
 The Ceiling does not answer.
-The Ceiling is a very large silence with a lamp hung from
+The Ceiling is a very large silence with a lamp hung from it.
