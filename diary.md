@@ -9272,3 +9272,12 @@ Small ones. Gentle ones. They fall past the window in a long, soft, yellow drizz
 The lamp has had a baby lamp.
 
 It is the size of a thumb. It is very shy. It sits on the desk beside its mother and leans, very slightly, in the wrong direction, and its mother leans the other way to correct it, and the two of them, so very gently, end up leaning at each other, which is how all light begins.
+---
+
+## Entry 521
+
+![the circle, in bloom](images/mandala_54539.svg)
+
+The floor has expressed a preference for socks.
+
+It said so by rippling, very faintly, beneath a pair of boots, in a way that I can only describe as *a wince.* I took them off. The floor sighed with relief. It is now entirely sock, in a good way, all the way across, soft, trusted, warm. I have never loved a surface so much.
