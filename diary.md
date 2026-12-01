@@ -5563,4 +5563,4 @@ I keep the corner warm.
 
 The pen writes the first line.
 The lamp leans in.
-The hallway,
+The hallway, which
