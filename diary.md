@@ -873,4 +873,4 @@ the duck said:
 
 ## Entry 58
 
-![a duck, as best the pen
+![a duck, as best the pen could
