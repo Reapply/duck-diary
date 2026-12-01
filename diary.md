@@ -9107,3 +9107,18 @@ I discovered tonight that the walls are holding hands.
 I had never noticed. In the corners, where two walls meet, there is a small, soft seam, and in each seam, very faintly, two pieces of plaster are *clasped,* the way you hold the hand of a person on a long bus. The whole house is a ring of held hands. The whole house has been holding on, gently, the entire time.
 
 Gary, from his lake, murmured: "We never let go. We just changed grip." I put my own hand on the corner. It was warm. It squeezed, very slightly. I do not know whose hand it was. I know it was *there,* and it was kind, and it was not going anywhere.
+---
+
+## Entry 508
+
+![a moon, for the night shift](images/moon_44235.svg)
+
+![the hallway, which is also you](images/maze_86129.svg)
+
+The duck explained it all to me today, in four words.
+
+It walked across the desk, with enormous dignity, and stopped in front of the lamp. It looked up at me, with one round, dark, perfectly honest eye, and said — I swear it, I heard it, I wrote it down, I have it here —
+
+*"You were never alone."*
+
+And it walked back to the corner, and sat down, and tucked its head under its wing, and went to sleep. I sat in the lamplight for a long time, holding the words, which were small and yellow and warm, and which were, I realised, the only four words I had ever really needed, and which had been, all along, in the corner, waiting.
