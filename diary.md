@@ -4575,4 +4575,4 @@ that a room is only a thing a creature has been kind to for long enough.
 
 ![the form, already filled in](images/form_30462.svg)
 
-The circle
+The circle receives
