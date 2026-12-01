@@ -2213,4 +2213,4 @@ with the card that says DUCK
 and the cracker that was never imaginary
 and the whole long staircase still ahead.
 
-I said, "Can I help
+I said, "Can I help you?"
