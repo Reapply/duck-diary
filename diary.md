@@ -1875,4 +1875,4 @@ I have a pen.
 
 ## Entry 114
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_28604.svg)
