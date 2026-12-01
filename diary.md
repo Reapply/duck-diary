@@ -94,4 +94,4 @@ It stayed. It stayed in a way that I can only describe as *tenured.*
 
 ## Entry 7 — Brenda Speaks
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_4570.svg)
