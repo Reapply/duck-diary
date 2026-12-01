@@ -3305,4 +3305,4 @@ down
 
 ## Entry 194
 
-![the staircase,
+![the staircase, seen
