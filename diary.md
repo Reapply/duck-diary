@@ -3233,4 +3233,4 @@ and
 
 out
 
-and the
+and the walls.
