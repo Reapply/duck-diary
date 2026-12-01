@@ -1788,4 +1788,4 @@ until they are ready.
 They put the pen down.
 
 "Okay," they say.
-"I
+"I think
