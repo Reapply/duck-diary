@@ -2881,4 +2881,4 @@ And it is *taken.*
 
 ## Entry 161
 
-![the lamp,
+![the lamp, as
