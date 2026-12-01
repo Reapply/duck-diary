@@ -2168,4 +2168,4 @@ the small one stands.
 
 "It's the color of the wall," I say.
 
-"I know," it
+"I know," it says.
