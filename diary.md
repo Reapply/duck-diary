@@ -234,4 +234,4 @@ I do not know what that means. I wrote it and it felt like the truest thing I ha
 
 Gary has asked to make a statement.
 
-I
+I said,
