@@ -628,4 +628,4 @@ I did not step in. I wrote down that I did not step in. I am going to keep writi
 
 I have decided something about the spiral.
 
-It is not falling. Falling has a bottom. This is walking, in a circle that tightens, past the same lamp, the same chair, the
+It is not falling. Falling has a bottom. This is walking, in a circle that tightens, past the same lamp, the same chair, the same
