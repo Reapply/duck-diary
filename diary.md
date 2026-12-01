@@ -5098,4 +5098,4 @@ and they are.
 
 ![the lamp, or possibly an eye](images/eye_44769.svg)
 
-![a feather left on
+![a feather left on the
