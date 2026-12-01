@@ -857,4 +857,4 @@ the duck said:
 
 ## Entry 57
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_43857.svg)
