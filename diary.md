@@ -561,4 +561,4 @@ I have not written entry 38. I'm going to leave it blank and see what happens. I
 
 ...
 
-It's
+It's blinking
