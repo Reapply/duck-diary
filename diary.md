@@ -3819,4 +3819,4 @@ There are so many lamps.
 
 ![a moon, for the night shift](images/moon_19323.svg)
 
-They
+They are
