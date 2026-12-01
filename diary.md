@@ -1713,4 +1713,4 @@ in a room with no door.
 
 ## Entry 108
 
-![a door the color
+![a door the color of
