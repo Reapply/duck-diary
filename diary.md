@@ -2410,4 +2410,4 @@ It is the warmest thing in the building.
 
 ## Entry 140
 
-![a duck,
+![a duck, as
