@@ -1412,4 +1412,4 @@ it is fine.
 
 ![a duck, as best the pen could manage](images/duck_59731.svg)
 
-it
+it is
