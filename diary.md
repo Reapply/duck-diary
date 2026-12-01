@@ -2702,4 +2702,4 @@ I put my hand on Brenda.
 
 "It is a very boring secret."
 
-"...it is a
+"...it is a *magnificent*
