@@ -3554,3 +3554,4 @@ closer.
 
 and in the middle, a small warm point,
 which is either the sun
+or
