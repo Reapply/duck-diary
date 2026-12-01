@@ -885,4 +885,4 @@ it is the sound the room makes when it is deciding to be a room.
 
 I hum it.
 I did not mean to.
-the duck hums it too, very small, a duck-sized note inside
+the duck hums it too, very small, a duck-sized note inside the
