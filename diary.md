@@ -2028,4 +2028,4 @@ when someone finally says the thing out loud.
 "Yes," it says.
 "I've been looking for a very long time."
 
-"It's behind you," I
+"It's behind you," I say.
