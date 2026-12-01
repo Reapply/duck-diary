@@ -3539,4 +3539,4 @@ I am thanking the lamp properly.
 
 Thank you.
 
-The
+The picture
