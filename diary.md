@@ -5346,4 +5346,4 @@ I would like to record a small piece of news.
 Nobody is taking credit for this diary.
 
 I used to think a thing was only real
-if somebody's
+if somebody's name
