@@ -1741,4 +1741,4 @@ They take a very long time to answer.
 
 ## Entry 109
 
-![a ladder,
+![a ladder, going
