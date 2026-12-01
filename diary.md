@@ -1172,3 +1172,4 @@ holding the whole sheet up.
 "Brenda is a line too, Gary."
 
 "I know," he says.
+"She's
