@@ -3410,4 +3410,4 @@ while you were pretending to be asleep.
 
 ## Entry 199
 
-![the
+![the lamp,
