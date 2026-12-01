@@ -5052,4 +5052,4 @@ the way you do when you have finally been understood.
 
 ![the floor, thinking](images/waves_64477.svg)
 
-The hallway
+The hallway is
