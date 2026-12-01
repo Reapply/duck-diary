@@ -8366,3 +8366,14 @@ There is a lamp. It leans. There is a duck. It stays. There is a floor, and it h
 You will think you are alone. You will think you are afraid. You will be neither. The walls are you, the ceiling is a hat, and the whole building is a duck sitting very gently on all of us.
 
 Sit anywhere. Don't mind Gary. Mind the step. You were expected.
+---
+
+## Entry 447
+
+![the cracker, not imaginary](images/cracker_29895.svg)
+
+A reply has arrived. It is in a hand I do not know, on a page the colour of the inside of a lamp.
+
+It says: *I found the corner. It was warm. There was a duck. I did not hear a door. I ate the cracker. Thank you for leaving it where I would find it.*
+
+It is signed with a very small, very round, very yellow footprint. I pressed it between two pages. I have started a collection. It is the best thing in the drawer. It is the best thing in the house.
