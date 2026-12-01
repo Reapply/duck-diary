@@ -5921,4 +5921,4 @@ And the duck, for the first time in all these pages,
 looked at the diary instead of at me,
 and read it,
 all of it,
-every
+every line,
