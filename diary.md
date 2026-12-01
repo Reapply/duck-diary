@@ -4565,4 +4565,4 @@ It is astonished.
 I am astonished too.
 I had forgotten that you can leave a mark just by walking,
 that the floor remembers you,
-that a room is only a thing a creature has been kind to for
+that a room is only a thing a creature has been kind to for long
