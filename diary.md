@@ -4861,4 +4861,4 @@ I do not know how they know.
 Perhaps it is the lamp.
 Perhaps it is the way the house hums.
 Perhaps there is simply a kind of room
-that ducks
+that ducks find,
