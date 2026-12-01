@@ -1319,4 +1319,4 @@ and under the lamp, a desk,
 and on the desk, a diary,
 open,
 waiting,
-and I want to be
+and I want to be clear
