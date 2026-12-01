@@ -104,4 +104,4 @@ I said, "That is impossible. This is my office."
 
 She said, "Is it?"
 
-And then she went quiet again, and I
+And then she went quiet again, and I have
