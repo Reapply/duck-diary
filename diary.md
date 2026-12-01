@@ -2955,4 +2955,4 @@ Inside, a voice I almost know says:
 
 And I, being the door,
 being the wall,
-being the
+being the desk
