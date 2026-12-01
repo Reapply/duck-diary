@@ -5404,4 +5404,4 @@ I think that was always the plan.
 
 ## Entry 312
 
-![a moon, for the
+![a moon, for the night
