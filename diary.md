@@ -2235,4 +2235,4 @@ It is like looking at the lamp from inside the lamp.
 I want to warn him.
 I want to say: the walls are kind, the form is a courtesy, Tuesday is just the day the door is open.
 
-I do
+I do not.
