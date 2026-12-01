@@ -5493,3 +5493,5 @@ and I said,
 ![a feather left on the desk](images/feather_94883.svg)
 
 ![the lamp, or possibly an eye](images/eye_41252.svg)
+
+Entry
