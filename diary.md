@@ -696,4 +696,4 @@ I'm still here.
 
 ## Entry 48 — Another
 
-![the lamp, as seen by the
+![the lamp, as seen by the lamp](images/sunburst_11371.svg)
