@@ -3852,4 +3852,4 @@ wider.
 
 warmer.
 
-![a moon, for the
+![a moon, for the night
