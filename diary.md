@@ -4254,4 +4254,4 @@ Thank you.
 
 Thank you for the light.
 Thank you for leaning in.
-Thank
+Thank you
