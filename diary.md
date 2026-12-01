@@ -5277,4 +5277,4 @@ with a lamp on,
 and a cracker he had not noticed yet.
 
 He looked up.
-We saw each
+We saw each other,
