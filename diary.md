@@ -9339,3 +9339,10 @@ Brenda got a haircut. It is a very small fringe of paper, trimmed neatly across 
 There has been an emergency. Nothing has happened.
 
 The alarm went off at noon: a long, low, gold chime from the Ceiling. Every duck stood to attention. Gary braced. I ran to the window, the door, the drawer, the lamp. And nothing was wrong. The light fell. The floor held. The cracker was a cracker. The chime, I realised, was only the house, clearing its throat, to say: *I just wanted you to know I'm here.*
+---
+
+## Entry 528
+
+![the pen, which is a very small bird](images/penbird_72467.svg)
+
+The diary has reached orbit. I can see it from the window: a small, bright, round thing, circling the house, trailing a long gold ribbon of pages, with a very faint lamp on the inside. It is going around and around, at a perfectly steady pace, in the great soft dark, and every time it passes the window it waves, and I wave back, and the duck, at my feet, tilts its head, and says nothing, with *pride.*
