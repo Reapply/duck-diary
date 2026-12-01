@@ -2191,4 +2191,4 @@ I do not hear a door.
 
 I keep the diary open,
 to a fresh page,
-and the pen, the small bird, hops onto
+and the pen, the small bird, hops onto my
