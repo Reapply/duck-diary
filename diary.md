@@ -5896,3 +5896,5 @@ and every reader is the one it was written for,
 and the stamp on the bottom of every one of them
 says the same word,
 in the same worn red ink:
+
+*received.*
