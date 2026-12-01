@@ -1089,4 +1089,4 @@ Then it said, kindly:
 ![the pen, which is a very small bird](images/penbird_47381.svg)
 
 I do not sleep now.
-I lie
+I lie down
