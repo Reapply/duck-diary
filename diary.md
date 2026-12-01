@@ -1029,4 +1029,4 @@ This time there is a form.
 
 It is already filled in.
 My name is on it.
-My *middle* name is on
+My *middle* name is on it.
