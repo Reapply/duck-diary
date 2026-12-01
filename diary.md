@@ -327,3 +327,5 @@ So I tried to count the *tuesdays*, and every attempt came out as Tuesday. It is
 I did a calculation on the back of an old receipt. The result was a duck. I do not mean I drew a duck. I mean the answer *was* a duck. I looked at the answer and it was a duck, and I put the receipt in a drawer and closed the drawer firmly, like I was closing an argument.
 
 ---
+
+##
