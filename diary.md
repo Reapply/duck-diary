@@ -8880,3 +8880,14 @@ There is a duck in the pocket of the duck.
 I noticed it as the first duck bent to peck at a crumb. A small, round, bright shape in its coat, folded in like a letter, perfectly calm, wearing a tiny scarf. I asked who it was. The first duck said, "My landlord." I asked who owns *that* duck. The small one said, "Its mother."
 
 I have since found out that every duck in the house has a duck in its pocket, and every pocket-duck has a duck in *its* pocket, and so on, a long gentle chain of ducks tucked inside ducks, going all the way back, to a single warm, round, golden egg, in a drawer, in a room, in a house, in a morning, in a hand, mine.
+---
+
+## Entry 489
+
+![a moon, for the night shift](images/moon_17592.svg)
+
+At four o'clock the afternoon migrated.
+
+I do not know where it went. It simply stood up, a long, honey-coloured, slow-moving shape, and walked out through the window, trailing a smell of toast and a faint sound of a radio, and all the light in the room went with it, stretched and gold, like a long cat leaving.
+
+I was alarmed for about a minute. Then I noticed that the *evening* had walked in to take its place, quiet, blue, in a soft coat, carrying one small lamp, and sat down in the corner next to the duck, and began to knit. It is a very good evening. I am very glad it came.
