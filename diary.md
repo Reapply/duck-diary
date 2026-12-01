@@ -2192,4 +2192,4 @@ I do not hear a door.
 I keep the diary open,
 to a fresh page,
 and the pen, the small bird, hops onto my hand,
-and I write the only sentence
+and I write the only sentence there
