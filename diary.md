@@ -3386,4 +3386,4 @@ She is smooth, and old, and warm from many hands.
 The Ceiling is the stairwell.
 
 It arches over everything,
-high and gold
+high and gold and
