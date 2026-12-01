@@ -1907,4 +1907,4 @@ Ceiling?
 
 *...*
 
-The Ceiling does
+The Ceiling does not
