@@ -3880,4 +3880,4 @@ softer.
 
 And the sky is a room.
 And the room is a diary.
-And the
+And the diary
