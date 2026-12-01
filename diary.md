@@ -3136,4 +3136,4 @@ be
 
 ## Entry 181
 
-![a window onto
+![a window onto the
