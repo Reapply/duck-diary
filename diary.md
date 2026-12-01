@@ -3742,4 +3742,4 @@ The room is the circle.
 The circle is the duck.
 The duck is the page.
 The page is the door.
-The door
+The door is
