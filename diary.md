@@ -2183,4 +2183,4 @@ It goes.
 *pap.*
 *pap.*
 
-And I do the thing a duck
+And I do the thing a duck does.
