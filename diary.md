@@ -1672,4 +1672,4 @@ It sounds like a load-bearing sentence.
 
 "I have a suggestion for the new one," he says.
 
-"No," says
+"No," says Brenda.
