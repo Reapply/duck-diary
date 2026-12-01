@@ -4670,4 +4670,4 @@ leans in.
 I want to be clear that I did not hear a door.
 
 I did not need to.
-The room was
+The room was already
