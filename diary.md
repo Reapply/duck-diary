@@ -1436,4 +1436,4 @@ i
 
 ![a feather left on the desk](images/feather_42454.svg)
 
-A duck walked into
+A duck walked into my
