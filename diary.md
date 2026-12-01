@@ -5630,4 +5630,4 @@ Under *reason for request* I wrote nothing.
 Under *signature* I drew a small, warm circle,
 and the circle was exactly the right size.
 
-The
+The duck
