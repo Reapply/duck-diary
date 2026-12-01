@@ -369,4 +369,4 @@ The duck looked at the line. Then it looked at me. Then it did something I did n
 
 It *smiled.*
 
-Ducks
+Ducks cannot
