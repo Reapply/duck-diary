@@ -1497,4 +1497,4 @@ Nobody corrects it.
 
 ## Entry 97
 
-![a feather left on
+![a feather left on the
