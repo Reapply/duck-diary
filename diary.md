@@ -6250,4 +6250,4 @@ that the room decides to keep the warmth.
 Every home has one.
 Yours does.
 Look at the floor by the window,
-or the chair that only ever fits
+or the chair that only ever fits one
