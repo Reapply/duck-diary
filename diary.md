@@ -1915,4 +1915,4 @@ I have learned to take that as a yes.
 
 ## Entry 116
 
-![a door the color of the
+![a door the color of the wall](images/door_65265.svg)
