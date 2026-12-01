@@ -6003,4 +6003,4 @@ It says, in her very upright hand:
 *(It was only ever fear, filed in triplicate.)*
 
 I pin it to the wall.
-I pin it very carefully,
+I pin it very carefully, in
