@@ -5149,4 +5149,4 @@ He thinks it is a factory.
 
 ![the floor, thinking](images/waves_53523.svg)
 
-![a window onto the next
+![a window onto the next room](images/window_31904.svg)
