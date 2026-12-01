@@ -3300,3 +3300,5 @@ is only a very long way home.
 ![the circle, in bloom](images/mandala_71781.svg)
 
 down
+
+---
