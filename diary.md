@@ -2706,4 +2706,4 @@ I put my hand on Brenda.
 
 "Tell me."
 
-And Brenda tells
+And Brenda tells me.
