@@ -5245,4 +5245,4 @@ Somebody has left a message in the drawer inside the drawer.
 
 It is not for me.
 I could tell by the way it was folded:
-carefully, in thirds, the way you fold
+carefully, in thirds, the way you fold something
