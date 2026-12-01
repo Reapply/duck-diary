@@ -2719,4 +2719,4 @@ Some things you only keep by listening.
 
 ## Entry 154
 
-![the circle on
+![the circle on the
