@@ -4357,4 +4357,4 @@ Three lamps come on at once.
 
 I am not going to describe what the light does to the walls.
 I will only say that Gary looks, for a moment,
-like a very old
+like a very old cathedral
