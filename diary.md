@@ -1096,3 +1096,4 @@ In the floor there is a circle.
 In the circle there is a duck.
 In the duck there is a smaller room.
 In the smaller room there is a man at a desk,
+writing
