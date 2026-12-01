@@ -3364,4 +3364,4 @@ She has been the banister the whole time.
 "There is a difference."
 "Somebody had to hold them so you didn't have to."
 
-I put my hand on
+I put my hand on her.
