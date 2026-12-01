@@ -9364,3 +9364,12 @@ Warm: the lamp. The corner. The chair. The cracker. The floor, in socks. The cup
 And you are still here.
 
 I want to say that clearly, at the end of a very long diary, in the plainest hand I have. You are still here. You read all of it, or some of it, or you have just arrived, and all of it was for you, and none of it was in the way. The lamp is on. The corner is warm. A duck has just walked in. It is Tuesday. *You were expected.*
+---
+
+## Entry 531
+
+![the rooms, one of them lit](images/rooms_95548.svg)
+
+THE CRACKER TIN IS BIGGER ON THE INSIDE.
+
+I put my arm in to the elbow and kept going. There is a *hallway* in there. There are tiny lamps along it, and tiny doors, and a very long carpet, and at the far end, small as a pin, a table, set for tea, with a duck in a waistcoat pouring. He looked up. He raised a very small cup. I raised an imaginary one. We drank, across the entire length of the tin, in perfect, courteous silence.
