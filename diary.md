@@ -1797,4 +1797,4 @@ They put the pen down.
 "It's the color of the wall."
 "I can see it now."
 
-I do not
+I do not stand.
