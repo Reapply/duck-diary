@@ -4824,4 +4824,4 @@ so that nobody has to feel watched while they are hungry.
 
 ## Entry 286
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_51182.svg)
