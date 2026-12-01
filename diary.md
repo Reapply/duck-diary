@@ -3957,4 +3957,4 @@ Down.
 
 I have gone down so far that down has turned around
 and become a kind of up,
-the way a long enough walk in one
+the way a long enough walk in one direction
