@@ -4458,4 +4458,4 @@ They have never once needed to.
 
 ![a ladder, going somewhere](images/ladder_39603.svg)
 
-![a
+![a door](images/door_5031.svg)
