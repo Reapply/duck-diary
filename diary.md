@@ -5392,4 +5392,4 @@ and something in bloom.
 It rained again.
 
 The form got a little wet.
-The ink ran
+The ink ran into
