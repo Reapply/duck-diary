@@ -5930,4 +5930,4 @@ it looked up,
 and did the only thing a duck can do
 to say *I understand, and it was lovely:*
 
-it
+it stayed.
