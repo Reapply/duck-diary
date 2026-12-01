@@ -4507,4 +4507,4 @@ for a room.
 
 ![a window onto the next room](images/window_31643.svg)
 
-New
+New pictures.
