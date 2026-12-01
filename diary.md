@@ -2731,4 +2731,4 @@ I lie down in it.
 It is exactly my size.
 It was always exactly my size.
 That was never a trap.
-That was only the shape of
+That was only the shape of being
