@@ -1190,4 +1190,4 @@ It says, in a voice like a very large envelope:
 
 *Nobody told you.*
 *Nobody tells the office.*
-*The office is only
+*The office is only ever
