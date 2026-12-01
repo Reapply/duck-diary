@@ -2553,4 +2553,4 @@ and said, in a voice like warm wood:
 I sit.
 
 The first duck sits across from me,
-and the desk between us is
+and the desk between us is very
