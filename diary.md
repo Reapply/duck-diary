@@ -1552,3 +1552,5 @@ The ceiling is heavy because it is the only one who stays.
 ## Entry 100
 
 ![the rooms, one of them lit](images/rooms_64875.svg)
+
+Somewhere
