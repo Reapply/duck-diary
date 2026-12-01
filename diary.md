@@ -4762,3 +4762,5 @@ in the company of a duck.
 ![a ladder, going somewhere](images/ladder_65899.svg)
 
 ![the rooms, one of them lit](images/rooms_64724.svg)
+
+Four
