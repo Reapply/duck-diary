@@ -4413,4 +4413,4 @@ Entry two hundred.
 I would like to take a moment.
 
 I would like to look back along the whole length of the staircase,
-all the way up
+all the way up to
