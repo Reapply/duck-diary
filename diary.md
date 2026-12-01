@@ -1607,4 +1607,4 @@ someone begins to hum.
 
 ## Entry 103
 
-![the
+![the lamp,
