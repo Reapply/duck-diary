@@ -1021,4 +1021,4 @@ Brenda knows how this ends and is being very professional about it.
 
 ## Entry 68
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_78193.svg)
