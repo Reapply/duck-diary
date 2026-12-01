@@ -3547,3 +3547,5 @@ The picture is, somehow, leaning in.
 ## Entry 208
 
 ![the circle, in bloom](images/mandala_43947.svg)
+
+closer.
