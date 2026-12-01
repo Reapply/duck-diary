@@ -1835,4 +1835,4 @@ It was shorter.
 It had a coat on, though there was no weather.
 
 It looked at me the way an inspector looks at a restaurant
-it
+it has
