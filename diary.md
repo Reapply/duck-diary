@@ -5214,4 +5214,4 @@ like a held note finally let go.
 
 ## Entry 304
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_47954.svg)
