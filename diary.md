@@ -2828,4 +2828,4 @@ and a very strange Tuesday.
 
 ![a duck, as best the pen could manage](images/duck_56834.svg)
 
-I put
+I put the
