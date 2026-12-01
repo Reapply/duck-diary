@@ -6165,4 +6165,4 @@ And it said nothing,
 kindly,
 and sat down in the corner,
 and the lamp leaned in,
-and the pen
+and the pen began
