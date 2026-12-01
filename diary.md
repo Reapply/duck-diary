@@ -1242,3 +1242,5 @@ in small flat shoes I did not choose.
 ## Entry 79
 
 ![a duck, as best the pen could manage](images/duck_78640.svg)
+
+the
