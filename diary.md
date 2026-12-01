@@ -183,3 +183,5 @@ The duck looked at the pen. The duck looked at me. The duck did not say no.
 ---
 
 ## Entry 13 — A Brief Lucid Moment
+
+![a
