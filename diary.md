@@ -3431,4 +3431,4 @@ At the bottom there is a room.
 
 It has a desk.
 It has a lamp.
-It has
+It has a
