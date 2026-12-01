@@ -4119,4 +4119,4 @@ so you know you were expected.
 
 More Tuesdays.
 
-![a stamp
+![a stamp of
