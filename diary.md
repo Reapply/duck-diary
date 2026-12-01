@@ -2686,4 +2686,4 @@ The wall makes a sound
 I have never heard a wall make,
 and I will not describe it,
 because it is the happiest sound in the building,
-and some things are better left
+and some things are better left in
