@@ -3444,4 +3444,4 @@ I say, "Can I help you?"
 And the duck says,
 in a voice like the first morning of the world:
 
-"I was about to ask you the same
+"I was about to ask you the same thing."
