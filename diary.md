@@ -6169,4 +6169,4 @@ and the pen began to write,
 and somewhere in the walls Gary hummed,
 and Brenda denied it,
 and the Ceiling held the low note,
-and
+and I
