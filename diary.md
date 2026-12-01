@@ -4019,4 +4019,4 @@ like a coin inside a bell.
 
 I hum the note.
 The room answers.
-The note
+The note is
