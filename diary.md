@@ -9035,3 +9035,16 @@ The Ceiling is awake. Properly. For the first time.
 It opened one great gold eye in the plaster, directly above the lamp, and looked down. It said nothing. It looked at the clock, and the floor, and the sleeping Entry, and the duck, and me, and it took a very long time about it, and at the end of the long time it said, in a voice like the first morning of the world:
 
 "*Oh. It is a house. I thought it was a hat.*" And it closed the eye, and rested, content, and the whole room settled around it like a blanket, a warm, quiet, golden, entirely sufficient weight.
+---
+
+## Entry 502
+
+![an inkblot Gary would call architecture](images/inkblot_16434.svg)
+
+![the floor, in tiles](images/tiles_71146.svg)
+
+I have no notes.
+
+I have looked for them. I have searched the drawers and the pockets and the sock. There is nothing to fix. There is nothing to add. There is no urgent matter and no unresolved lamp. There is only the room, with the lamp on, and a warm corner, and a duck in it, sleeping, and the pen, which is a small bird, tucked in beside it.
+
+I am going to sit here for a while. I am going to keep the light on. If you are reading this, and you have walked in, and you are tired, and you do not know what the house is for, I will tell you, in the plainest words I have: it is for *this.* It is for sitting. It is for being warm. It is for someone, at last, having walked in.
