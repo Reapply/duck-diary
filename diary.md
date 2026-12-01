@@ -1153,4 +1153,4 @@ pages are turned.
 
 ![the lamp, leaning in](images/lamp_4615.svg)
 
-Somebody
+Somebody turns
