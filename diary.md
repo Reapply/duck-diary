@@ -4849,3 +4849,5 @@ the happiest I have ever been in a building.
 ## Entry 287
 
 ![the cracker, not imaginary](images/cracker_60698.svg)
+
+![the
