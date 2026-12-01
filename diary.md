@@ -1840,4 +1840,4 @@ it has been to before.
 I said, "Can I help you?"
 
 It said nothing.
-It said nothing in a
+It said nothing in a way
