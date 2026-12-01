@@ -162,4 +162,4 @@ Brenda is not participating, which means Brenda is the one running it.
 
 I have put my ear against the wall to listen. The wall was warm. I do not want to talk about the wall being warm.
 
-The duck stood next to me, with its head tilted, and listened to the wall too. It stayed there for a long time. I felt, strangely, less alone. We stood together,
+The duck stood next to me, with its head tilted, and listened to the wall too. It stayed there for a long time. I felt, strangely, less alone. We stood together, a
