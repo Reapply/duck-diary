@@ -2427,4 +2427,4 @@ The small bird flutters, once, and settles.
 
 "And then?"
 
-"And then someone walks
+"And then someone walks in."
