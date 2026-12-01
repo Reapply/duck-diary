@@ -6290,4 +6290,4 @@ and they have saved you a seat.
 
 I said, "Can I help you?"
 
-And the duck said
+And the duck said nothing,
