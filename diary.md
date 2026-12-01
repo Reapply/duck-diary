@@ -4589,4 +4589,4 @@ The circle was always going to.
 
 ![a ladder, going somewhere](images/ladder_11438.svg)
 
-We
+We go
