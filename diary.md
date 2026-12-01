@@ -5153,4 +5153,4 @@ He thinks it is a factory.
 
 Strangers have begun to come.
 
-They do
+They do not
