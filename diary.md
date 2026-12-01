@@ -1243,4 +1243,4 @@ in small flat shoes I did not choose.
 
 ![a duck, as best the pen could manage](images/duck_78640.svg)
 
-the duck is not behind
+the duck is not behind me.
