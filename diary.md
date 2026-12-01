@@ -526,3 +526,5 @@ The diary was on the desk where I left it. It had more pages. I did not write th
 ![the rooms, one of them lit](images/rooms_48076.svg)
 
 I have worked it out and I wish I hadn't.
+
+The
