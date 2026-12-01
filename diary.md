@@ -2855,4 +2855,4 @@ The diary, open.
 
 I open it.
 
-And the sky
+And the sky is
