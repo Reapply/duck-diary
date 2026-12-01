@@ -3249,4 +3249,4 @@ that has finally, finally been allowed to dream.
 
 ## Entry 191
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_82649.svg)
