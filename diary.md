@@ -2437,4 +2437,4 @@ exactly like a duck.
 
 ## Entry 141
 
-![the lamp,
+![the lamp, as
