@@ -2313,4 +2313,4 @@ that I recognize from a mirror I no longer own.
 
 He writes the title.
 
-*THE
+*THE DIARY*
