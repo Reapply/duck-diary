@@ -5324,4 +5324,4 @@ I pinned them all to the wall.
 Brenda did not object.
 Gary said the clouds were load-bearing.
 The Ceiling said nothing,
-but a little gold dust
+but a little gold dust fell,
