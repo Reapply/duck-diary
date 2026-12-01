@@ -5799,3 +5799,4 @@ I thought the middle was where you got lost.
 It is where you get found.
 
 It is where the lamp can reach you from every side,
+where
