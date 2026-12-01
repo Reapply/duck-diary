@@ -5705,4 +5705,4 @@ into skies, into puddles, into other offices,
 and every time I turned around and found the lamp.
 
 This time I do not turn around.
-I
+I trust
