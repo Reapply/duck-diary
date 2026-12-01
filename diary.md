@@ -363,4 +363,4 @@ I want it noted that the duck blinked.
 
 In all this time, I have not seen it blink. I assumed it didn't, that it was one of those creatures that did not need to. And today it blinked, once, slowly, like it was turning the page on something.
 
-The room changed. Not a lot. The lamp was in a slightly different position. The chair was on the other side of the desk. The circle on the floor had a thin line through it that had not been there
+The room changed. Not a lot. The lamp was in a slightly different position. The chair was on the other side of the desk. The circle on the floor had a thin line through it that had not been there before,
