@@ -4678,4 +4678,4 @@ It was only waiting for a duck.
 
 ## Entry 279
 
-![the
+![the floor,
