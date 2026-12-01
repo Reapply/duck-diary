@@ -4621,3 +4621,5 @@ and the hallway is you.
 ---
 
 ## Entry 276
+
+![the
