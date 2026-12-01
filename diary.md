@@ -614,4 +614,4 @@ The real duck is fine. The real duck has never once been anything but fine. I am
 
 The circle on the floor is bigger.
 
-I have a pencil and I have
+I have a pencil and I have been
