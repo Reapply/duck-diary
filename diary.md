@@ -6972,3 +6972,54 @@ and it shut with the sound
 a good book makes
 when you set it down
 to go and make tea.
+
+---
+
+## Entry 374
+
+![the floor, in tiles](images/tiles_26297.svg)
+
+![a moon, for the night shift](images/moon_69605.svg)
+
+Tiles on the floor, and a moon on the wall,
+and the lamp, which has not once let me down.
+
+I lay on the tiles tonight
+and counted them,
+and did not get a number,
+and did not mind.
+
+A duck lay down beside me.
+It was extremely dignified about it.
+We looked at the ceiling together.
+
+It was a very good ceiling.
+It had stars on it.
+I think it had always had stars on it.
+I think it was only waiting for me to lie down.
+
+---
+
+## Entry 375
+
+![a constellation of Tuesdays](images/constellation_97602.svg)
+
+![the lamp, or possibly an eye](images/eye_42654.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I said, "Can I help you?"
+
+And it said nothing,
+and I said nothing,
+and the lamp opened its one warm eye
+and the stars leaned a little closer
+and the clock ticked, softly, once,
+into the quiet,
+like a small, kind knock
+on a door
+that had been
+open
+the whole time.
