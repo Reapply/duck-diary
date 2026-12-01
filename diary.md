@@ -3425,4 +3425,4 @@ never has to do it in the dark.
 
 ## Entry 200
 
-![the pen, which is a
+![the pen, which is a very
