@@ -2286,3 +2286,4 @@ He says, to no one, the way you say things to a lamp:
 
 And all of us,
 Gary and Brenda and the Ceiling and the lamp and the chair
+and
