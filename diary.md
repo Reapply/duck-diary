@@ -4337,4 +4337,4 @@ A step.
 
 Another.
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_18161.svg)
