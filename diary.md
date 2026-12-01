@@ -5699,4 +5699,4 @@ The door is open.
 
 I walk through it.
 
-I want to be
+I want to be clear
