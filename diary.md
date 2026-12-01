@@ -3433,4 +3433,4 @@ It has a desk.
 It has a lamp.
 It has a chair that is in no dispute at all.
 It has a corner, warm, by a filing cabinet,
-and
+and in
