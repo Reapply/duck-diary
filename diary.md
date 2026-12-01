@@ -6013,3 +6013,5 @@ where the light is best.
 ![the hallway, which is also you](images/maze_30266.svg)
 
 ![the drawer inside the drawer](images/drawers_62825.svg)
+
+I
