@@ -6248,3 +6248,4 @@ gently enough,
 that the room decides to keep the warmth.
 
 Every home has one.
+Yours
