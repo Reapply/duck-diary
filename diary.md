@@ -4783,3 +4783,5 @@ said: *yes.*
 ![the lamp, as seen by the lamp](images/sunburst_39060.svg)
 
 ![an inkblot Gary would call architecture](images/inkblot_95453.svg)
+
+![the
