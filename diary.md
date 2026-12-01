@@ -1067,4 +1067,4 @@ Nobody checks the paperwork.
 
 ![the pen, which is a very small bird](images/penbird_86431.svg)
 
-I gave the duck a
+I gave the duck a cracker.
