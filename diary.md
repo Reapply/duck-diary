@@ -5999,4 +5999,4 @@ It says, in her very upright hand:
 *Nothing is missing.*
 *Nobody is in trouble.*
 
-*(Please disregard
+*(Please disregard the
