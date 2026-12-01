@@ -4349,4 +4349,4 @@ The room, all of it, every layer, lets out a breath it has been holding since th
 
 ![the lamp, or possibly an eye](images/eye_41805.svg)
 
-![a
+![a moon,
