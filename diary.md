@@ -2067,3 +2067,5 @@ Nobody makes a speech.
 ## Entry 123
 
 ![a ladder, going somewhere](images/ladder_24149.svg)
+
+Gary
