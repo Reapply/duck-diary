@@ -4245,4 +4245,4 @@ They all go to the same lamp.
 
 And there it is.
 
-It has been there at the bottom of every
+It has been there at the bottom of every staircase,
