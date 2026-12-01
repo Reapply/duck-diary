@@ -511,4 +511,4 @@ Goodbye, Tuesday. (You were never illegal. I just needed someone to blame.)
 
 I would like to retract Entry 33.
 
-I did not leave. I want to be
+I did not leave. I want to be precise
