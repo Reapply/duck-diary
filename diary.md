@@ -9691,3 +9691,12 @@ It is not destroying anything. It is *lighting* everything: the cups, the books,
 The eyes in the wallpaper have started to sing. It is a low, wet, round, harmonious *ooh,* from hundreds of mouths I did not know they had, rolling across the plaster in waves, red and green and gold.
 
 I joined in. I do not know how. I opened my mouth and there it was, the same note, in the same key as the house. For the length of one long, glowing, trembling minute, every eye in the building and I were a single, enormous, open *vowel.*
+---
+
+## Entry 564
+
+![all the lamps at once](images/lamp_swarm_24048.svg)
+
+I took the lamp apart, very gently, to see how deep it went. The first lamp had a second, and the second a third, and so on, down, through ten, through a hundred, through a thousand, each one a little smaller, a little brighter, a little *more certain,* until, at the very bottom, there was a single point of gold, the size of a full stop.
+
+I looked into it. It looked out. And I understood, at last, what the lamp had been saying all along, leaning, in its one warm language, since the first page: *the light is not in the lamp. the light is in the leaning.* I put it back together. It leaned. I leaned. We were, for a second, exactly the same angle.
