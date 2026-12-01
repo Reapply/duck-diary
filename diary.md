@@ -2851,4 +2851,4 @@ The diary, open.
 
 ## Entry 160
 
-![a very official
+![a very official duck](images/bathduck_55861.svg)
