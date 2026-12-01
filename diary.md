@@ -4559,4 +4559,4 @@ The new duck takes its first steps across the floor.
 It stops.
 It looks back at the footprint it has made.
 
-It has never made
+It has never made anything
