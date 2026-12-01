@@ -1621,4 +1621,4 @@ I am keeping it warm for them.
 
 ## Entry 104
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_69467.svg)
