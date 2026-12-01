@@ -6143,4 +6143,4 @@ The rest is only the sound of someone setting out a cracker.
 
 ![the cracker, not imaginary](images/cracker_61403.svg)
 
-So I will keep
+So I will keep setting
