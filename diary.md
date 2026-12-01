@@ -6067,4 +6067,4 @@ And the whole house said, softly, in every voice at once,
 Another duck has come.
 
 It is yellow and it floats and it carries itself
-like a small, serious dignitary arriving at
+like a small, serious dignitary arriving at a
