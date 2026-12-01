@@ -2025,4 +2025,4 @@ The small one looks relieved.
 It looks the way a person looks
 when someone finally says the thing out loud.
 
-"Yes,"
+"Yes," it
