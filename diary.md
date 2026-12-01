@@ -2927,3 +2927,5 @@ walks toward the door.
 ![a feather left on the desk](images/feather_54337.svg)
 
 It goes in.
+
+*pap.*
