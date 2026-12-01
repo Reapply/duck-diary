@@ -706,4 +706,4 @@ I'm still here.
 
 ![the lamp, leaning in](images/lamp_7399.svg)
 
-The handwriting is getting
+The handwriting is getting smaller.
