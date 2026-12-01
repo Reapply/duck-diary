@@ -6288,4 +6288,4 @@ and the lamp is on,
 and the door is open,
 and they have saved you a seat.
 
-I
+I said,
