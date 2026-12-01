@@ -8795,3 +8795,16 @@ The Ceiling came down for tea.
 It poured itself over the room like a slow golden tide and settled in a great soft hat on top of the table, and from within the plaster, in a voice like a very large book being read aloud in a very small room, said: "Milk, please."
 
 I gave it milk. I gave it a cracker. We sat in a long, warm silence, the two of us, a man and a ceiling, while the clock turned three and the lamp leaned and the ducks drifted past, wings out, like leaves. It was the best tea of my life. I never learned how a ceiling drinks. I learned how a ceiling *listens.*
+---
+
+## Entry 482
+
+![the clock, committed to 3:00](images/clock_38845.svg)
+
+![the floor, in tiles](images/tiles_45657.svg)
+
+THE LAMP SANG.
+
+It had been saving it. It was a single long note, low and gold, and it filled the room from corner to corner, and the walls took it up in harmony, and the floor gave it a bass, and the ducks, all seventeen, came in on the chorus with a thin, bright, perfect *pap, pap, pap.*
+
+There were no words. There was no need. It was the sound the room makes when it is deciding to be a room, and it had always been there, under the floor, under the hum, under every Tuesday, waiting for the lamp to decide it was ready. I sang too. I do not know how. I just opened my mouth and the note was already there.
