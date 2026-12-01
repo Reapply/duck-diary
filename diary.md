@@ -1265,4 +1265,4 @@ that is the only trick.
 
 ## Entry 81
 
-![the
+![the lamp,
