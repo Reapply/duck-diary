@@ -3396,4 +3396,4 @@ in dust, and weight, and long patience.
 *The staircase does not keep time.*
 *It only keeps company.*
 
-I look
+I look up.
