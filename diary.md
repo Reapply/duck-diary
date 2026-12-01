@@ -4133,4 +4133,4 @@ I am the clerk who stamps them *received.*
 
 ![the lamp, as seen by the lamp](images/sunburst_94757.svg)
 
-![a
+![a circle,
