@@ -5158,3 +5158,4 @@ They do not need to.
 They arrive the way a duck arrives:
 by being, suddenly, in the room,
 looking at the lamp,
+saying
