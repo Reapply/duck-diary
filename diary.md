@@ -2599,4 +2599,4 @@ because I could not bear to let it fall.
 
 ## Entry 149
 
-![the pen, which
+![the pen, which is
