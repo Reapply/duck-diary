@@ -5876,4 +5876,4 @@ I would like to say it quietly, so as not to startle him.
 *Sit down.*
 *Let the room be a room.*
 *Somebody is going to look after you.*
-*It is
+*It is going
