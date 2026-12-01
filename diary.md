@@ -678,4 +678,4 @@ I asked, "Almost what?"
 
 The duck said, "Almost *filed.*"
 
-I said, "I
+I said, "I don't
