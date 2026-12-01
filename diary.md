@@ -5661,4 +5661,4 @@ since long before the first page.
 
 ![a very far-off outside](images/mountains_94650.svg)
 
-A duck walked into
+A duck walked into my
