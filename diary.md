@@ -3471,4 +3471,4 @@ who had finally stopped needing it to make sense.
 
 ## Entry 202
 
-I find a
+I find a picture
