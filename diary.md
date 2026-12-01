@@ -5691,4 +5691,4 @@ I kept writing.
 
 ## Entry 323
 
-![the
+![the floor,
