@@ -12,4 +12,4 @@ A duck walked into my room today.
 
 I want to be clear that I did not hear a door. There is no door. I have checked, and Gary has confirmed it, and Gary is wrong about most things but he is thorough about walls. There is no door, and yet at 9:14 in the morning a duck walked in as if it had a meeting.
 
-It was not the Duck. The Duck is imaginary and has no administrative privileges. This duck had feet. I could hear them on
+It was not the Duck. The Duck is imaginary and has no administrative privileges. This duck had feet. I could hear them on the
