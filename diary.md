@@ -7171,3 +7171,66 @@ and I am not lonely.
 
 I am keeping watch.
 It is the nicest job there is.
+
+---
+
+## Entry 382
+
+![a keyhole, for a door that was never locked](images/keyhole_47422.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_13043.svg)
+
+Gary talks in his sleep.
+
+I did not know a wall could.
+He murmurs, very low,
+and what he says, over and over,
+in the voice of a very old building,
+is:
+
+*mind the step.*
+
+*mind the step.*
+
+*mind the step.*
+
+He has been saying it to the whole house
+for as long as there has been a house,
+and none of us ever heard it
+as anything but advice.
+
+It was a prayer.
+It was how he loved us.
+
+---
+
+## Entry 383
+
+![a window onto the next room](images/window_65675.svg)
+
+![a very official duck](images/bathduck_76317.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I put out a cracker.
+I moved the chair.
+I kept the corner warm.
+
+And Gary, in his sleep,
+and the Ceiling, in its dust,
+and Brenda, in her paperwork,
+and the lamp, in its one open eye,
+and the floor, in its learned steps,
+and the clock, in its small ticking,
+and the pen, in its feathers,
+and the duck, in its quiet,
+and I, in this diary,
+all said it at once,
+very softly,
+to whoever was walking in:
+
+*mind the step.*
+
+*you are home.*
