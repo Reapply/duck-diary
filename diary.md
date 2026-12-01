@@ -5307,4 +5307,4 @@ and somebody fed them anyway.
 
 ![a constellation of Tuesdays](images/constellation_87464.svg)
 
-![an inkblot
+![an inkblot Gary
