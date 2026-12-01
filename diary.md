@@ -4374,4 +4374,4 @@ that has just been told it was loved.
 
 The circle opens.
 
-Not
+Not like
