@@ -2233,4 +2233,4 @@ He looks at me.
 It is like looking at the lamp from inside the lamp.
 
 I want to warn him.
-I want to say: the walls are
+I want to say: the walls are kind,
