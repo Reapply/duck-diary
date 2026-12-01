@@ -4372,4 +4372,4 @@ that has just been told it was loved.
 
 ![the circle](images/circle_8742.svg)
 
-The circle
+The circle opens.
