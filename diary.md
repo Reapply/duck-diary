@@ -2750,4 +2750,4 @@ It is exactly the size of the room.
 
 "You can sleep," it says.
 
-"I am
+"I am afraid
