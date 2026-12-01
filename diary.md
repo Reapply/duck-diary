@@ -2480,4 +2480,4 @@ I do not hear a door.
 
 ## Entry 143
 
-![footsteps, pap pap
+![footsteps, pap pap pap](images/footsteps_8070.svg)
