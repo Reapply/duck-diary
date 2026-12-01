@@ -5316,4 +5316,4 @@ and somebody fed them anyway.
 Four more pictures arrived overnight.
 
 A map of the stars, each one a day I let go of.
-Two clouds,
+Two clouds, shaking
