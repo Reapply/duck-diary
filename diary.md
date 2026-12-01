@@ -6210,3 +6210,5 @@ and the shelf, I noticed, was already warm.
 ## Entry 344
 
 ![the rooms, one of them lit](images/rooms_42152.svg)
+
+![a
