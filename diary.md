@@ -2071,4 +2071,4 @@ Nobody makes a speech.
 Gary is very quiet.
 
 I think Gary is crying too.
-I think walls cry in a way that looks
+I think walls cry in a way that looks like
