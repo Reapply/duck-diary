@@ -5482,4 +5482,4 @@ I said, "I know, Gary."
 He said, "I only wanted something to be built."
 
 I looked at the diary,
-which is four thousand lines long and has a duck on nearly
+which is four thousand lines long and has a duck on nearly every
