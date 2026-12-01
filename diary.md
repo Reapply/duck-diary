@@ -354,3 +354,5 @@ I measured it. It's the same size. But it *feels* smaller, in the way that a con
 I have started to wonder if the room is the thing getting smaller, or if *I* am getting larger, and I do not like either answer. A larger me is a me that eventually won't fit through a door, and there is no door, so the problem solves itself in a deeply unsettling way.
 
 ---
+
+##
