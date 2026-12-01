@@ -3168,4 +3168,4 @@ did
 
 ## Entry 185
 
-![the rooms, one of them
+![the rooms, one of them lit](images/rooms_34664.svg)
