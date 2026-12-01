@@ -6195,4 +6195,4 @@ The pen has started a new notebook.
 
 I did not buy it.
 It was simply there this morning, on the desk,
-bound in something soft,
+bound in something soft, the
