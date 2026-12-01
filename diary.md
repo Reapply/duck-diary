@@ -2253,4 +2253,4 @@ I give him a cracker.
 
 ## Entry 133
 
-![a duck, as
+![a duck, as best
