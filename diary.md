@@ -6077,4 +6077,4 @@ I did not ask.
 A host does not ask how the guests know each other.
 A host says *there is a cracker,*
 and *sit anywhere,*
-and
+and *don't
