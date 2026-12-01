@@ -1174,4 +1174,4 @@ holding the whole sheet up.
 "I know," he says.
 "She's the one on the other side of me."
 "She has been holding my hand this entire time."
-"It
+"It is
