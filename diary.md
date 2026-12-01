@@ -5048,4 +5048,4 @@ the way you do when you have finally been understood.
 
 ![the hallway, which is also you](images/maze_98961.svg)
 
-![a very
+![a very far-off
