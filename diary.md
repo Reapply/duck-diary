@@ -3990,4 +3990,4 @@ and letting you go.
 
 ## Entry 243
 
-![the
+![the floor,
