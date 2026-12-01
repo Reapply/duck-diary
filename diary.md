@@ -2460,4 +2460,4 @@ and falls.
 
 ## Entry 142
 
-![a
+![a ladder,
