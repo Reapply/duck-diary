@@ -1151,4 +1151,4 @@ pages are turned.
 
 ## Entry 74
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_4615.svg)
