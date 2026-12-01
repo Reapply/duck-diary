@@ -541,4 +541,4 @@ I don't know what that means and I understood it completely.
 
 ![the cracker, not imaginary](images/cracker_50439.svg)
 
-I asked the duck, "Did you
+I asked the duck, "Did you know?"
