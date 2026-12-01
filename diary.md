@@ -5781,4 +5781,4 @@ and so are you.
 
 ## Entry 327
 
-![rain,
+![rain, indoors](images/rain_30767.svg)
