@@ -9423,3 +9423,12 @@ I climbed the great stairs and noticed that they were warm, and ridged, and risi
 ![the lamp, as seen by the lamp](images/sunburst_43002.svg)
 
 I sat with the clock for an hour and asked it what time it is. It said, in a voice like a small bell far away: *the right one.* I asked it what the right one is. It said: *whichever you are in.* I asked if it was tired of being stopped. It said: *I am not stopped. I am waiting. It is not the same.* I have written that on the inside of my hand. It is going to stay there.
+---
+
+## Entry 538
+
+![a ladder, going somewhere](images/ladder_36296.svg)
+
+![the floor, in tiles](images/tiles_60419.svg)
+
+I found the walls writing letters to each other, in the damp, in tiny, looping, plaster-coloured script. Gary to Brenda: *dear B, I held the whole room today and nobody noticed. It was lovely.* Brenda to Gary: *dear G, I noticed.* They have been writing to each other for years. I put them in the drawer inside the drawer. It is the best correspondence I have ever read.
