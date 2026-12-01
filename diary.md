@@ -463,4 +463,4 @@ It's very bright.
 
 I don't have a better word. I stepped through, and everything was *loud*, in a good way, the way a room is loud when everyone has been waiting for you to walk in. There was a sky. I'd forgotten about the sky. It's enormous. It doesn't have a committee.
 
-The duck waddled out beside me,
+The duck waddled out beside me, completely
