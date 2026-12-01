@@ -6423,3 +6423,48 @@ and a person who looked up,
 startled,
 and then, slowly,
 glad.
+
+---
+
+## Entry 352
+
+![the cracker, not imaginary](images/cracker_11770.svg)
+
+![a ladder, going somewhere](images/ladder_48062.svg)
+
+The ladder goes up to a small shelf,
+and on the shelf is a single cracker,
+and I understand that someone climbed all this way
+to leave it for whoever climbed after.
+
+I did not eat it.
+I carried it back down
+and set it on the desk,
+in the good light,
+where the duck would find it
+and think it had been there all along.
+
+That is the whole art of it.
+You do not give a thing.
+You *leave* it,
+warmly,
+where it will be discovered.
+
+---
+
+## Entry 353
+
+![a window onto the next room](images/window_66339.svg)
+
+![the floor, in tiles](images/tiles_44469.svg)
+
+Through the window, a person I have never met
+is laying out tiles on a floor.
+
+They are laying them in a pattern
+I recognize from my own.
+
+I raised a hand.
+They raised one.
+We did not know each other.
+We were making the same floor.
