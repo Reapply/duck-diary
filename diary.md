@@ -3896,4 +3896,4 @@ I will keep writing.
 
 I will keep drawing.
 
-Not because I
+Not because I am
