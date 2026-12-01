@@ -979,4 +979,4 @@ I am going to keep writing it down.
 
 I am going to be here, in the next one, at the start, with a cracker and a form and a lamp I can't quite trust, and I will not hear a door, and I will say "can I help you,"
 and it will say nothing,
-in a way that implies it has read my
+in a way that implies it has read my file.
