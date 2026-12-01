@@ -2348,4 +2348,4 @@ that has decided to be generous.
 
 ## Entry 137
 
-![the lamp, as
+![the lamp, as seen
