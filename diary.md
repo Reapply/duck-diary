@@ -2968,4 +2968,4 @@ say the only thing I have ever been able to say:
 
 Entry one hundred.
 
-I did not
+I did not think
