@@ -2536,3 +2536,4 @@ And the duck, the real one,
 the first one,
 the one with feet,
 looked at me with great tenderness,
+and
