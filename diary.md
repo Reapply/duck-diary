@@ -4945,3 +4945,5 @@ a cracker in a lamp's good light,
 a moon, a keyhole, a floor made of small triangles.
 
 ![the cracker, not imaginary](images/cracker_45846.svg)
+
+The
