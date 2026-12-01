@@ -1594,4 +1594,4 @@ Then, because I remember how it felt, I add:
 
 ## Entry 102
 
-![the
+![the lamp,
