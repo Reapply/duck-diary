@@ -2532,4 +2532,4 @@ It said nothing.
 
 I said, "It is Tuesday."
 
-And the duck, the real
+And the duck, the real one,
