@@ -6267,4 +6267,4 @@ It is what it looks like to be *at home.*
 
 ![a constellation of Tuesdays](images/constellation_61070.svg)
 
-![an
+![an inkblot
