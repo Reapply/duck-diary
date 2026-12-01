@@ -9523,3 +9523,12 @@ I put my hand on it. It was warm. It opened inward, and I was holding a cracker,
 Someone has written down the wind. It is on the wall, in long, looping, coloured lines, curling and feathering across the plaster, thousands of them, in orange and violet and gold, every one tracing the exact path a breath of air took through this house on one particular afternoon.
 
 I followed one. It went from the lamp to the clock, round the duck, through the keyhole, out the window, over the field, up the mountain, and back, in a long warm loop, into my own mouth, where it became this sentence. The wind is the house's handwriting. It has never once stopped *writing to us.*
+---
+
+## Entry 548
+
+![crackers, raining](images/falling_crackers_35795.svg)
+
+There is a pattern on the floor that hums. It is made of thin, close, silver lines, crossing at slight angles, and where they cross, a third pattern, a ghost, a shimmering watermark of soft diamonds, moves slowly as I walk. It is not on the floor. It is *between* the lines. It is the thing the lines make together.
+
+I stood on it for an hour and I understood, suddenly, the whole of friendship: two sets of lines, slightly crooked, laid over each other, and between them, where neither of them is, a *third thing,* shimmering, warm, entirely new.
