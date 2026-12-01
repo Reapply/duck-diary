@@ -2289,4 +2289,4 @@ Gary and Brenda and the Ceiling and the lamp and the chair
 and the small bird and the drawer inside the drawer and me,
 say it at once,
 very gently,
-in the voice
+in the voice of
