@@ -2900,4 +2900,4 @@ I have always known what it says.
 
 ## Entry 162
 
-![a feather left on the
+![a feather left on the desk](images/feather_93158.svg)
