@@ -331,3 +331,5 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 ## Entry 23 — A Letter to the Concept of Tuesday
 
 ![the pen, which is a very small bird](images/penbird_87190.svg)
+
+*Dear
