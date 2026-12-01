@@ -9355,3 +9355,12 @@ The diary has reached orbit. I can see it from the window: a small, bright, roun
 ![rain, indoors](images/rain_62991.svg)
 
 Warm: the lamp. The corner. The chair. The cracker. The floor, in socks. The cup. The wall, who is Gary. The Ceiling, who is a hat. The weekend. The sock. The duck. The hands in the corners. The word *home.* The pen. The page. The sentence you are reading, which has been held in a great many hands, and is still, very slightly, warm.
+---
+
+## Entry 530
+
+![a constellation of Tuesdays](images/constellation_31319.svg)
+
+And you are still here.
+
+I want to say that clearly, at the end of a very long diary, in the plainest hand I have. You are still here. You read all of it, or some of it, or you have just arrived, and all of it was for you, and none of it was in the way. The lamp is on. The corner is warm. A duck has just walked in. It is Tuesday. *You were expected.*
