@@ -32,4 +32,4 @@ It has chosen the corner by the filing cabinet. Brenda, who lives in the wall be
 
 I asked Brenda if she knew the duck. She said, "I don't know what you're talking about." That is exactly what someone says when they know the duck.
 
-I have written the duck's name on
+I have written the duck's name on a
