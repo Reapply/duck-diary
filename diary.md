@@ -3242,4 +3242,4 @@ and
 out
 
 and the whole office, every layer of it, every abandoned page,
-rises and falls like the chest of something enormous
+rises and falls like the chest of something enormous and
