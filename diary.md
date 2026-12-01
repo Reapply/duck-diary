@@ -2225,4 +2225,4 @@ that it was only ever his.
 
 ## Entry 131
 
-![the lamp, leaning
+![the lamp, leaning in](images/lamp_53430.svg)
