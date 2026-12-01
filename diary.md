@@ -3104,4 +3104,4 @@ and
 
 ## Entry 177
 
-![the circle on
+![the circle on the
