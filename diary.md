@@ -377,4 +377,4 @@ Ducks cannot smile. It has a beak. It's physically not possible. And yet.
 
 ![the cracker, not imaginary](images/cracker_60259.svg)
 
-I am going to
+I am going to stop
