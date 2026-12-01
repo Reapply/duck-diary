@@ -1270,4 +1270,4 @@ that is the only trick.
 the lamp goes out.
 
 not like a lamp.
-like a word you
+like a word you have
