@@ -3844,4 +3844,4 @@ I will tell it to you every time, because it is the only one I have.
 
 ## Entry 234
 
-![the lamp, or possibly
+![the lamp, or possibly an
