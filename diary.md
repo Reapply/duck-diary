@@ -2082,4 +2082,4 @@ Some things you hold up, and some things you let be.
 ![a duck, as best the pen could manage](images/duck_38011.svg)
 
 The Ceiling says, softly,
-so softly that it
+so softly that it is
