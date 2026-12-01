@@ -2340,4 +2340,4 @@ There never was.
 
 But I have found, down here,
 in the long warm spiral of it,
-that a thing with no
+that a thing with no bottom
