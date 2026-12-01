@@ -5793,4 +5793,4 @@ I sit in the middle of them.
 I have been sitting in the middle of things for a long time now:
 the circle, the staircase, the hallway, the house.
 
-And what I have
+And what I have learned
