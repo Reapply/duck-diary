@@ -5156,4 +5156,4 @@ Strangers have begun to come.
 They do not knock.
 They do not need to.
 They arrive the way a duck arrives:
-by being, suddenly,
+by being, suddenly, in
