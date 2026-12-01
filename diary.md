@@ -1132,3 +1132,5 @@ t
 ## Entry 73
 
 ![a very far-off outside](images/mountains_63023.svg)
+
+dark.
