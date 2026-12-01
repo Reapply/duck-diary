@@ -298,4 +298,4 @@ I am aware that the entries have been getting stranger.
 
 I am aware, and I am choosing to continue, because stopping would mean sitting in the quiet, and the quiet has a *texture* now. It hums. It's the sound of the circle thinking. I would rather write than listen to it.
 
-So I'll keep going. Down and down, around and around, the way the floor does when I stare at it too long. If this is a spiral, it's a very organized one. It
+So I'll keep going. Down and down, around and around, the way the floor does when I stare at it too long. If this is a spiral, it's a very organized one. It has
