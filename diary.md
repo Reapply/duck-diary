@@ -1652,4 +1652,4 @@ They look at the form.
 
 "It always is."
 
-"But I
+"But I haven't—"
