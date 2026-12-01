@@ -5327,4 +5327,4 @@ The Ceiling said nothing,
 but a little gold dust fell,
 which is how the Ceiling says *yes.*
 
-I want to be clear
+I want to be clear that
