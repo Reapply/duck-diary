@@ -6193,4 +6193,4 @@ It was only ever
 
 The pen has started a new notebook.
 
-I did not
+I did not buy
