@@ -3805,4 +3805,4 @@ to be exactly your size.
 
 ![Tuesday](images/tuesday_5482.svg)
 
-It
+It is
