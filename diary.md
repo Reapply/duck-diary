@@ -2656,3 +2656,5 @@ The first duck looks at me with something very close to a smile.
 ---
 
 ## Entry 152
+
+![footsteps,
