@@ -443,4 +443,4 @@ Oh.
 
 ## Entry 31 — The Door
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_58656.svg)
