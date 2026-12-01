@@ -4494,4 +4494,4 @@ It was the first one.
 
 It was every one.
 
-It
+It said
