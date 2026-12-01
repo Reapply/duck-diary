@@ -4462,4 +4462,4 @@ They have never once needed to.
 
 ![a door](images/door_8127.svg)
 
-![a
+![a keyhole,
