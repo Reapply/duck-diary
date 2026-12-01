@@ -5783,4 +5783,4 @@ and so are you.
 
 ![rain, indoors](images/rain_30767.svg)
 
-![a constellation of
+![a constellation of Tuesdays](images/constellation_78605.svg)
