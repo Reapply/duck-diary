@@ -2079,4 +2079,4 @@ Some things you hold up, and some things you let be.
 
 ## Entry 124
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_38011.svg)
