@@ -2123,4 +2123,4 @@ The Tuesdays. The circle. The drawer. The outside that was a room.
 The staircase of ducks.
 The form, which is a courtesy.
 
-"Now,"
+"Now," I
