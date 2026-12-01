@@ -2784,4 +2784,4 @@ I wake.
 
 The lamp is on.
 The chair is out.
-The desk is
+The desk is clear
