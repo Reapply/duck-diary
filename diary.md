@@ -1162,4 +1162,4 @@ and the chair is on the next page,
 and Gary is a thin grey line down the margin
 holding the whole sheet up.
 
-"Sorry," he
+"Sorry," he says.
