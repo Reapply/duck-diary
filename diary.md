@@ -1269,4 +1269,4 @@ that is the only trick.
 
 the lamp goes out.
 
-not like a
+not like a lamp.
