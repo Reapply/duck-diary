@@ -3975,4 +3975,4 @@ It is open.
 
 He is in it.
 
-![a very official
+![a very official duck](images/bathduck_15922.svg)
