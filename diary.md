@@ -5425,4 +5425,4 @@ And it said nothing,
 kindly,
 and sat down in the warm corner,
 and the pen began to write,
-and I did not read over its
+and I did not read over its shoulder,
