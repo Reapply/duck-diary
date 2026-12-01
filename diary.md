@@ -5499,4 +5499,4 @@ Entry two hundred and fifty.
 Gary looked around.
 
 He looked at the pictures pinned to the wall.
-He looked at the stars on
+He looked at the stars on the
