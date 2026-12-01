@@ -3781,4 +3781,4 @@ I say: *look how patient it is.*
 
 ## Entry 229
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_35209.svg)
