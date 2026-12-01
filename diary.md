@@ -5179,4 +5179,4 @@ The moon is out, drawn by nobody, hung in the window like a coin.
 
 I climb the ladder to see over the roof of the office.
 It is a very short ladder.
-It goes, I find, all the
+It goes, I find, all the way
