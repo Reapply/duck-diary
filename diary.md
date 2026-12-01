@@ -775,3 +775,5 @@ It was not there.
 It was there in the way a word is there when you have said it too many times.
 
 Duck.
+
+Duck.
