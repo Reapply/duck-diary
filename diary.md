@@ -895,3 +895,5 @@ down.
 ## Entry 59
 
 ![a duck, as best the pen could manage](images/duck_49825.svg)
+
+d
