@@ -1304,4 +1304,4 @@ and that is the part that has no bottom.
 
 ## Entry 84
 
-![the lamp, or possibly an
+![the lamp, or possibly an eye](images/eye_19532.svg)
