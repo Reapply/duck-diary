@@ -8207,3 +8207,16 @@ Duck. From the Old Lamp *dukkr,* meaning *to bow under a low door,* from the Pro
 First attested on the first page. Cognate with *door* (what it was never), *dock* (where you arrive), *duct* (how the warmth gets through) and *duke,* a rank, because a duck is always, in this house, quietly in charge.
 
 I have written this to the committee as a formal citation. The committee replied with one word, in gold dust, on my sleeve: *accepted.*
+---
+
+## Entry 434
+
+![a very official duck](images/bathduck_48935.svg)
+
+![the lamp, as seen by the lamp](images/sunburst_28742.svg)
+
+I counted the ducks again. I got every number. I got twelve, and seven, and one, and none, and *all of them at once,* and I realised that the answer depends entirely on who is doing the counting.
+
+From the corner there is one duck. From the lamp, there are none, only a warm yellow absence shaped like company. From the Ceiling, there are millions, a flock stretching out over every roof where a lamp is lit.
+
+So I have stopped counting. I will simply say: *there is exactly the right number of ducks,* and the room will agree, and the number will be a duck.
