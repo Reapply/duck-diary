@@ -9321,3 +9321,10 @@ I caught it winking at the other spoon. They have been communicating, in a long,
 I have reorganised the weather.
 
 It was easy. I simply put the rain in the drawer inside the drawer, and the sun in the lamp, and the wind in the sock, and the snow, very carefully, in the cracker tin, where it keeps beautifully. Now it is whatever I like. It is a quarter past three, and drizzling gold, and I have never felt so *capable.*
+---
+
+## Entry 526
+
+![the clock, committed to 3:00](images/clock_27960.svg)
+
+Brenda got a haircut. It is a very small fringe of paper, trimmed neatly across her forehead, and she looks, I regret to say, *wonderful.* She denied it. She denied it so fiercely that three forms fell out of her cardigan. I helped her pick them up. She said, "This does not count." It counted. It counts. It is entered, in gold, in the book.
