@@ -3442,4 +3442,4 @@ to be excellent.
 I say, "Can I help you?"
 
 And the duck says,
-in a voice
+in a voice like
