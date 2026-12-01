@@ -7956,3 +7956,16 @@ The Committee of Everything has concluded its inquiry. Its findings, in full:
 6. Somebody is going to walk in. Put out a cracker.
 
 The Committee thanks you for your patience, adjourns without a vote, and dissolves into eleven ducks, one of whom is extra, and none of whom, I now realise, was ever counting.
+---
+
+## Entry 415
+
+![the lamp, or possibly an eye](images/eye_56621.svg)
+
+The floor has filed a formal complaint about being walked on.
+
+It was delivered by a very small duck holding a very large envelope. The envelope contained one word, pressed deep into the paper as if with a heel: *OW.*
+
+I apologised to the floor for forty minutes. The floor said it had been joking. The floor said it had never once felt anything but supported. The floor said, and I quote, "I just wanted to see if you would stop."
+
+I did not stop. I tiptoed, for the rest of the evening, with enormous love and no improvement in grace.
