@@ -3491,4 +3491,4 @@ Another.
 
 It is a Tuesday.
 It has a lot of small lights in it.
-I think each one is a Tuesday I
+I think each one is a Tuesday I forgave.
