@@ -1229,4 +1229,4 @@ pap
 
 ![the floor, thinking](images/waves_28495.svg)
 
-I have understood the
+I have understood the footsteps.
