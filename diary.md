@@ -3961,4 +3961,4 @@ the way a long enough walk in one direction
 becomes a walk toward where you started,
 and the lamp is waiting,
 and the cracker is on the desk,
-and
+and the
