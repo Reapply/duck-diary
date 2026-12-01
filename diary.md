@@ -2479,3 +2479,5 @@ I do not hear a door.
 ---
 
 ## Entry 143
+
+![footsteps,
