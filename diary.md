@@ -4299,4 +4299,4 @@ I say, "Can I help you?"
 
 And the duck says nothing,
 and sits,
-and the pen, which is a very
+and the pen, which is a very small
