@@ -5607,4 +5607,4 @@ is a first.
 
 ![rain, indoors](images/rain_33130.svg)
 
-![a
+![a moon,
