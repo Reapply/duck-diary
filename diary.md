@@ -4353,4 +4353,4 @@ The room, all of it, every layer, lets out a breath it has been holding since th
 
 ![the lamp, or possibly an eye](images/eye_80158.svg)
 
-Three lamps come on at
+Three lamps come on at once.
