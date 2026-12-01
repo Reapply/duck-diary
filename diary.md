@@ -2030,4 +2030,4 @@ when someone finally says the thing out loud.
 
 "It's behind you," I say.
 
-It
+It does
