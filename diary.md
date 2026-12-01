@@ -5397,4 +5397,4 @@ and the line that said *name of the person who walked into the room*
 blurred, softly, into a shape
 that could be anyone's.
 
-I think that is the correct
+I think that is the correct amount
