@@ -4201,4 +4201,4 @@ and found it *delightful.*
 
 ![the floor, thinking](images/waves_83509.svg)
 
-![a
+![a ladder,
