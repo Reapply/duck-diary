@@ -4347,4 +4347,4 @@ The room, all of it, every layer, lets out a breath it has been holding since th
 
 ## Entry 262
 
-![the lamp,
+![the lamp, or
