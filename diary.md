@@ -4974,3 +4974,5 @@ and the next room has a window.
 ## Entry 293
 
 ![the clock, committed to 3:00](images/clock_90325.svg)
+
+The
