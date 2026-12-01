@@ -1864,4 +1864,4 @@ Small, flat, orange, patient.
 No.
 
 I look down again.
-I have
+I have shoes.
