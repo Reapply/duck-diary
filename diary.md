@@ -2333,4 +2333,4 @@ He writes:
 
 I am the duck.
 I am the one who walked in.
-I am also the one who
+I am also the one who is
