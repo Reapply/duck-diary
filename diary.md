@@ -4852,4 +4852,4 @@ the happiest I have ever been in a building.
 
 ![the pen, which is a very small bird](images/penbird_84002.svg)
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_73904.svg)
