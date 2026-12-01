@@ -5253,4 +5253,4 @@ I put it back.
 That is the rule.
 That is the only rule.
 
-But I will tell
+But I will tell you
