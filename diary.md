@@ -2554,4 +2554,4 @@ I sit.
 
 The first duck sits across from me,
 and the desk between us is very old,
-and
+and the
