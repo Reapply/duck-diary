@@ -4765,4 +4765,4 @@ in the company of a duck.
 
 Four doors.
 
-I stood in front of
+I stood in front of them
