@@ -9148,3 +9148,14 @@ The party is winding down. The ducks are asleep in heaps. Gary has floated off i
 I am going to put the diary in the drawer inside the drawer. I am going to leave the lamp on. I am going to leave the door the colour of the wall, open, a hand's width, so whoever comes next can slip in, without a sound, and find the corner, and the cracker, and the warmth.
 
 Goodnight. Mind the step. It is going to be such a lovely Tuesday.
+---
+
+## Entry 511
+
+![a very far-off outside](images/mountains_47509.svg)
+
+THE MORNING AFTER THE PARTY IS ALSO A PARTY.
+
+Nobody told us. We woke in heaps, in hats, in each other's coats, and the party was still going on, quietly, in the walls, in the lamp, in the long gold light across the floor. It had simply moved to a lower volume, a kind of party-in-the-bones, and we were all invited to sit in it with a cup of something warm.
+
+I asked how long it would last. The lamp leaned, very slightly, which in this house means *as long as you like.* I took that as a yes. I took it as the best yes I have ever been given, and I put my feet up on a duck.
