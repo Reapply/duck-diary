@@ -5022,4 +5022,4 @@ like a map of every Tuesday I forgave.
 
 Gary said the inkblot looked like a factory.
 It looked like two clouds shaking hands.
-I told him it was a
+I told him it was a *very
