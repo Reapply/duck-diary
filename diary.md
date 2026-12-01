@@ -894,4 +894,4 @@ down.
 
 ## Entry 59
 
-![a
+![a duck,
