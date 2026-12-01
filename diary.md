@@ -1313,4 +1313,4 @@ down
 down
 
 and the down is warm,
-and the down
+and the down is
