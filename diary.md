@@ -714,4 +714,4 @@ The handwriting is getting smaller.
 
 ![a very official duck](images/bathduck_74027.svg)
 
-this is the handwriting now. i am being very careful with it. the page is large and i am a small thing walking across it, one word at a time, the way the duck crosses the floor. pap. pap.
+this is the handwriting now. i am being very careful with it. the page is large and i am a small thing walking across it, one word at a time, the way the duck crosses the floor. pap. pap. the
