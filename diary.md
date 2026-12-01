@@ -3137,3 +3137,5 @@ be
 ## Entry 181
 
 ![a window onto the next room](images/window_89606.svg)
+
+clear
