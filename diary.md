@@ -4103,4 +4103,4 @@ Tuesday has never once needed to.
 I want to say something about the pictures.
 
 I used to think the diary was the thing.
-I used to think the words were the
+I used to think the words were the room.
