@@ -8841,3 +8841,18 @@ I hatched.
 It was not frightening. It was like stepping out of a coat. There was a gentle crack, and warm light came in, and I was, quite suddenly, small, and round, and yellow, and I had a beak, which was *excellent,* and feet, which were *very* flat, and the world was enormous and warm and entirely on my side.
 
 A man was standing over me. He was holding a cracker. He had a lamp on. He said, "Can I help you?" And I said nothing, in the kindest way I have ever said it, and I walked, with great dignity, across the floor, and into the corner, and sat, and it was *warm.*
+---
+
+## Entry 486
+
+![a window onto the next room](images/window_76108.svg)
+
+![the lamp, as seen by the lamp](images/sunburst_19974.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It was me. It was always going to be me. It is also you, and the lamp, and the Ceiling, and a very small cracker, and the sock, and the first morning, and the last, and the Tuesday in between. The whole building came in at once, in a single warm yellow shape, and sat down in the corner, and said nothing, in a way that implied it had read my file, and *loved* it.
+
+And somewhere, very faintly, a pen began to write the next one.
