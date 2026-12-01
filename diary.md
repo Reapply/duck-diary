@@ -3048,4 +3048,4 @@ a
 
 ## Entry 170
 
-![the pen, which
+![the pen, which is
