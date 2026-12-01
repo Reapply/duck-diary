@@ -8590,3 +8590,14 @@ The outside has a lamp.
 It is on a post at the end of a short path, and it is lit, and it leans, very slightly, toward the door. I walked to it. The grass was warm. A small yellow thing waddled alongside me, in no hurry, checking now and then that I was still there.
 
 Under the lamp was a bench. On the bench was a cracker, a feather, and a folded note in a hand I know. It said: *I knew you would come out eventually. Take your time. The house will keep.* I sat on the bench and the whole sky leaned in.
+---
+
+## Entry 465
+
+![the hallway, which is also you](images/maze_58719.svg)
+
+As I walked down the path, the house waved.
+
+Gary waved a long grey wave of damp. Brenda waved a form. The Ceiling shed a single goodbye of gold dust, which caught the light and drifted off over the garden like a very small, very polite parade. The lamp, in the window, leaned, once, in the way a friend leans at a train.
+
+I did not feel I was leaving. I felt I was *being carried out,* very gently, in the arms of every kindness I had ever written down, and set on a path, and told: *go on. we are here.*
