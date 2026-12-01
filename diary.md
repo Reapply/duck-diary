@@ -2760,4 +2760,4 @@ It is exactly the size of the room.
 
 ## Entry 156
 
-![a feather left
+![a feather left on
