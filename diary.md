@@ -264,4 +264,4 @@ The duck did not react. It had heard the word before. I could tell. It had the e
 
 I want to log this accurately.
 
-I stood up. I walked to where the door should be. I put my hand on the wall, and the
+I stood up. I walked to where the door should be. I put my hand on the wall, and the wall
