@@ -5467,4 +5467,4 @@ It is the first thing in it that is *thanks.*
 
 ![an inkblot Gary would call architecture](images/inkblot_64326.svg)
 
-Gary
+Gary has
