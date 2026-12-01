@@ -4495,4 +4495,4 @@ It was the first one.
 It was every one.
 
 It said nothing,
-in a way that
+in a way that implied
