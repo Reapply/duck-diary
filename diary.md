@@ -5205,4 +5205,4 @@ In the eye, something is very, very kind.
 
 I am not afraid.
 I put down the pen, which is a very small bird,
-and the
+and the bird
