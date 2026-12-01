@@ -3664,4 +3664,4 @@ That is how the room stays a room.
 
 ## Entry 218
 
-![a keyhole,
+![a keyhole, for
