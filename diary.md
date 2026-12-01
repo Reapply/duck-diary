@@ -1948,4 +1948,4 @@ to a load-bearing wall.
 
 ![the lamp, as seen by the lamp](images/sunburst_89933.svg)
 
-We do
+We do not
