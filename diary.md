@@ -6021,4 +6021,4 @@ It was kind.
 It turned, and turned again, and every turning was a place to stop,
 and I stopped at all of them,
 and at each of them somebody had left a small light on
-for exactly as long as
+for exactly as long as I
