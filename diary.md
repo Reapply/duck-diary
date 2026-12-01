@@ -487,4 +487,4 @@ It's flatter than you think. It's right where you've been staring.
 
 Goodbye, office.
 
-Goodbye, Gary. (Get a hobby. Hold up a different
+Goodbye, Gary. (Get a hobby. Hold up a different ceiling.)
