@@ -5225,4 +5225,4 @@ I used to mind.
 I used to hold its feet and call it authorship.
 
 Now I let it go where it likes.
-It goes toward the
+It goes toward the window.
