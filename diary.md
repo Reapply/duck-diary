@@ -3436,4 +3436,4 @@ It has a corner, warm, by a filing cabinet,
 and in the corner, a duck,
 and the duck is looking at me
 the way an inspector looks at a restaurant
-that has turned out, against all
+that has turned out, against all expectations,
