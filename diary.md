@@ -688,4 +688,4 @@ I have started to cry laughing, or laugh crying, and I cannot tell which is whic
 
 ## Entry 47 — A Short One
 
-![the
+![the circle
