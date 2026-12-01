@@ -2631,4 +2631,4 @@ I cry.
 I am allowed.
 This is a diary.
 A diary is the one place
-where a
+where a duck
