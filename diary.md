@@ -1410,4 +1410,4 @@ it is fine.
 
 ## Entry 91
 
-![a duck, as best the pen
+![a duck, as best the pen could
