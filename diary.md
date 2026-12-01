@@ -2953,4 +2953,4 @@ Inside, a voice I almost know says:
 
 "I want to be clear that I did not hear a door."
 
-And
+And I,
