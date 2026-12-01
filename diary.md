@@ -6231,4 +6231,4 @@ the way a duck walks toward a window.
 
 ![the circle, in bloom](images/mandala_62334.svg)
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_19350.svg)
