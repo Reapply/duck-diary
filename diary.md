@@ -1023,4 +1023,4 @@ Brenda knows how this ends and is being very professional about it.
 
 ![the cracker, not imaginary](images/cracker_78193.svg)
 
-There is
+There is a
