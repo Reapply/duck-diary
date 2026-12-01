@@ -82,4 +82,4 @@ I am leaning toward three. I feel like an idiot, and the duck feels sorry for me
 
 ![the cracker, not imaginary](images/cracker_67732.svg)
 
-I slept, I think. I'm not certain. In the dream I
+I slept, I think. I'm not certain. In the dream I was
