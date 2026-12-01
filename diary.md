@@ -4285,3 +4285,5 @@ I have made a little room for each.
 ## Entry 259
 
 ![the lamp, or possibly an eye](images/eye_58328.svg)
+
+![the
