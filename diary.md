@@ -6292,4 +6292,4 @@ I said, "Can I help you?"
 
 And the duck said nothing,
 which, in this house,
-is
+is how
