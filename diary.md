@@ -461,4 +461,4 @@ I put my hand on the handle. It was warm, the way a hand is warm. The duck stood
 
 It's very bright.
 
-I don't have a better word. I stepped through, and everything was *loud*, in a
+I don't have a better word. I stepped through, and everything was *loud*, in a good
