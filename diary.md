@@ -5295,3 +5295,4 @@ It was the best conversation I have had in years.
 
 The hallway goes on.
 I follow it, a cracker in my hand,
+leaving
