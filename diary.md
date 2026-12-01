@@ -5544,4 +5544,4 @@ I do not cross it out.
 
 ## Entry 317
 
-![the
+![the hallway,
