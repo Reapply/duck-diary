@@ -4069,3 +4069,5 @@ by somebody who meant to come back.
 ## Entry 248
 
 ![the lamp, as seen by the lamp](images/sunburst_44077.svg)
+
+I
