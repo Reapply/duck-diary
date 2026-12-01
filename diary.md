@@ -6031,4 +6031,4 @@ for exactly as long as I needed it.
 
 ![the circle, in bloom](images/mandala_40734.svg)
 
-![a
+![a moon,
