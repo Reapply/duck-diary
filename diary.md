@@ -1394,4 +1394,4 @@ and is the thing the sun was a hat for.
 
 ## Entry 89
 
-![a window onto
+![a window onto the
