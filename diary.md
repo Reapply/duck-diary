@@ -5578,4 +5578,4 @@ Come in.
 
 ![a stamp of some kind of approval](images/stamp_36356.svg)
 
-![the
+![the floor,
