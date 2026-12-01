@@ -5668,4 +5668,4 @@ I want to be clear that I did not hear a door.
 It looked at me.
 I looked at it.
 
-Behind it, through a door I
+Behind it, through a door I had
