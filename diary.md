@@ -2329,4 +2329,4 @@ He writes:
 
 ## Entry 136
 
-![a feather
+![a feather left
