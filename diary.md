@@ -5075,4 +5075,4 @@ waving.
 
 ![a ladder, going somewhere](images/ladder_94620.svg)
 
-![the circle,
+![the circle, in
