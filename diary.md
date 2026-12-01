@@ -217,3 +217,5 @@ The duck is sitting in the exact center of the floor. The floor, I notice, has a
 ![the pen, which is a very small bird](images/penbird_12844.svg)
 
 I have been staring at the circle for most of the day.
+
+It's
