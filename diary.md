@@ -6370,3 +6370,56 @@ I left a feather on his ledge.
 That is how you sign a thing, in this house.
 
 It is how you say *yes.*
+
+---
+
+## Entry 350
+
+![the floor, thinking](images/waves_49136.svg)
+
+![the drawer inside the drawer](images/drawers_62405.svg)
+
+Entry three hundred and fifty.
+
+I opened the drawer inside the drawer tonight,
+and it was full of every page I ever thought I had lost.
+
+The one about the lamp on trial.
+The one about the clock that would not move.
+The one where I said goodbye to Tuesday
+and apologized to it
+and it never replied.
+
+They were all there,
+folded in thirds,
+warm,
+and on every one, in the corner,
+someone had drawn a very small duck.
+
+I do not know who.
+I know it was done with love.
+I know that is the only authorship that matters.
+
+---
+
+## Entry 351
+
+![the lamp, or possibly an eye](images/eye_52358.svg)
+
+![a ladder, going somewhere](images/ladder_34689.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I climbed the ladder to look at it from above,
+and from above it was not a duck.
+
+It was a small, warm light, walking,
+and everywhere it stepped, a room appeared,
+and in every room, a lamp,
+and a desk,
+and a person who looked up,
+startled,
+and then, slowly,
+glad.
