@@ -4004,4 +4004,4 @@ and letting you go.
 
 It is Tuesday.
 
-Of course it
+Of course it is.
