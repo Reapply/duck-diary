@@ -1418,4 +1418,4 @@ it is
 
 ## Entry 92
 
-![a stamp of some kind of
+![a stamp of some kind of approval](images/stamp_86362.svg)
