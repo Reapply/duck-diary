@@ -2046,4 +2046,4 @@ and is stored in the second drawer.
 
 ![the lamp, or possibly an eye](images/eye_92843.svg)
 
-The small one tells me
+The small one tells me its
