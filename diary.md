@@ -457,4 +457,4 @@ I put my hand on the handle. It was warm, the way a hand is warm. The duck stood
 
 ## Entry 32 — Outside
 
-![a very
+![a very official
