@@ -8008,3 +8008,18 @@ It had been a good word. It had served faithfully in the headings of two hundred
 So we stood. The lamp, the walls, the duck, the clock that no longer ticks, the pen, me. We stood, all of us, in the warm quiet, and the Ceiling let fall one single flake, gold, onto the place where the word used to be.
 
 Then Gary said, "Mind the step," and the minute ended, and we walked on, lighter, into a day with no *again* in it, which is the only kind of day there has ever been.
+---
+
+## Entry 419
+
+![the rooms, one of them lit](images/rooms_42858.svg)
+
+![the circle, in bloom](images/mandala_65228.svg)
+
+THERE ARE NO CRACKERS.
+
+I checked the tin. I checked the other tin. I checked the drawer inside the drawer and the smaller drawer inside that and the note that said *this is the form* and underneath it, in a tiny hand, *we have run out.*
+
+I called a meeting. The meeting was me. I said, "What do we do?" I said, "We improvise." I said, "With what?" I said, "With *regard.*"
+
+I set out, on a saucer, a small, warm, completely imaginary cracker, and the duck looked at it for a long time, and ate it, and thanked me, and I understood that it had never been about the cracker. (It was always about the cracker. I am drafting a letter to the cracker supplier.)
