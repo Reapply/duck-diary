@@ -4202,3 +4202,5 @@ and found it *delightful.*
 ![the floor, thinking](images/waves_83509.svg)
 
 ![a ladder, going somewhere](images/ladder_16387.svg)
+
+![a
