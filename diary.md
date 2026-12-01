@@ -589,4 +589,4 @@ I said, "Gary."
 
 He said, "Don't. Brenda's listening."
 
-Brenda said,
+Brenda said, "I'm
