@@ -794,4 +794,4 @@ Gary is looking, from the wall, with no eyes, with the whole weight of a wall.
 
 Nobody is blinking.
 Nobody has blinked in a long time.
-I think the blinking was the thing that made
+I think the blinking was the thing that made it
