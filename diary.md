@@ -1167,4 +1167,4 @@ holding the whole sheet up.
 
 "I know, Gary."
 
-"Don't
+"Don't tell
