@@ -614,4 +614,4 @@ The real duck is fine. The real duck has never once been anything but fine. I am
 
 The circle on the floor is bigger.
 
-I have a pencil and I have been marking its edge, and it grows a little every time I look away, and I have started to think of it less as a circle and more as a *decision* the room is slowly making about me. The edge is warm. The inside is warmer. The center, where the duck sits, is a temperature I do not have a word for.
+I have a pencil and I have been marking its edge, and it grows a little every time I look away, and I have started to think of it less as a circle and more as a *decision* the room is slowly making about me. The edge is warm. The inside is warmer. The center, where the duck sits, is a temperature I do not have a word for. It
