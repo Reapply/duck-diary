@@ -2630,4 +2630,4 @@ I cry.
 
 I am allowed.
 This is a diary.
-A diary is the one
+A diary is the one place
