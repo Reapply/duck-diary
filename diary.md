@@ -2496,4 +2496,4 @@ pap.
 
 ## Entry 145
 
-![a very far-off
+![a very far-off outside](images/mountains_49415.svg)
