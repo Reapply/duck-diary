@@ -736,4 +736,4 @@ the lamp says: *don't mention it.* the lamp says: *keep going.*
 
 keep going.
 
-the duck is at the edge of the page. it has a pen of its own. it is writing the next entry, in the margin, in handwriting
+the duck is at the edge of the page. it has a pen of its own. it is writing the next entry, in the margin, in handwriting that
