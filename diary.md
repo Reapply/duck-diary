@@ -5068,3 +5068,5 @@ that is either the sun
 or a lamp
 or a duck, seen from a long way off,
 waving.
+
+---
