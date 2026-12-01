@@ -3920,4 +3920,4 @@ so as not to wake the room.
 
 ![Tuesday](images/tuesday_7050.svg)
 
-![the clock, committed
+![the clock, committed to
