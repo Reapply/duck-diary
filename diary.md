@@ -3330,4 +3330,4 @@ Gary is here.
 He is on the staircase, holding the rail.
 He has been the rail the whole time.
 
-"Mind
+"Mind the
