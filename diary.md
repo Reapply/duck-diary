@@ -4769,4 +4769,4 @@ I stood in front of them
 and for the first time in all of the entries
 I did not ask which was the right one.
 
-I asked which was the
+I asked which was the *kindest.*
