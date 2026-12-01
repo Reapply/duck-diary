@@ -5159,4 +5159,4 @@ They arrive the way a duck arrives:
 by being, suddenly, in the room,
 looking at the lamp,
 saying nothing,
-in a way that
+in a way that implies
