@@ -9470,3 +9470,16 @@ I want to be clear that I did not hear a door.
 It was very small. It was very yellow. It looked at me for a long time, and I looked at it, and then it stepped forward, and put one warm foot on the page, and left, in the very middle, a print.
 
 I did not write anything next. I did not need to. The print said it all. *Somebody was here. It was warm. They stayed.*
+---
+
+## Entry 543
+
+![ducks, stacked, in a tower of trust](images/stacked_ducks_88809.svg)
+
+![the clock, relaxing](images/melting_clock_46384.svg)
+
+THE PICTURES HAVE GONE FERAL.
+
+I woke to find the drawings on the desk *unhinged.* A duck with six eyes. A clock melting politely onto the floor. A tree growing crackers, with a very small ladder leaning on it. I did not draw any of them. The house has simply stopped being *tasteful.*
+
+It is the best thing that has ever happened. The pictures no longer look like anything. They look like how it *feels.* I have pinned them all to the ceiling, which, being a hat, has accepted them with enormous dignity.
