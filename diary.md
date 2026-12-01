@@ -650,4 +650,4 @@ I do not remember my middle name. It was on the form. The duck has it. The duck 
 
 The walls are meeting. But now I can make out what they're saying.
 
-They're
+They're saying
