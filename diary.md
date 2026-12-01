@@ -6084,3 +6084,5 @@ of whatever is about to be lovely.
 ---
 
 ## Entry 339
+
+![the
