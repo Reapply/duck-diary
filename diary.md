@@ -2278,4 +2278,4 @@ Brenda says, from a very long way inside the wall:
 
 He sits in the corner.
 It is warm.
-I kept
+I kept it
