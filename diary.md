@@ -6257,4 +6257,4 @@ ends up.
 
 That is the circle.
 That is all it ever was.
-It is what it looks
+It is what it looks like
