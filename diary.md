@@ -2641,4 +2641,4 @@ and the nothing will be exactly right.
 
 ![a very official duck](images/bathduck_38934.svg)
 
-"Is it
+"Is it over?"
