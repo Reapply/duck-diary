@@ -4788,4 +4788,4 @@ said: *yes.*
 
 ![the cracker, not imaginary](images/cracker_69979.svg)
 
-Two
+Two ducks,
