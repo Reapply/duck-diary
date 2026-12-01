@@ -9281,3 +9281,12 @@ It is the size of a thumb. It is very shy. It sits on the desk beside its mother
 The floor has expressed a preference for socks.
 
 It said so by rippling, very faintly, beneath a pair of boots, in a way that I can only describe as *a wince.* I took them off. The floor sighed with relief. It is now entirely sock, in a good way, all the way across, soft, trusted, warm. I have never loved a surface so much.
+---
+
+## Entry 522
+
+![the clock, committed to 3:00](images/clock_60010.svg)
+
+I leaned on the east wall and fell through it, into the afternoon.
+
+It was only a window, after all. It had been a window the whole time. I was standing on a very warm field, with a sky overhead, and a duck beside me, and behind me, in the wall, a small square of lamplight, and Gary, saying, from a long way off, quite proudly: *I told you I was load-bearing.*
