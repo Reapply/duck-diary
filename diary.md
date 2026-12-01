@@ -1800,4 +1800,4 @@ They put the pen down.
 I do not stand.
 I do not say goodbye.
 A duck does not do goodbyes.
-A duck says
+A duck says nothing
