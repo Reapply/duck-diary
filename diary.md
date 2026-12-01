@@ -4162,3 +4162,5 @@ I found six doors today.
 ![the rooms, one of them lit](images/rooms_95123.svg)
 
 ![a keyhole, for a door that was never locked](images/keyhole_46788.svg)
+
+They
