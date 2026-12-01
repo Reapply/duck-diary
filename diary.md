@@ -6107,4 +6107,4 @@ like it is smiling.
 
 ## Entry 340
 
-![the circle, in
+![the circle, in bloom](images/mandala_96632.svg)
