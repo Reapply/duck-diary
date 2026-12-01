@@ -6234,3 +6234,5 @@ the way a duck walks toward a window.
 ![the cracker, not imaginary](images/cracker_19350.svg)
 
 ![the lamp, as seen by the lamp](images/sunburst_81027.svg)
+
+I
