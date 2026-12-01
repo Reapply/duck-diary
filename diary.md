@@ -2460,4 +2460,4 @@ and falls.
 
 ## Entry 142
 
-![a ladder, going
+![a ladder, going somewhere](images/ladder_10645.svg)
