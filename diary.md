@@ -5490,4 +5490,4 @@ and I said,
 
 ## Entry 315
 
-![a feather left on the
+![a feather left on the desk](images/feather_94883.svg)
