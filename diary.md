@@ -4817,4 +4817,4 @@ Not the kind that arrives with a speech.
 The small kind.
 The kind where a lamp stays on a little longer than it needs to.
 The kind where a wall says *mind the step* and means *I have you.*
-The kind where a cracker
+The kind where a cracker is
