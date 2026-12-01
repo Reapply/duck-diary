@@ -5644,4 +5644,4 @@ I did not need to.
 
 The floor is thinking again.
 
-It is thinking about
+It is thinking about whoever
