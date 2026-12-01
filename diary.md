@@ -9492,3 +9492,14 @@ It is the best thing that has ever happened. The pictures no longer look like an
 There are eyes in the wallpaper. There have always been eyes in the wallpaper. It is only today that they have opened. Hundreds of them: red, green, blue, ringed with gold, sliding gently across the plaster, following me, very warmly, from the lamp to the desk to the door and back.
 
 I was alarmed for a full second. Then I noticed that every single one of them was *smiling,* in the way that eyes smile, which is with the corners, and I understood that I was being watched the way a baby is watched by a roomful of aunts. I waved. They all blinked. It was a great, soft, rippling *hello.*
+---
+
+## Entry 545
+
+![the circle, wobbling with joy](images/wobble_rings_47945.svg)
+
+![the hallway, narrowing toward a small lit door](images/hallway_56365.svg)
+
+The clock has stopped being upright. It is melting, very gently, off the wall, over the sill, in a long gold drip, and it looks *so relieved.* It has been holding itself round for four hundred and fifty entries. Now it simply lets go. The numbers slide. The hands droop like two tired ferns. A single minute drips off the bottom and lands in the cup, and I drink it, and it tastes of toast.
+
+It is no particular time. It is *the shape of an afternoon.* I have placed a small saucer beneath it to catch the hours. I am told the ducks will be using them for soup.
