@@ -2088,4 +2088,4 @@ so softly that it is mostly dust:
 
 *Not to approve.*
 *Not to decide.*
-*Just
+*Just to
