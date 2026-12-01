@@ -447,4 +447,4 @@ Oh.
 
 There is a door.
 
-There was always a door. It's just very flat, and the color of the wall, and I had been looking *at* it for so long that I'd stopped looking *for* it. Gary was standing
+There was always a door. It's just very flat, and the color of the wall, and I had been looking *at* it for so long that I'd stopped looking *for* it. Gary was standing in
