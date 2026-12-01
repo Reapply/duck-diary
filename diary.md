@@ -1543,4 +1543,4 @@ I do not mind.
 
 It is a good room.
 The lamp is kind.
-The chair has held a lot and never
+The chair has held a lot and never complained.
