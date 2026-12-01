@@ -9455,3 +9455,18 @@ At midnight I counted every lamp in the world. There are so many. They stretch o
 ![the lamp, or possibly an eye](images/eye_72055.svg)
 
 I have finished the diary. I have closed it. I have put it in the drawer inside the drawer, and turned the key that fits nothing, and gone to bed. In the morning it was on the desk again, open, to a fresh page, with a small round yellow footprint in the corner, and a cracker beside it, and the pen, ready, on tiptoe. *Again.* No. *Next.*
+---
+
+## Entry 542
+
+![a keyhole, for a door that was never locked](images/keyhole_81687.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_75554.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+It was very small. It was very yellow. It looked at me for a long time, and I looked at it, and then it stepped forward, and put one warm foot on the page, and left, in the very middle, a print.
+
+I did not write anything next. I did not need to. The print said it all. *Somebody was here. It was warm. They stayed.*
