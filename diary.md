@@ -2783,4 +2783,4 @@ because it is *true.*
 I wake.
 
 The lamp is on.
-The chair is
+The chair is out.
