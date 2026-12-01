@@ -5865,4 +5865,4 @@ keeping him company.
 
 I would like to say something to the man in Entry 1.
 
-I would like to say it quietly, so
+I would like to say it quietly, so as
