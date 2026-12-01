@@ -859,4 +859,4 @@ the duck said:
 
 ![a duck, as best the pen could manage](images/duck_43857.svg)
 
-(the
+(the duck
