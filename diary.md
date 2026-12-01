@@ -6027,4 +6027,4 @@ for exactly as long as I needed it.
 
 ## Entry 337
 
-![a
+![a keyhole,
