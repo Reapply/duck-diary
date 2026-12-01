@@ -3297,4 +3297,4 @@ is only a very long way home.
 
 ## Entry 193
 
-![the circle, in
+![the circle, in bloom](images/mandala_71781.svg)
