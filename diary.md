@@ -5693,4 +5693,4 @@ I kept writing.
 
 ![the floor, thinking](images/waves_65347.svg)
 
-![the
+![the form,
