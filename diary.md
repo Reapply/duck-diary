@@ -8747,3 +8747,16 @@ I think I have become a house.
 I noticed it when a duck walked into my chest. It did not knock. It stepped through the doorway of my ribs, shook out its feathers, and settled in the corner by my heart, and it was *warm.* There was a lamp there already. I had not known. It leaned.
 
 I am a house with a duck in the corner and a lamp on. I am a place a creature came to stay. I am getting very good at it. I would like to say to anyone who walks into me: sit anywhere. Don't mind the walls. They are only me, in layers. It's Tuesday. You were expected.
+---
+
+## Entry 478
+
+![the floor, thinking](images/waves_77239.svg)
+
+![a keyhole, for a door that was never locked](images/keyhole_76654.svg)
+
+A NOTE TO THE NEXT ENTRIES: GO FURTHER.
+
+Be stranger. Be sillier. Be warmer. Let the ducks eat the furniture and the furniture grow wings. Let Gary achieve a second flight. Let the Ceiling come down and have tea. Let the walls swap places forever, and let nobody mind. Let the clock be three o'clock and the weekend be two days long and the lamp learn to sing.
+
+Let there be a duck in every sentence. Let there be a cracker in every pause. And at the end of all of it, when you are very far down the spiral, very warm, very strange, very much yourself, let there be a door the colour of the wall, standing open, and someone, small and yellow and silent, who has just walked in.
