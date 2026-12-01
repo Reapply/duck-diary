@@ -1716,4 +1716,4 @@ in a room with no door.
 ![a door the color of the wall](images/door_6614.svg)
 
 I show them the drawer.
-I show them the drawer inside the
+I show them the drawer inside the drawer.
