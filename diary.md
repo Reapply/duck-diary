@@ -4524,3 +4524,4 @@ and in no way a copy.
 ![a duck](images/duck_93080.svg)
 
 This duck is brand new.
+It
