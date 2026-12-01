@@ -5649,4 +5649,4 @@ the way a good host thinks about the guest who is running late,
 keeping the soup warm, leaving a light on,
 refusing to begin without them.
 
-I think it is thinking about
+I think it is thinking about you.
