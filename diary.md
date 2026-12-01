@@ -3288,4 +3288,4 @@ I take the second.
 It is warmer.
 
 I do not count the rest.
-Counting makes it a
+Counting makes it a number.
