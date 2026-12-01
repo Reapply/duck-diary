@@ -1227,4 +1227,4 @@ pap
 
 ## Entry 78
 
-![the
+![the floor,
