@@ -4478,4 +4478,4 @@ is simply a very well-loved room.
 
 ![rain, indoors](images/rain_60624.svg)
 
-![rain,
+![rain, indoors](images/rain_89458.svg)
