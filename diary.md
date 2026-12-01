@@ -451,4 +451,4 @@ There was always a door. It's just very flat, and the color of the wall, and I h
 
 He was not getting to it.
 
-I put my hand on the handle. It was warm, the way a hand is warm. The duck stood beside me. It
+I put my hand on the handle. It was warm, the way a hand is warm. The duck stood beside me. It did
