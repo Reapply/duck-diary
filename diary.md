@@ -3241,4 +3241,4 @@ and
 
 out
 
-and the whole office, every layer of it,
+and the whole office, every layer of it, every
