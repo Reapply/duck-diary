@@ -4388,4 +4388,4 @@ with nothing in it but welcome.
 
 ![the staircase](images/spiral_4358.svg)
 
-![the hallway,
+![the hallway, which
