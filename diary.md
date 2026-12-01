@@ -3938,4 +3938,4 @@ until the remembering is the person.
 
 ![the lamp, or possibly an eye](images/eye_55001.svg)
 
-![a moon, for
+![a moon, for the
