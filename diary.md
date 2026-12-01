@@ -3462,4 +3462,4 @@ the Ceiling like dust falling in slow gold confetti,
 the lamp flickering with delight.
 
 I do not remember what was funny.
-I do not
+I do not think
