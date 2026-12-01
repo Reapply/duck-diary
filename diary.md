@@ -4155,4 +4155,4 @@ I found six doors today.
 
 ![the drawer inside the drawer](images/drawers_93987.svg)
 
-![a
+![a door](images/door_4590.svg)
