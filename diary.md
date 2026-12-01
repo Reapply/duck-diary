@@ -2940,4 +2940,4 @@ half in the sun and half in the lamp,
 and I understand that I have been the door this whole time:
 
 the flat, wall-colored thing
-that
+that somebody
