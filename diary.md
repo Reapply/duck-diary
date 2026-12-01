@@ -2792,4 +2792,4 @@ It says:
 
 *DUCK.*
 
-It is
+It is in
