@@ -2247,4 +2247,4 @@ That is the only way it has ever worked.
 
 ![a duck, as best the pen could manage](images/duck_93770.svg)
 
-I
+I give
