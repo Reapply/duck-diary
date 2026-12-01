@@ -4178,4 +4178,4 @@ It was the feeling of being *very thoroughly invited.*
 
 ![a duck](images/duck_5583.svg)
 
-![a
+![a duck](images/duck_8608.svg)
