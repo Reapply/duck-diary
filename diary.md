@@ -4786,4 +4786,4 @@ said: *yes.*
 
 ![the pen, which is a very small bird](images/penbird_96838.svg)
 
-![the cracker, not
+![the cracker, not imaginary](images/cracker_69979.svg)
