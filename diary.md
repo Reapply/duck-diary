@@ -603,4 +603,4 @@ The lamp is fine, but dimmer than it admits.
 The chair is exhausted. It has held a lot of decisions.
 Brenda is fine. Brenda would like me to stop asking.
 The Ceiling is carrying more than anyone knows.
-The Duck, the imaginary one, has finally been granted administrative privileges, and has used them
+The Duck, the imaginary one, has finally been granted administrative privileges, and has used them to
