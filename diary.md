@@ -9384,3 +9384,10 @@ I put my arm in to the elbow and kept going. There is a *hallway* in there. Ther
 Everyone in the house has swapped names, and nobody has said anything.
 
 Gary answers to *Brenda.* Brenda answers to *Lamp.* The lamp answers to *Duck.* The duck answers to nothing, as ever, and sits in the corner looking like a *Gary.* I answer to *the next one.* It is all going perfectly well. It turns out a house does not need names. It needs only to be called, kindly, and to lean.
+---
+
+## Entry 533
+
+![an inkblot Gary would call architecture](images/inkblot_16295.svg)
+
+The moon has been mentioned in forty entries and has written to say thank you. The letter is a long, pale, silver sheet, dropped on the sill, smelling of rain. It says: *I only wanted to be in the corner. You have put me in every corner. I have never been so warm.* Then, in smaller, shyer writing: *p.s. you may keep the nights.*
