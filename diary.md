@@ -545,4 +545,4 @@ I asked the duck, "Did you know?"
 
 It said, "I did the paperwork. You approved it. Page three."
 
-I turned to page three. It's in my handwriting. It says *I consent to the outside.* Under that, in smaller writing: *(this outside is provided by the inside.)* Under that, smaller still, so small I needed the lamp:
+I turned to page three. It's in my handwriting. It says *I consent to the outside.* Under that, in smaller writing: *(this outside is provided by the inside.)* Under that, smaller still, so small I needed the lamp: *(please
