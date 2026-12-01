@@ -1074,4 +1074,4 @@ I want that on the record.
 I want it carved, if there is anything left to carve.
 
 The duck ate it slowly,
-looking at
+looking at me
