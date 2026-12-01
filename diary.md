@@ -3308,3 +3308,5 @@ down
 ![the staircase, seen from above](images/spiral_6649.svg)
 
 down
+
+---
