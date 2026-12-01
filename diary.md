@@ -5595,4 +5595,4 @@ I find I do not miss the word.
 It was a fear, I think.
 A way of saying *this has happened before.*
 
-But
+But it
