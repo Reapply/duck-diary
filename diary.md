@@ -2984,4 +2984,4 @@ I am writing slower now.
 
 Not because I am tired.
 Because each word is a step
-and
+and I
