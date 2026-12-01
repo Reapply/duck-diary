@@ -5515,4 +5515,4 @@ Then:
 
 I did not argue.
 It is the first time he has been right,
-and it would
+and it would be
