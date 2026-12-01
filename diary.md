@@ -5853,4 +5853,4 @@ A man putting a lamp on trial.
 A man who thought the walls were having a meeting about him,
 when the walls were only,
 all along,
-keeping him
+keeping him company.
