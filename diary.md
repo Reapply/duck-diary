@@ -6762,3 +6762,54 @@ I put it behind my ear.
 It is warm.
 I do not know where I have been all year.
 I know it was *here.*
+
+---
+
+## Entry 366
+
+![a stamp of some kind of approval](images/stamp_92583.svg)
+
+![a very far-off outside](images/mountains_14135.svg)
+
+I filed the last Tuesday.
+
+The stamp came down, very softly, on the page.
+
+*received.*
+
+Not *approved.* Not *denied.*
+Just *received,*
+which, I have come to think,
+is the kindest word an office ever invented:
+it means *we have you.*
+It means *you arrived.*
+It means *nothing about you needs to be fixed before you are let in.*
+
+---
+
+## Entry 367
+
+![the clock, committed to 3:00](images/clock_12475.svg)
+
+![the floor, thinking](images/waves_23697.svg)
+
+A duck walked into my room today.
+
+I want to be clear that I did not hear a door.
+
+I said, "Can I help you?"
+
+And it said nothing,
+kindly,
+and I said, for the first time,
+the thing I had always meant to say:
+
+"Thank you for coming."
+
+And the duck, I swear it,
+dipped its head,
+once,
+the way you do
+when someone has said exactly the right thing,
+and sat down,
+and the floor, thinking, held us both.
