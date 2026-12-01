@@ -8479,3 +8479,16 @@ I DID NOT TYPE THIS. THE DIARY HAS GONE INTO CAPITALS ON ITS OWN.
 IT SAYS: THE DUCKS ARE REVOLTING. I PANICKED. THEN IT SAID: *REVOLTING* AS IN *LOVELY.* I HAVE NEVER BEEN SO RELIEVED BY A DICTIONARY.
 
 IT IS NOW SHOUTING A LIST OF EVERY NICE THING IN THE HOUSE AT ONCE AND I CANNOT KEEP UP AND I DO NOT WANT TO. THE LAMP. THE FLOOR. THE CRACKER. THE SPOON. THE OTHER SPOON. THE SOCK. THE SOCK. THE SOCK.
+---
+
+## Entry 456
+
+![the floor, in tiles](images/tiles_65098.svg)
+
+![the form, already filled in](images/form_71951.svg)
+
+The moon has come down to negotiate.
+
+It sat on the windowsill, very round, very pale, with a small briefcase. It said, "I would like to be written about more." I said, "You are in four entries." It said, "I would like to be in *forty.*" We have reached a compromise. The moon will be mentioned in every entry, in the corner, in one small word. In return, it will keep the nights *long enough.*
+
+We shook on it. Its hand was cold and silver and very, very kind. It left a ring of light on the sill, and a faint scent of rain, and a promise.
