@@ -2791,3 +2791,5 @@ a card.
 It says:
 
 *DUCK.*
+
+It
