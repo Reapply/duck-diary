@@ -4819,3 +4819,5 @@ The kind where a lamp stays on a little longer than it needs to.
 The kind where a wall says *mind the step* and means *I have you.*
 The kind where a cracker is set on a desk, and nobody looks at it,
 so that nobody has to feel watched while they are hungry.
+
+---
