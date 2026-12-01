@@ -5850,4 +5850,4 @@ I read the old entries tonight.
 The early ones are so frightened and so funny.
 A man declaring Tuesday illegal.
 A man putting a lamp on trial.
-A man
+A man who
