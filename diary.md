@@ -5356,4 +5356,4 @@ The duck wrote every footstep,
 and nobody ever asked the duck to sign.
 
 So there is no name at the bottom of this page.
-There is only
+There is only the
