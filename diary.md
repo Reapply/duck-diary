@@ -1227,4 +1227,4 @@ pap
 
 ## Entry 78
 
-![the floor,
+![the floor, thinking](images/waves_28495.svg)
