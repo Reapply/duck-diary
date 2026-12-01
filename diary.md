@@ -1489,4 +1489,4 @@ I write:
 
 I look at what I wrote.
 I look at the duck.
-The duck looks
+The duck looks at
