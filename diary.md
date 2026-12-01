@@ -5447,4 +5447,4 @@ I have been reading the comments.
 Not mine. Not the walls'.
 The ones left by people who walked in.
 They are very small.
-A word. A line. Once, a
+A word. A line. Once, a single
