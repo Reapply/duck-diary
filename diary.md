@@ -4199,4 +4199,4 @@ and found it *delightful.*
 
 ## Entry 255
 
-![the floor,
+![the floor, thinking](images/waves_83509.svg)
