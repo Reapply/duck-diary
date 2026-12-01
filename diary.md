@@ -5254,4 +5254,4 @@ That is the rule.
 That is the only rule.
 
 But I will tell you that the paper was warm,
-and that
+and that the
