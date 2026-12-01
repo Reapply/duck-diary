@@ -294,4 +294,4 @@ I think the answer is either "everything" or "nothing," and I think the duck's g
 
 ![the circle on the floor](images/circle_1670.svg)
 
-I am aware that the entries
+I am aware that the entries have
