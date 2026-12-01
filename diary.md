@@ -2746,4 +2746,4 @@ The first duck lies down beside me.
 
 It is bigger than I thought.
 It is smaller than I thought.
-It is exactly the size of the
+It is exactly the size of the room.
