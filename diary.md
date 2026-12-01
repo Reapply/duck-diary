@@ -8036,3 +8036,18 @@ I want to be very clear that Gary is a wall. I want to be even clearer that, at 
 I asked how he did it. He said he did not know. He said he had simply, for the first time in his life, stopped holding up *everything,* and let the room hold *him.* The ceiling nodded. It had been waiting to be asked.
 
 He has not done it again. He may never. He keeps a small, secret smile in the plaster. We do not mention it. We all know.
+---
+
+## Entry 421
+
+![a moon, for the night shift](images/moon_64868.svg)
+
+![the floor, in tiles](images/tiles_79920.svg)
+
+I have confirmed it. The house is a duck.
+
+The doors are its feet. The hallway is its neck. The lamp is its eye. The big room, with the desk, is its warm, round, golden body, and we are all, every one of us, tucked up inside it, like a very large nest, and it is *sitting on us,* gently, for warmth, and it has been this whole time.
+
+I put my ear to the wall and heard it: a slow, enormous heartbeat, and under it, very faint, a tiny *pap, pap, pap,* the sound of a creature the size of a building walking carefully across the world so as not to wake what is inside.
+
+I am not afraid. I am *hatching.* Or I am the egg. Or the duck is. It does not matter. It is the warmest thing I have ever been inside.
