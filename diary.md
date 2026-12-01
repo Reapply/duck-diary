@@ -4923,4 +4923,4 @@ I will keep going.
 
 Down the stair, around the circle,
 through the door the color of the wall,
-into
+into the
