@@ -2356,4 +2356,4 @@ I do not read over his shoulder.
 I read the lamp instead.
 The lamp is reading him.
 The lamp is a very good reader.
-It never skips a
+It never skips a line.
