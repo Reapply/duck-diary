@@ -6066,4 +6066,4 @@ And the whole house said, softly, in every voice at once,
 
 Another duck has come.
 
-It is yellow and it floats
+It is yellow and it floats and
