@@ -6217,3 +6217,4 @@ Night.
 The grid of rooms is dark, except for one.
 
 I have started to think that the lit one
+is
