@@ -9024,3 +9024,14 @@ Gary has retired to a lake.
 There is a lake on the north wall now, a pool of grey damp spreading in a soft circle, with a small jetty and one reed. Gary is in the middle of it, floating, serene, no longer holding up anything at all, with a duck on his head and a cracker in his hand.
 
 He sends postcards. They arrive through the plaster. They say: *Wish you were here. I am here. Mind the step.* They are the best postcards I have ever received. I have stuck them to the wall, which is, I suppose, himself, so every postcard is a letter from Gary to Gary, which is, I think, the correct level of love.
+---
+
+## Entry 501
+
+![rain, indoors](images/rain_48292.svg)
+
+The Ceiling is awake. Properly. For the first time.
+
+It opened one great gold eye in the plaster, directly above the lamp, and looked down. It said nothing. It looked at the clock, and the floor, and the sleeping Entry, and the duck, and me, and it took a very long time about it, and at the end of the long time it said, in a voice like the first morning of the world:
+
+"*Oh. It is a house. I thought it was a hat.*" And it closed the eye, and rested, content, and the whole room settled around it like a blanket, a warm, quiet, golden, entirely sufficient weight.
