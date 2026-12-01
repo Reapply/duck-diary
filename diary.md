@@ -6016,4 +6016,4 @@ where the light is best.
 
 I walked the hallway tonight.
 
-It
+It was
