@@ -9391,3 +9391,12 @@ Gary answers to *Brenda.* Brenda answers to *Lamp.* The lamp answers to *Duck.* 
 ![an inkblot Gary would call architecture](images/inkblot_16295.svg)
 
 The moon has been mentioned in forty entries and has written to say thank you. The letter is a long, pale, silver sheet, dropped on the sill, smelling of rain. It says: *I only wanted to be in the corner. You have put me in every corner. I have never been so warm.* Then, in smaller, shyer writing: *p.s. you may keep the nights.*
+---
+
+## Entry 534
+
+![the clock, committed to 3:00](images/clock_60447.svg)
+
+![an inkblot Gary would call architecture](images/inkblot_81124.svg)
+
+The diary has put on a coat. It is a very small one, in soft grey wool, and it looks extremely pleased. It stood at the door in it for an hour, hopping on one foot, until I understood that it wished to go *out.* So I took it, in my pocket, to the field of crackers, and set it on a rock, and it opened itself to the sky and *read the wind.*
