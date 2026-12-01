@@ -2232,4 +2232,4 @@ He looks at me.
 
 It is like looking at the lamp from inside the lamp.
 
-I want to warn
+I want to warn him.
