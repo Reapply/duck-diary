@@ -64,4 +64,4 @@ I am declaring Tuesday illegal. Effective immediately. Nobody has objected, but 
 
 ## Entry 5 — The Cracker Situation
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_9778.svg)
