@@ -1379,3 +1379,5 @@ I hold it out anyway.
 ![a duck, as best the pen could manage](images/duck_37701.svg)
 
 The duck takes it.
+
+Not
