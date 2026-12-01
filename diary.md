@@ -6126,4 +6126,4 @@ I have told you about the form,
 and the drawer inside the drawer,
 and the door the color of the wall.
 
-I have told you everything I
+I have told you everything I know,
