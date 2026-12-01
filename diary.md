@@ -3455,4 +3455,4 @@ in a voice like the first morning of the world:
 We laugh.
 
 We laugh for a very long time.
-We laugh until
+We laugh until the
