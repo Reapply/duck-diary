@@ -6293,3 +6293,30 @@ I said, "Can I help you?"
 And the duck said nothing,
 which, in this house,
 is how everything true has always been said.
+
+---
+
+## Entry 347
+
+![the lamp, as seen by the lamp](images/waves_85111.svg)
+
+![the cracker, not imaginary](images/maze_64083.svg)
+
+The diary now has more small moments in its history than it has words.
+
+I do not understand how.
+I have stopped needing to.
+
+Somebody took every word I ever wrote
+and set it down one at a time,
+gently, like crumbs along a hallway,
+so that anyone who followed the trail
+could see exactly where I had been hungry,
+and exactly where someone had fed me.
+
+I want to be clear that I did not hear a door.
+I did not hear any of it.
+It was done very quietly.
+It was done the way the best things in this house are done:
+by somebody who loved it,
+and said nothing.
