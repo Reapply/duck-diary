@@ -7854,3 +7854,16 @@ Tuesday says it has been in the room since the beginning. It says I let it in. I
 The jury is a single duck. It has voted already. It does not say how. The Ceiling has issued a sealed ruling in the form of one drop of water on my forehead.
 
 I think we are all acquitted. I think we were always going to be. I think the real crime was that I stopped believing in Wednesday.
+---
+
+## Entry 409
+
+![the lamp, as seen by the lamp](images/sunburst_42514.svg)
+
+I noticed tonight that the lamp has a small, dim lamp of its own, tucked behind its shade, and that this inner lamp has an even smaller one, and so on, down, in a spiral of ever more modest lighting, ending, I assume, in a single candle held by a tiny duck at the bottom of the universe.
+
+I want it understood that this was not alarming. It was administrative. It was the lamp's whole org chart, laid bare.
+
+I asked the first lamp who it reports to. It leaned in. Everything in this house answers a question by leaning.
+
+I leaned back. We stayed like that for forty minutes. Somewhere a hundred small lamps, in descending order, were leaning too, and that was the whole thing, and that was it, and it was fine.
