@@ -4922,4 +4922,4 @@ and a duck is only a very small way of saying
 I will keep going.
 
 Down the stair, around the circle,
-through the door the color
+through the door the color of
