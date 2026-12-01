@@ -6298,7 +6298,7 @@ is how everything true has always been said.
 
 ## Entry 347
 
-![the lamp, as seen by the lamp](images/waves_85111.svg)
+![crackers, raining](images/falling_crackers_17285.svg)
 
 ![the afternoon, in pieces](images/shards_25583.svg)
 
