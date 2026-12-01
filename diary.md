@@ -4308,4 +4308,4 @@ begins to write the next one.
 
 ![the pen, which is a very small bird](images/penbird_82916.svg)
 
-The
+The new
