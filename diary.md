@@ -2826,4 +2826,4 @@ and a very strange Tuesday.
 
 ## Entry 159
 
-![a
+![a duck,
