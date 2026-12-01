@@ -5585,4 +5585,4 @@ I have noticed that the headings are cleaner.
 Somebody, or something, took the little word out of the corners,
 the one that said *again,*
 and the numbers now go straight through,
-one after the other,
+one after the other, like
