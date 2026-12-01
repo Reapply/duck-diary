@@ -102,4 +102,4 @@ She said, "The duck was here before you."
 
 I said, "That is impossible. This is my office."
 
-She
+She said,
