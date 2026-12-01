@@ -2422,3 +2422,5 @@ The small bird flutters, once, and settles.
 "That is the first one," I say.
 
 "And then?"
+
+"And
