@@ -2826,4 +2826,4 @@ and a very strange Tuesday.
 
 ## Entry 159
 
-![a duck, as best the pen
+![a duck, as best the pen could
