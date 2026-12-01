@@ -2157,4 +2157,4 @@ It ends when somebody is ready.
 
 ## Entry 129
 
-![a door the color of the
+![a door the color of the wall](images/door_56477.svg)
