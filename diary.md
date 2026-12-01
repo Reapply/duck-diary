@@ -1517,4 +1517,4 @@ that decides when the next one is let in.
 
 ## Entry 98
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_58409.svg)
