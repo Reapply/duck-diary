@@ -137,3 +137,5 @@ I looked at it for a long time, and it kept saying 3:00, and I started to feel t
 The duck, in the corner, did not look at the clock. It has never looked at the clock. I think this is why it seems so calm. I think the duck knows something about time that I do not, and it is not going to share it.
 
 ---
+
+##
