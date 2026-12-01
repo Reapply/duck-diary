@@ -1217,4 +1217,4 @@ pap
 
 ## Entry 77
 
-![footsteps, pap
+![footsteps, pap pap
