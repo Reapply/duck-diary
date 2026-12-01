@@ -467,4 +467,4 @@ The duck waddled out beside me, completely at ease, and went straight to a puddl
 
 Maybe it always was.
 
-I don't know. I'm not going
+I don't know. I'm not going to
