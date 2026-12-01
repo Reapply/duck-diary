@@ -2650,3 +2650,4 @@ and the nothing will be exactly right.
 The first duck looks at me with something very close to a smile.
 
 "It was never a spiral," it says.
+"It
