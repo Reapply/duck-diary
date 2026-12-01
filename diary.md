@@ -1180,4 +1180,4 @@ holding the whole sheet up.
 
 ## Entry 75
 
-![a duck, as best the pen could
+![a duck, as best the pen could manage](images/duck_60062.svg)
