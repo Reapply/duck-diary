@@ -8390,3 +8390,16 @@ There is a second ceiling above the first. I know because the first has started 
 "It is not that I am not enough," the first Ceiling said, in dust. "It is that there is *more room.*" I looked up. Above the gold plaster, through a thin square of nothing, a higher, softer ceiling, painted with stars, with a small round window in the middle, and in the window, a lamp, lit, leaning, waiting.
 
 I asked who lives there. The Ceiling said, "The one who left the light on, the first night." I did not need to ask which night. I did not need to ask whose.
+---
+
+## Entry 449
+
+![the form, already filled in](images/form_39455.svg)
+
+At 3:15, by the clock that does not tick, the whole house stopped to listen.
+
+The lamp stopped leaning. The walls stopped humming. Gary held a note in the plaster. Brenda put down a form she had not been filing. The ducks, all of them, all seventeen, sat very still. The floor held its breath.
+
+And in the silence you could hear it, very faint, very far: a kind of enormous, patient *pap,* the footstep of something coming, not to take anything, only to arrive. I put out a cracker. I moved the chair. I kept the corner warm.
+
+It did not come. It did not need to. We had all, for one minute, been *listening for someone,* and that, it turns out, is what a house is.
