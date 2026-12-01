@@ -3553,4 +3553,4 @@ closer.
 closer.
 
 and in the middle, a small warm point,
-which is either
+which is either the
