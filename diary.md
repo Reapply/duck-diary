@@ -4658,4 +4658,4 @@ and the page, for once, does not mind.
 
 ## Entry 278
 
-![the form, already filled
+![the form, already filled in](images/form_20128.svg)
