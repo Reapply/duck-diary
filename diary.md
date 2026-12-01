@@ -5718,4 +5718,4 @@ That is what a lamp is for.
 
 ![the drawer inside the drawer](images/drawers_37469.svg)
 
-The next room
+The next room has
