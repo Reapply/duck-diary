@@ -6167,4 +6167,4 @@ and sat down in the corner,
 and the lamp leaned in,
 and the pen began to write,
 and somewhere in the walls Gary hummed,
-and Brenda
+and Brenda denied
