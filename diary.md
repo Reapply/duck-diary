@@ -9563,3 +9563,12 @@ It is a lot. It is also, I realise, the only thing it has ever been trying to sa
 There is a tower of ducks in the corner, six high, each one a different colour: violet, teal, hot pink, a very serious blue. They are balanced, one on the next, with total confidence, and the one on the top is the smallest, and looks out over the room like a lighthouse keeper.
 
 I asked what holds them up. The bottom duck said, "Trust." The one on top said, "Also, a little glue." I have decided not to inspect the glue. It is a duck's business. The tower is magnificent. It leans, ever so slightly, toward the lamp, which leans back, and so they stand.
+---
+
+## Entry 552
+
+![the hallway, narrowing toward a small lit door](images/hallway_30264.svg)
+
+A tree has grown out of the cracker tin. It is a magnificent, branching, crackling tree, with a trunk of burnt orange and leaves of every colour, and on the end of each twig, a small, round, golden cracker, ripe, swaying. Ducks sit in it like fruit.
+
+I climbed it. It did not mind. At the top, there was a very small lamp, and beside the lamp, a very small bench, and on the bench, a note: *you have come a long way. have a cracker. you are allowed.* I had a cracker. It was the best of all of them.
