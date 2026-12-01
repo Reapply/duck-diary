@@ -332,4 +332,4 @@ I did a calculation on the back of an old receipt. The result was a duck. I do n
 
 ![the pen, which is a very small bird](images/penbird_87190.svg)
 
-*Dear
+*Dear Tuesday,*
