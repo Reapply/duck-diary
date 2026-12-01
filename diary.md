@@ -3498,3 +3498,5 @@ I think each one is a Tuesday I forgave.
 ## Entry 204
 
 Someone has been walking through the drawings.
+
+![footsteps,
