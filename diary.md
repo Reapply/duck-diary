@@ -50,4 +50,4 @@ Anyway the duck ate the note. So that's that. The form has been processed.
 
 ## Entry 4 — On Tuesdays
 
-![the pen, which is a very small
+![the pen, which is a very small bird](images/penbird_16298.svg)
