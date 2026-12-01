@@ -3291,4 +3291,4 @@ I do not count the rest.
 Counting makes it a number.
 A number makes it a deadline.
 A staircase with no deadline
-is only a
+is only a very
