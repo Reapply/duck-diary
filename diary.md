@@ -1708,3 +1708,5 @@ You can tell a lot about a person
 by whether they can laugh at a wall
 who wants to build a factory
 in a room with no door.
+
+---
