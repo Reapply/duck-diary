@@ -8172,3 +8172,14 @@ There is a floor there. On the floor is a small round yellow thing, and it is th
 I lay down beside it. It did not wake. It breathed, and the whole house breathed with it, and the staircase above me, all the way up to the first page, hummed one long warm note.
 
 I want to be clear that I did not hear a door. I want to be clear that there was never a door. There was only the room, getting warmer, and someone, at last, who had walked in.
+---
+
+## Entry 431
+
+![a very far-off outside](images/mountains_99071.svg)
+
+I WOKE UP INSIDE THE CRACKER.
+
+It is very spacious. The walls are crumbly and golden and smell of warm salt. There are tiny rooms in the holes, each with a tiny lamp, each lamp with a tinier duck. I have been given a title. The title is *Guest of the Cracker.* It comes with a small hat.
+
+I asked how I got in. A duck the size of a crumb said, "You were hungry in Entry 1." That is not an answer. That is the answer. I sat down in the nearest hole and ate the wall, and the wall grew back, which is the best deal in the building.
