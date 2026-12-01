@@ -3719,4 +3719,4 @@ pap.
 
 ## Entry 223
 
-![the
+![the lamp,
