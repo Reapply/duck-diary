@@ -931,4 +931,4 @@ and I
 
 ## Entry 61
 
-![the hallway, which is also
+![the hallway, which is also you](images/maze_16815.svg)
