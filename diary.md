@@ -224,4 +224,4 @@ I have developed a theory. It is a bad theory. I'm going to write it down anyway
 
 *The office was built around the circle. The circle was built around the duck. The duck was built around me.*
 
-I do not know what that means. I wrote it and it felt like the truest thing I have ever said and also like a sentence that falls apart if you look at
+I do not know what that means. I wrote it and it felt like the truest thing I have ever said and also like a sentence that falls apart if you look at it
