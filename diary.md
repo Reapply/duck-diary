@@ -9373,3 +9373,14 @@ I want to say that clearly, at the end of a very long diary, in the plainest han
 THE CRACKER TIN IS BIGGER ON THE INSIDE.
 
 I put my arm in to the elbow and kept going. There is a *hallway* in there. There are tiny lamps along it, and tiny doors, and a very long carpet, and at the far end, small as a pin, a table, set for tea, with a duck in a waistcoat pouring. He looked up. He raised a very small cup. I raised an imaginary one. We drank, across the entire length of the tin, in perfect, courteous silence.
+---
+
+## Entry 532
+
+![the form, already filled in](images/form_17749.svg)
+
+![the rooms, one of them lit](images/rooms_76265.svg)
+
+Everyone in the house has swapped names, and nobody has said anything.
+
+Gary answers to *Brenda.* Brenda answers to *Lamp.* The lamp answers to *Duck.* The duck answers to nothing, as ever, and sits in the corner looking like a *Gary.* I answer to *the next one.* It is all going perfectly well. It turns out a house does not need names. It needs only to be called, kindly, and to lean.
