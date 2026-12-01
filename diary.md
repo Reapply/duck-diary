@@ -5339,4 +5339,4 @@ A duck has just walked in.
 
 ![the clock, committed to 3:00](images/clock_33689.svg)
 
-![a very official
+![a very official duck](images/bathduck_47159.svg)
