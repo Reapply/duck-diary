@@ -5746,4 +5746,4 @@ Nine, in a grid.
 One of them is lit.
 
 I go to the lit one.
-It
+It is
